@@ -1,0 +1,13 @@
+species	query_symbol	record_symbol	accession	start	end	strand	chromosome	gene_id	source	interval_Mb
+Ictalurus punctatus	cacna1db	cacna1db	NC_030420.2	9597609	9745510	+		108265454	RefSeq GFF3 gene line (GCF_001660625.3_Coco_2.0.gene_lines.gff)	9.60-9.75
+Ictalurus punctatus	cacna1da	cacna1da	NC_030436.2	19861207	19946128	-		108281043	RefSeq GFF3 gene line (GCF_001660625.3_Coco_2.0.gene_lines.gff)	19.86-19.95
+Electrophorus electricus	cacna1db	cacna1db	NC_137516.1	7667499	7734320	+		113580442	RefSeq GFF3 gene line (GCF_041902795.1_ASM4190279v1.gene_lines.gff)	7.67-7.73
+Electrophorus electricus	cacna1da	cacna1da	NC_137518.1	17153000	17234506	-		113579158	RefSeq GFF3 gene line (GCF_041902795.1_ASM4190279v1.gene_lines.gff)	17.15-17.23
+Danio rerio	cacna1da	cacna1da	NC_141031.1	39693082	39877281	-	11	403310	NCBI Gene record (Danio_rerio__cacna1da.fna.gz)	39.69-39.88
+Danio rerio	cacna1da	cacna1da	NC_133186.1	39142586	39318523	-	11	403310	NCBI Gene record (Danio_rerio__cacna1da.fna.gz)	39.14-39.32
+Danio rerio	cacna1db	cacna1db	NC_141028.1	61062869	61126948	+	8	403311	NCBI Gene record (Danio_rerio__cacna1db.fna.gz)	61.06-61.13
+Danio rerio	cacna1db	cacna1db	NC_133183.1	63414350	63478437	+	8	403311	NCBI Gene record (Danio_rerio__cacna1db.fna.gz)	63.41-63.48
+Oncorhynchus mykiss	cacna1da	cacna1da	NC_048581.1	49478916	49594500	+	17	110493200	NCBI Gene record (Oncorhynchus_mykiss__cacna1da.fna.gz)	49.48-49.59
+Oncorhynchus mykiss	cacna1da	LOC100135991	NC_048571.1	71647403	71774345	-	7	100135991	NCBI Gene record (Oncorhynchus_mykiss__cacna1da.fna.gz)	71.65-71.77
+Oryzias latipes	cacna1da	cacna1da	NC_136241.1	6895944	6969210	+	5	101157531	NCBI Gene record (Oryzias_latipes__cacna1da.fna.gz)	6.90-6.97
+Oryzias latipes	cacna1db	cacna1db	NC_136243.1	28971554	29055935	+	7	101171831	NCBI Gene record (Oryzias_latipes__cacna1db.fna.gz)	28.97-29.06

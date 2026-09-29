@@ -1,0 +1,17 @@
+{
+ "label": "Oncorhynchus_mykiss",
+ "interval_nt": 1642,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFTDAWN",
+ "cassette_aa": "LCVEKKDRDP",
+ "cassette_dna": "CTTTGTGTTGAGAAGAAGGACAGGGACCCA",
+ "cassette_offset": 302,
+ "dist_from_exonA_end": 302,
+ "dist_to_interval_end": 1310,
+ "inner_anchor_like": [
+  {
+   "offset": 965,
+   "aa8": "GYFGDAWN"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+species	paralog	contig	gene_start	gene_end	strand	state	cassette_aa	net	inter_anchor_nt	n_candidates
+Electrophorus electricus	cacna1da	NC_137518.1	17153000	17234506	-	cassette+	LFVKKKDRKL	+4	1415	2
+Electrophorus electricus	cacna1db	NC_137516.1	7667499	7734320	+	cassette-			300	0
+Ictalurus punctatus	cacna1da	NC_030436.2	19861207	19946128	-	cassette+	LFVPKKERVL	+2	2335	5
+Ictalurus punctatus	cacna1db	NC_030420.2	9597609	9745510	+	cassette-			273	0

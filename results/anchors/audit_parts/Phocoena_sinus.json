@@ -1,0 +1,29 @@
+{
+ "label": "Phocoena_sinus",
+ "source": "R2_package_20260904",
+ "gff": "Phocoena_sinus.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCF_008692025.1_mPhoSin1.pri_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_045773.1",
+   "strand": "-",
+   "interval_nt": 8423,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_045784.1",
+   "strand": "-",
+   "interval_nt": 231,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  }
+ ],
+ "status": "ok"
+}

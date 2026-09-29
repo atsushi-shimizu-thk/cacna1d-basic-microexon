@@ -1,0 +1,29 @@
+{
+ "label": "Bos_taurus",
+ "source": "R2_package_20260904",
+ "gff": "Bos_taurus.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCF_002263795.3_ARS-UCD2.0_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_037349.1",
+   "strand": "-",
+   "interval_nt": 9705,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_037332.1",
+   "strand": "+",
+   "interval_nt": 7987,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

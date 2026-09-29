@@ -1,0 +1,29 @@
+{
+ "label": "Peponocephala_electra",
+ "source": "R2_package_20260904",
+ "gff": "Peponocephala_electra.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCA_051427945.1_mPepEle1.hap1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "CM121042.1",
+   "strand": "+",
+   "interval_nt": 8456,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "CM121054.1",
+   "strand": "+",
+   "interval_nt": 229,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  }
+ ],
+ "status": "ok"
+}

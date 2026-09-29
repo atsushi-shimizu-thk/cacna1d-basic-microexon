@@ -1,0 +1,6 @@
+species	paralog	state	cassette_aa	net	inter_nt
+Danio_rerio	cacna1da	cassette+	ICVQKKDRML	+2	5329
+Danio_rerio	cacna1db	NA			
+Oncorhynchus_mykiss	cacna1da	cassette+	LCVEKKDRDP	+0	968
+Oryzias_latipes	cacna1da	cassette+	LCVPKKDRML	+2	687
+Oryzias_latipes	cacna1db	NA			

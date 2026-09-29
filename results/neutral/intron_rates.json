@@ -1,0 +1,119 @@
+{
+ "flank_nt": 490,
+ "excluded_nt": 10,
+ "scores": "match +2, mismatch -3, gap open -5, gap extend -1",
+ "pairs": [
+  {
+   "pair": "Mus x Rattus",
+   "a": "Mus_musculus",
+   "b": "Rattus_norvegicus",
+   "substitutions": 141,
+   "aligned": 952,
+   "rate": 0.148109243697479,
+   "rate_4dp": "0.1481",
+   "indel_events": 28,
+   "columns": [
+    506,
+    502
+   ]
+  },
+  {
+   "pair": "Mus x Peromyscus",
+   "a": "Mus_musculus",
+   "b": "Peromyscus_leucopus",
+   "substitutions": 129,
+   "aligned": 884,
+   "rate": 0.14592760180995476,
+   "rate_4dp": "0.1459",
+   "indel_events": 40,
+   "columns": [
+    549,
+    527
+   ]
+  },
+  {
+   "pair": "Mus x Cricetulus",
+   "a": "Mus_musculus",
+   "b": "Cricetulus_griseus",
+   "substitutions": 137,
+   "aligned": 895,
+   "rate": 0.15307262569832403,
+   "rate_4dp": "0.1531",
+   "indel_events": 37,
+   "columns": [
+    535,
+    530
+   ]
+  },
+  {
+   "pair": "Rattus x Peromyscus",
+   "a": "Rattus_norvegicus",
+   "b": "Peromyscus_leucopus",
+   "substitutions": 139,
+   "aligned": 890,
+   "rate": 0.15617977528089888,
+   "rate_4dp": "0.1562",
+   "indel_events": 47,
+   "columns": [
+    547,
+    523
+   ]
+  },
+  {
+   "pair": "Rattus x Cricetulus",
+   "a": "Rattus_norvegicus",
+   "b": "Cricetulus_griseus",
+   "substitutions": 159,
+   "aligned": 899,
+   "rate": 0.17686318131256953,
+   "rate_4dp": "0.1769",
+   "indel_events": 40,
+   "columns": [
+    538,
+    523
+   ]
+  },
+  {
+   "pair": "Peromyscus x Cricetulus",
+   "a": "Peromyscus_leucopus",
+   "b": "Cricetulus_griseus",
+   "substitutions": 90,
+   "aligned": 918,
+   "rate": 0.09803921568627451,
+   "rate_4dp": "0.0980",
+   "indel_events": 21,
+   "columns": [
+    522,
+    520
+   ]
+  },
+  {
+   "pair": "Bos x Hippopotamus",
+   "a": "Bos_taurus",
+   "b": "Hippopotamus_amphibius",
+   "substitutions": 146,
+   "aligned": 939,
+   "rate": 0.1554845580404686,
+   "rate_4dp": "0.1555",
+   "indel_events": 23,
+   "columns": [
+    506,
+    515
+   ]
+  },
+  {
+   "pair": "Physeter x Kogia",
+   "a": "Physeter_macrocephalus",
+   "b": "Kogia_breviceps",
+   "substitutions": 27,
+   "aligned": 978,
+   "rate": 0.027607361963190184,
+   "rate_4dp": "0.0276",
+   "indel_events": 2,
+   "columns": [
+    490,
+    492
+   ]
+  }
+ ]
+}

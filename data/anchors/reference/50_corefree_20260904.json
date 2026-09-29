@@ -1,0 +1,2667 @@
+{
+ "n_species": 42,
+ "total_windows": 1013,
+ "mean_windows_per_species": 24.1,
+ "single_window_species": 1,
+ "species_with_exactly_one_core_window": 31,
+ "core_window_count_median": 1.0,
+ "anchor_old_hits": 41,
+ "anchor_new_hits": 41,
+ "anchor_new_only": [],
+ "rows": [
+  {
+   "species": "Acipenser ruthenus",
+   "n_windows": 4,
+   "n_core_windows": 1,
+   "top_window": "LCVEKRKRML",
+   "pos368": [
+    [
+     "V",
+     "R",
+     "R"
+    ],
+    [
+     "H",
+     "V",
+     "P"
+    ],
+    [
+     "F",
+     "D",
+     "V"
+    ],
+    [
+     "T",
+     "F",
+     "D"
+    ]
+   ],
+   "exonC_flank": "HYFTDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "4 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Ambystoma mexicanum",
+   "n_windows": 75,
+   "n_core_windows": 1,
+   "top_window": "LCVKKKDRWL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "H",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "K",
+     "Y"
+    ],
+    [
+     "K",
+     "K",
+     "G"
+    ],
+    [
+     "Y",
+     "S",
+     "R"
+    ],
+    [
+     "T",
+     "C",
+     "E"
+    ],
+    [
+     "M",
+     "L",
+     "G"
+    ],
+    [
+     "S",
+     "Y",
+     "R"
+    ],
+    [
+     "Q",
+     "R",
+     "K"
+    ],
+    [
+     "V",
+     "P",
+     "K"
+    ],
+    [
+     "E",
+     "R",
+     "N"
+    ],
+    [
+     "A",
+     "H",
+     "G"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "75 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Balaenoptera musculus",
+   "n_windows": 26,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "Q",
+     "H",
+     "L"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "L",
+     "Q",
+     "S"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "Q",
+     "S",
+     "L"
+    ],
+    [
+     "Q",
+     "P",
+     "P"
+    ],
+    [
+     "S",
+     "Q",
+     "S"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "26 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Balaenoptera ricei",
+   "n_windows": 30,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "V",
+     "V"
+    ],
+    [
+     "W",
+     "R",
+     "R"
+    ],
+    [
+     "Q",
+     "H",
+     "L"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "L",
+     "Q",
+     "S"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "E",
+     "T",
+     "L"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "30 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Bos taurus",
+   "n_windows": 35,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "C",
+     "N",
+     "K"
+    ],
+    [
+     "S",
+     "T",
+     "V"
+    ],
+    [
+     "L",
+     "K",
+     "Q"
+    ],
+    [
+     "R",
+     "H",
+     "G"
+    ],
+    [
+     "A",
+     "K",
+     "G"
+    ],
+    [
+     "H",
+     "N",
+     "G"
+    ],
+    [
+     "P",
+     "I",
+     "I"
+    ],
+    [
+     "V",
+     "C",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "R"
+    ],
+    [
+     "S",
+     "E",
+     "C"
+    ],
+    [
+     "G",
+     "W",
+     "P"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "35 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Choloepus didactylus",
+   "n_windows": 58,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTF",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "E",
+     "G",
+     "R"
+    ],
+    [
+     "V",
+     "T",
+     "E"
+    ],
+    [
+     "F",
+     "K",
+     "N"
+    ],
+    [
+     "W",
+     "Y",
+     "K"
+    ],
+    [
+     "A",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "P",
+     "S"
+    ],
+    [
+     "C",
+     "C",
+     "L"
+    ],
+    [
+     "S",
+     "S",
+     "K"
+    ],
+    [
+     "A",
+     "A",
+     "R"
+    ],
+    [
+     "S",
+     "I",
+     "S"
+    ],
+    [
+     "L",
+     "K",
+     "N"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "58 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Cricetulus griseus",
+   "n_windows": 19,
+   "n_core_windows": 0,
+   "top_window": "QLVRAPLLSW",
+   "pos368": [
+    [
+     "V",
+     "P",
+     "L"
+    ],
+    [
+     "V",
+     "Q",
+     "F"
+    ],
+    [
+     "R",
+     "K",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "V",
+     "L",
+     "L"
+    ],
+    [
+     "F",
+     "L",
+     "K"
+    ],
+    [
+     "V",
+     "Y",
+     "P"
+    ],
+    [
+     "A",
+     "F",
+     "Y"
+    ],
+    [
+     "R",
+     "E",
+     "C"
+    ],
+    [
+     "R",
+     "E",
+     "G"
+    ],
+    [
+     "R",
+     "E",
+     "E"
+    ],
+    [
+     "R",
+     "E",
+     "E"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "19 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Danio rerio",
+   "n_windows": 10,
+   "n_core_windows": 1,
+   "top_window": "ICVQKKDRML",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "I",
+     "M",
+     "N"
+    ],
+    [
+     "L",
+     "G",
+     "Q"
+    ],
+    [
+     "Y",
+     "L",
+     "N"
+    ],
+    [
+     "F",
+     "S",
+     "T"
+    ],
+    [
+     "S",
+     "V",
+     "W"
+    ],
+    [
+     "T",
+     "F",
+     "K"
+    ],
+    [
+     "I",
+     "L",
+     "Q"
+    ],
+    [
+     "I",
+     "E",
+     "T"
+    ],
+    [
+     "H",
+     "M",
+     "V"
+    ]
+   ],
+   "exonC_flank": "HYFTDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "10 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Dasypus novemcinctus",
+   "n_windows": 25,
+   "n_core_windows": 1,
+   "top_window": "VFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "W",
+     "T",
+     "F"
+    ],
+    [
+     "K",
+     "H",
+     "L"
+    ],
+    [
+     "V",
+     "Y",
+     "E"
+    ],
+    [
+     "V",
+     "C",
+     "C"
+    ],
+    [
+     "S",
+     "R",
+     "R"
+    ],
+    [
+     "V",
+     "S",
+     "Q"
+    ],
+    [
+     "M",
+     "K",
+     "D"
+    ],
+    [
+     "P",
+     "C",
+     "I"
+    ],
+    [
+     "E",
+     "D",
+     "V"
+    ],
+    [
+     "S",
+     "W",
+     "R"
+    ],
+    [
+     "C",
+     "T",
+     "I"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "25 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Electrophorus electricus",
+   "n_windows": 4,
+   "n_core_windows": 0,
+   "top_window": "GSTRNLLFLI",
+   "pos368": [
+    [
+     "T",
+     "L",
+     "F"
+    ],
+    [
+     "C",
+     "A",
+     "P"
+    ],
+    [
+     "S",
+     "E",
+     "I"
+    ],
+    [
+     "T",
+     "N",
+     "H"
+    ]
+   ],
+   "exonC_flank": "HYFADAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "4 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Eubalaena glacialis",
+   "n_windows": 28,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "V",
+     "V"
+    ],
+    [
+     "G",
+     "P",
+     "T"
+    ],
+    [
+     "Q",
+     "H",
+     "L"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "E",
+     "T",
+     "L"
+    ],
+    [
+     "Q",
+     "S",
+     "L"
+    ],
+    [
+     "Q",
+     "P",
+     "P"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "28 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Heterocephalus glaber",
+   "n_windows": 38,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTF",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "I",
+     "K",
+     "G"
+    ],
+    [
+     "E",
+     "K",
+     "V"
+    ],
+    [
+     "K",
+     "K",
+     "P"
+    ],
+    [
+     "M",
+     "H",
+     "K"
+    ],
+    [
+     "K",
+     "L",
+     "R"
+    ],
+    [
+     "R",
+     "P",
+     "G"
+    ],
+    [
+     "L",
+     "F",
+     "L"
+    ],
+    [
+     "R",
+     "E",
+     "R"
+    ],
+    [
+     "L",
+     "S",
+     "R"
+    ],
+    [
+     "D",
+     "F",
+     "L"
+    ],
+    [
+     "G",
+     "G",
+     "G"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "38 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Hippopotamus amphibius",
+   "n_windows": 21,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "T",
+     "V",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "R",
+     "G",
+     "V"
+    ],
+    [
+     "L",
+     "G",
+     "S"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "A",
+     "K",
+     "A"
+    ],
+    [
+     "A",
+     "P",
+     "H"
+    ],
+    [
+     "T",
+     "E",
+     "F"
+    ],
+    [
+     "H",
+     "I",
+     "F"
+    ],
+    [
+     "Q",
+     "S",
+     "L"
+    ],
+    [
+     "W",
+     "A",
+     "A"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "21 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Ictalurus punctatus",
+   "n_windows": 2,
+   "n_core_windows": 0,
+   "top_window": "RKVFSPENLP",
+   "pos368": [
+    [
+     "V",
+     "P",
+     "N"
+    ],
+    [
+     "A",
+     "V",
+     "D"
+    ]
+   ],
+   "exonC_flank": "HYFTDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "2 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Kogia breviceps",
+   "n_windows": 27,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "R",
+     "N"
+    ],
+    [
+     "Q",
+     "P",
+     "P"
+    ],
+    [
+     "Q",
+     "H",
+     "L"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "S",
+     "N",
+     "K"
+    ],
+    [
+     "V",
+     "C",
+     "C"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "E",
+     "T",
+     "L"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "27 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Lagenorhynchus albirostris",
+   "n_windows": 34,
+   "n_core_windows": 1,
+   "top_window": "LFVDKKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "C",
+     "N"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "L",
+     "V",
+     "R"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "V",
+     "T",
+     "A"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "L",
+     "C",
+     "R"
+    ],
+    [
+     "V",
+     "D",
+     "I"
+    ],
+    [
+     "K",
+     "W",
+     "A"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "E",
+     "T",
+     "V"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "34 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Latimeria chalumnae",
+   "n_windows": 29,
+   "n_core_windows": 1,
+   "top_window": "VCVEKKERWL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "E",
+     "K",
+     "T"
+    ],
+    [
+     "I",
+     "H",
+     "R"
+    ],
+    [
+     "V",
+     "D",
+     "V"
+    ],
+    [
+     "R",
+     "E",
+     "P"
+    ],
+    [
+     "V",
+     "V",
+     "P"
+    ],
+    [
+     "A",
+     "A",
+     "D"
+    ],
+    [
+     "K",
+     "T",
+     "F"
+    ],
+    [
+     "C",
+     "C",
+     "H"
+    ],
+    [
+     "N",
+     "Q",
+     "N"
+    ],
+    [
+     "K",
+     "A",
+     "H"
+    ],
+    [
+     "K",
+     "N",
+     "Y"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "29 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Leucoraja erinacea",
+   "n_windows": 17,
+   "n_core_windows": 1,
+   "top_window": "VCVKKKERWL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "F",
+     "T",
+     "P"
+    ],
+    [
+     "G",
+     "H",
+     "C"
+    ],
+    [
+     "V",
+     "S",
+     "L"
+    ],
+    [
+     "P",
+     "C",
+     "R"
+    ],
+    [
+     "K",
+     "F",
+     "A"
+    ],
+    [
+     "P",
+     "V",
+     "A"
+    ],
+    [
+     "F",
+     "L",
+     "F"
+    ],
+    [
+     "S",
+     "S",
+     "F"
+    ],
+    [
+     "Y",
+     "T",
+     "M"
+    ],
+    [
+     "H",
+     "A",
+     "P"
+    ],
+    [
+     "G",
+     "G",
+     "A"
+    ]
+   ],
+   "exonC_flank": "HYFADAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "17 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Loxodonta africana",
+   "n_windows": 31,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "L",
+     "K",
+     "S"
+    ],
+    [
+     "S",
+     "S",
+     "K"
+    ],
+    [
+     "K",
+     "H",
+     "P"
+    ],
+    [
+     "C",
+     "S",
+     "R"
+    ],
+    [
+     "W",
+     "S",
+     "G"
+    ],
+    [
+     "D",
+     "A",
+     "I"
+    ],
+    [
+     "E",
+     "N",
+     "G"
+    ],
+    [
+     "D",
+     "Y",
+     "F"
+    ],
+    [
+     "R",
+     "A",
+     "I"
+    ],
+    [
+     "K",
+     "L",
+     "G"
+    ],
+    [
+     "S",
+     "K",
+     "F"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "31 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Mesocricetus auratus",
+   "n_windows": 8,
+   "n_core_windows": 0,
+   "top_window": "SAQAHKAQRL",
+   "pos368": [
+    [
+     "Q",
+     "K",
+     "Q"
+    ],
+    [
+     "L",
+     "P",
+     "S"
+    ],
+    [
+     "K",
+     "G",
+     "K"
+    ],
+    [
+     "A",
+     "F",
+     "Y"
+    ],
+    [
+     "S",
+     "G",
+     "P"
+    ],
+    [
+     "C",
+     "G",
+     "Y"
+    ],
+    [
+     "R",
+     "L",
+     "N"
+    ],
+    [
+     "H",
+     "V",
+     "G"
+    ]
+   ],
+   "exonC_flank": "GRRGRAWV",
+   "anchor_old": false,
+   "anchor_new": false,
+   "note": "8 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Mesoplodon densirostris",
+   "n_windows": 26,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKEKTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "K"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "W",
+     "G",
+     "G"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "V",
+     "N",
+     "M"
+    ],
+    [
+     "A",
+     "R",
+     "E"
+    ],
+    [
+     "E",
+     "T",
+     "L"
+    ],
+    [
+     "L",
+     "E",
+     "P"
+    ],
+    [
+     "Q",
+     "S",
+     "L"
+    ],
+    [
+     "S",
+     "Q",
+     "S"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "26 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Monodelphis domestica",
+   "n_windows": 34,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "L",
+     "R"
+    ],
+    [
+     "E",
+     "K",
+     "K"
+    ],
+    [
+     "V",
+     "M",
+     "R"
+    ],
+    [
+     "G",
+     "M",
+     "L"
+    ],
+    [
+     "R",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "S",
+     "I"
+    ],
+    [
+     "E",
+     "L",
+     "G"
+    ],
+    [
+     "P",
+     "M",
+     "L"
+    ],
+    [
+     "V",
+     "V",
+     "E"
+    ],
+    [
+     "R",
+     "P",
+     "Y"
+    ],
+    [
+     "T",
+     "G",
+     "K"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "34 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Mus musculus",
+   "n_windows": 19,
+   "n_core_windows": 0,
+   "top_window": "PRKHKYTSEL",
+   "pos368": [
+    [
+     "K",
+     "Y",
+     "S"
+    ],
+    [
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "R",
+     "K",
+     "S"
+    ],
+    [
+     "K",
+     "G",
+     "F"
+    ],
+    [
+     "H",
+     "F",
+     "F"
+    ],
+    [
+     "E",
+     "S",
+     "V"
+    ],
+    [
+     "R",
+     "G",
+     "R"
+    ],
+    [
+     "L",
+     "S",
+     "E"
+    ],
+    [
+     "T",
+     "T",
+     "E"
+    ],
+    [
+     "L",
+     "T",
+     "L"
+    ],
+    [
+     "L",
+     "Q",
+     "F"
+    ],
+    [
+     "F",
+     "D",
+     "Y"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "19 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Oncorhynchus mykiss",
+   "n_windows": 3,
+   "n_core_windows": 0,
+   "top_window": "HCVGTVSVRD",
+   "pos368": [
+    [
+     "V",
+     "V",
+     "V"
+    ],
+    [
+     "R",
+     "S",
+     "S"
+    ],
+    [
+     "Y",
+     "A",
+     "I"
+    ]
+   ],
+   "exonC_flank": "HYFADAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "3 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Ornithorhynchus anatinus",
+   "n_windows": 11,
+   "n_core_windows": 1,
+   "top_window": "IFVDKKERTF",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "E",
+     "K",
+     "L"
+    ],
+    [
+     "K",
+     "D",
+     "K"
+    ],
+    [
+     "A",
+     "R",
+     "P"
+    ],
+    [
+     "L",
+     "L",
+     "G"
+    ],
+    [
+     "L",
+     "L",
+     "Q"
+    ],
+    [
+     "A",
+     "P",
+     "L"
+    ],
+    [
+     "L",
+     "W",
+     "N"
+    ],
+    [
+     "Q",
+     "F",
+     "L"
+    ],
+    [
+     "M",
+     "D",
+     "P"
+    ],
+    [
+     "I",
+     "S",
+     "L"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "11 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Paramormyrops kingsleyae",
+   "n_windows": 9,
+   "n_core_windows": 0,
+   "top_window": "HFSGKSNPIT",
+   "pos368": [
+    [
+     "S",
+     "S",
+     "P"
+    ],
+    [
+     "C",
+     "T",
+     "L"
+    ],
+    [
+     "V",
+     "M",
+     "F"
+    ],
+    [
+     "S",
+     "L",
+     "Y"
+    ],
+    [
+     "N",
+     "K",
+     "L"
+    ],
+    [
+     "S",
+     "H",
+     "G"
+    ],
+    [
+     "L",
+     "T",
+     "Q"
+    ],
+    [
+     "P",
+     "A",
+     "Y"
+    ],
+    [
+     "Y",
+     "V",
+     "E"
+    ]
+   ],
+   "exonC_flank": "HYFADAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "9 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Peponocephala electra",
+   "n_windows": 34,
+   "n_core_windows": 1,
+   "top_window": "LFVDKKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "C",
+     "N"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "L",
+     "E",
+     "P"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "V",
+     "T",
+     "A"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "L",
+     "C",
+     "R"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "L",
+     "V",
+     "R"
+    ],
+    [
+     "K",
+     "W",
+     "A"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "34 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Peromyscus leucopus",
+   "n_windows": 23,
+   "n_core_windows": 0,
+   "top_window": "IFLICQISLF",
+   "pos368": [
+    [
+     "L",
+     "Q",
+     "S"
+    ],
+    [
+     "S",
+     "K",
+     "R"
+    ],
+    [
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "K",
+     "G",
+     "C"
+    ],
+    [
+     "N",
+     "R",
+     "A"
+    ],
+    [
+     "R",
+     "G",
+     "T"
+    ],
+    [
+     "E",
+     "S",
+     "Y"
+    ],
+    [
+     "Y",
+     "K",
+     "W"
+    ],
+    [
+     "A",
+     "L",
+     "Y"
+    ],
+    [
+     "L",
+     "Q",
+     "G"
+    ],
+    [
+     "C",
+     "F",
+     "V"
+    ],
+    [
+     "C",
+     "D",
+     "Y"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "23 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Phocoena sinus",
+   "n_windows": 25,
+   "n_core_windows": 1,
+   "top_window": "LFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "T",
+     "A"
+    ],
+    [
+     "G",
+     "R",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "F",
+     "V",
+     "C"
+    ],
+    [
+     "K",
+     "W",
+     "A"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "E",
+     "T",
+     "V"
+    ],
+    [
+     "Q",
+     "S",
+     "L"
+    ],
+    [
+     "S",
+     "Q",
+     "S"
+    ],
+    [
+     "H",
+     "L",
+     "F"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "25 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Physeter macrocephalus",
+   "n_windows": 27,
+   "n_core_windows": 1,
+   "top_window": "IFVDQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "V",
+     "G",
+     "S"
+    ],
+    [
+     "Q",
+     "H",
+     "L"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ],
+    [
+     "E",
+     "T",
+     "L"
+    ],
+    [
+     "S",
+     "L",
+     "R"
+    ],
+    [
+     "Q",
+     "S",
+     "L"
+    ],
+    [
+     "Q",
+     "P",
+     "P"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "27 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Polyodon spathula",
+   "n_windows": 4,
+   "n_core_windows": 1,
+   "top_window": "LCVEKKKRVL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "D",
+     "F",
+     "L"
+    ],
+    [
+     "T",
+     "K",
+     "V"
+    ],
+    [
+     "E",
+     "T",
+     "L"
+    ]
+   ],
+   "exonC_flank": "HYFTDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "4 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Pseudorca crassidens",
+   "n_windows": 32,
+   "n_core_windows": 1,
+   "top_window": "LFVDKKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "C",
+     "N"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "V",
+     "T",
+     "A"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "L",
+     "C",
+     "R"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "L",
+     "V",
+     "R"
+    ],
+    [
+     "K",
+     "W",
+     "A"
+    ],
+    [
+     "D",
+     "H",
+     "A"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "32 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Rattus norvegicus",
+   "n_windows": 19,
+   "n_core_windows": 0,
+   "top_window": "ISRKKKSSQR",
+   "pos368": [
+    [
+     "R",
+     "K",
+     "S"
+    ],
+    [
+     "W",
+     "E",
+     "V"
+    ],
+    [
+     "P",
+     "P",
+     "G"
+    ],
+    [
+     "G",
+     "K",
+     "R"
+    ],
+    [
+     "R",
+     "Y",
+     "Q"
+    ],
+    [
+     "V",
+     "V",
+     "L"
+    ],
+    [
+     "R",
+     "G",
+     "R"
+    ],
+    [
+     "K",
+     "A",
+     "R"
+    ],
+    [
+     "C",
+     "P",
+     "E"
+    ],
+    [
+     "S",
+     "H",
+     "F"
+    ],
+    [
+     "H",
+     "H",
+     "E"
+    ],
+    [
+     "D",
+     "K",
+     "W"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "19 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Sarcophilus harrisii",
+   "n_windows": 36,
+   "n_core_windows": 0,
+   "top_window": "IFLDQKESTL",
+   "pos368": [
+    [
+     "L",
+     "K",
+     "S"
+    ],
+    [
+     "F",
+     "R",
+     "R"
+    ],
+    [
+     "L",
+     "S",
+     "Q"
+    ],
+    [
+     "V",
+     "K",
+     "S"
+    ],
+    [
+     "R",
+     "N",
+     "F"
+    ],
+    [
+     "R",
+     "K",
+     "W"
+    ],
+    [
+     "L",
+     "D",
+     "R"
+    ],
+    [
+     "G",
+     "E",
+     "L"
+    ],
+    [
+     "S",
+     "Q",
+     "D"
+    ],
+    [
+     "V",
+     "L",
+     "G"
+    ],
+    [
+     "Q",
+     "P",
+     "S"
+    ],
+    [
+     "C",
+     "E",
+     "V"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "36 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Sminthopsis crassicaudata",
+   "n_windows": 30,
+   "n_core_windows": 0,
+   "top_window": "IFVDQKESTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "S"
+    ],
+    [
+     "G",
+     "K",
+     "W"
+    ],
+    [
+     "G",
+     "K",
+     "E"
+    ],
+    [
+     "K",
+     "K",
+     "S"
+    ],
+    [
+     "S",
+     "R",
+     "S"
+    ],
+    [
+     "K",
+     "R",
+     "G"
+    ],
+    [
+     "L",
+     "E",
+     "D"
+    ],
+    [
+     "T",
+     "Q",
+     "E"
+    ],
+    [
+     "V",
+     "E",
+     "S"
+    ],
+    [
+     "T",
+     "K",
+     "P"
+    ],
+    [
+     "V",
+     "L",
+     "Y"
+    ],
+    [
+     "F",
+     "V",
+     "S"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "30 windows, 0 satisfy the core"
+  },
+  {
+   "species": "Sotalia guianensis",
+   "n_windows": 36,
+   "n_core_windows": 1,
+   "top_window": "LFVDKKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "C",
+     "N"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "V",
+     "T",
+     "A"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "S",
+     "Q",
+     "G"
+    ],
+    [
+     "L",
+     "C",
+     "R"
+    ],
+    [
+     "V",
+     "D",
+     "I"
+    ],
+    [
+     "K",
+     "W",
+     "A"
+    ],
+    [
+     "R",
+     "S",
+     "V"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "36 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Sus scrofa",
+   "n_windows": 29,
+   "n_core_windows": 1,
+   "top_window": "IFVEQKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "D",
+     "V",
+     "R"
+    ],
+    [
+     "N",
+     "S",
+     "P"
+    ],
+    [
+     "L",
+     "V",
+     "G"
+    ],
+    [
+     "I",
+     "L",
+     "R"
+    ],
+    [
+     "Q",
+     "G",
+     "K"
+    ],
+    [
+     "V",
+     "V",
+     "S"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "G",
+     "H",
+     "H"
+    ],
+    [
+     "E",
+     "M",
+     "E"
+    ],
+    [
+     "R",
+     "A",
+     "L"
+    ],
+    [
+     "K",
+     "D",
+     "G"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "29 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Tachyglossus aculeatus",
+   "n_windows": 14,
+   "n_core_windows": 1,
+   "top_window": "IFVNKKERTF",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "E",
+     "K",
+     "L"
+    ],
+    [
+     "S",
+     "I",
+     "F"
+    ],
+    [
+     "I",
+     "P",
+     "T"
+    ],
+    [
+     "L",
+     "L",
+     "W"
+    ],
+    [
+     "W",
+     "L",
+     "I"
+    ],
+    [
+     "L",
+     "W",
+     "N"
+    ],
+    [
+     "Q",
+     "F",
+     "L"
+    ],
+    [
+     "E",
+     "C",
+     "P"
+    ],
+    [
+     "Q",
+     "H",
+     "L"
+    ],
+    [
+     "A",
+     "P",
+     "L"
+    ],
+    [
+     "W",
+     "A",
+     "T"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "14 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Tursiops truncatus",
+   "n_windows": 33,
+   "n_core_windows": 1,
+   "top_window": "LFVDKKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "V",
+     "C",
+     "N"
+    ],
+    [
+     "G",
+     "P",
+     "P"
+    ],
+    [
+     "Q",
+     "P",
+     "P"
+    ],
+    [
+     "L",
+     "V",
+     "R"
+    ],
+    [
+     "S",
+     "V",
+     "R"
+    ],
+    [
+     "V",
+     "T",
+     "A"
+    ],
+    [
+     "G",
+     "P",
+     "L"
+    ],
+    [
+     "C",
+     "N",
+     "E"
+    ],
+    [
+     "L",
+     "C",
+     "R"
+    ],
+    [
+     "V",
+     "D",
+     "M"
+    ],
+    [
+     "K",
+     "W",
+     "A"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "33 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Vombatus ursinus",
+   "n_windows": 45,
+   "n_core_windows": 1,
+   "top_window": "IFVDPKERTL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "T",
+     "K",
+     "C"
+    ],
+    [
+     "I",
+     "I",
+     "L"
+    ],
+    [
+     "L",
+     "V",
+     "S"
+    ],
+    [
+     "A",
+     "P",
+     "H"
+    ],
+    [
+     "D",
+     "V",
+     "R"
+    ],
+    [
+     "L",
+     "K",
+     "K"
+    ],
+    [
+     "F",
+     "L",
+     "G"
+    ],
+    [
+     "V",
+     "Y",
+     "S"
+    ],
+    [
+     "C",
+     "E",
+     "V"
+    ],
+    [
+     "V",
+     "S",
+     "H"
+    ],
+    [
+     "D",
+     "K",
+     "S"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "45 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Xenopus laevis",
+   "n_windows": 2,
+   "n_core_windows": 1,
+   "top_window": "ICVAKKERWL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ],
+    [
+     "D",
+     "N",
+     "C"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "2 windows, exactly 1 satisfies the core"
+  },
+  {
+   "species": "Xenopus tropicalis",
+   "n_windows": 1,
+   "n_core_windows": 1,
+   "top_window": "ICVAKKERWL",
+   "pos368": [
+    [
+     "V",
+     "K",
+     "R"
+    ]
+   ],
+   "exonC_flank": "GYFSDAWN",
+   "anchor_old": true,
+   "anchor_new": true,
+   "note": "1 window (core condition not needed; invariance is not a product of the core)"
+  }
+ ]
+}

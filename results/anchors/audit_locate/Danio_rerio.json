@@ -1,0 +1,17 @@
+{
+ "label": "Danio_rerio",
+ "interval_nt": 5714,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFTDAWN",
+ "cassette_aa": "ICVQKKDRML",
+ "cassette_dna": "ATTTGTGTTCAGAAGAAGGACAGAATGCTA",
+ "cassette_offset": 2274,
+ "dist_from_exonA_end": 2274,
+ "dist_to_interval_end": 3410,
+ "inner_anchor_like": [
+  {
+   "offset": 5397,
+   "aa8": "GYFGDAWN"
+  }
+ ]
+}

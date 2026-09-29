@@ -1,0 +1,29 @@
+{
+ "label": "Peromyscus_leucopus",
+ "source": "R2_package_20260904",
+ "gff": "Peromyscus_leucopus.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCF_004664715.2_UCI_PerLeu_2.1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_051070.1",
+   "strand": "+",
+   "interval_nt": 6280,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_051083.1",
+   "strand": "-",
+   "interval_nt": 241,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

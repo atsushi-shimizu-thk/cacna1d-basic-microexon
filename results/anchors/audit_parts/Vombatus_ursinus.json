@@ -1,0 +1,38 @@
+{
+ "label": "Vombatus_ursinus",
+ "source": "R2_package_20260904",
+ "gff": "Vombatus_ursinus.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_900497805.2_bare-nosed_wombat_genome_assembly_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NW_020954595.1",
+   "strand": "-",
+   "interval_nt": 14560,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NW_020951860.1",
+   "strand": "+",
+   "interval_nt": 33726,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NW_020954631.1",
+   "strand": "-",
+   "interval_nt": 318,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,30 @@
+{
+ "human_cassette_dna": "ATCTTTGTGGACCAAAAAGAAAGGACATTT",
+ "n_codons": 10,
+ "n_single_mutants_tested": 90,
+ "n_codons_one_step_from_stop": 3,
+ "codons": [
+  {
+   "position": 5,
+   "codon": "CAA",
+   "stop_mutants": [
+    "TAA"
+   ]
+  },
+  {
+   "position": 6,
+   "codon": "AAA",
+   "stop_mutants": [
+    "TAA"
+   ]
+  },
+  {
+   "position": 7,
+   "codon": "GAA",
+   "stop_mutants": [
+    "TAA"
+   ]
+  }
+ ],
+ "matches_manuscript": true
+}

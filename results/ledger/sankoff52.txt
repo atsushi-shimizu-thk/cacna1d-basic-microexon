@@ -1,0 +1,18 @@
+Sankoff reconstruction, 52 taxa (data/ledger/ledger52.tsv, data/ledger/tree52.nwk)
+node             net ordered    net unordered  position 5
+Gnathostomata    {+2}           {+2,+3}        {K}
+Osteichthyes     {+2}           {+2,+3}        {K}
+Actinopterygii   {+2}           {+2,+3}        {K}
+Sarcopterygii    {+2}           {+2,+3}        {K}
+Tetrapoda        {+2}           {+2,+3}        {K}
+Amniota          {+2}           {+2,+3}        {K}
+Mammalia         {+1,+2}        {0,+1,+2,+3}   {K}
+Theria           {0}            {0}            {Q}
+Marsupialia      {0}            {0}            {Q}
+Placentalia      {0}            {0}            {Q}
+Cetacea          {0}            {0}            {Q}
+Odontoceti       {0}            {0}            {Q}
+Delphinoidea     {0}            {0}            {Q}
+Delphinidae      {+1}           {+1}           {K}
+tree length      16             13             5
+position 5 changes on internal branches: Theria K->Q; Delphinidae Q->K

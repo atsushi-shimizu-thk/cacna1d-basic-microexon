@@ -1,0 +1,12 @@
+{
+ "label": "Leucoraja_erinacea",
+ "interval_nt": 10934,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFADAWN",
+ "cassette_aa": "VCVKKKERWL",
+ "cassette_dna": "GTGTGTGTGAAAAAAAAGGAGAGATGGCTA",
+ "cassette_offset": 8482,
+ "dist_from_exonA_end": 8482,
+ "dist_to_interval_end": 2422,
+ "inner_anchor_like": []
+}

@@ -1,0 +1,38 @@
+{
+ "label": "Monodelphis_domestica",
+ "source": "R2_package_20260904",
+ "gff": "Monodelphis_domestica.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_027887165.1_mMonDom1.pri_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_077233.1",
+   "strand": "+",
+   "interval_nt": 13095,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_077235.1",
+   "strand": "+",
+   "interval_nt": 284,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_077231.1",
+   "strand": "-",
+   "interval_nt": 28413,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,38 @@
+{
+ "label": "Ornithorhynchus_anatinus",
+ "source": "R2_package_20260904",
+ "gff": "Ornithorhynchus_anatinus.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "platypus.fna",
+ "loci": [
+  {
+   "contig": "NC_041749.1",
+   "strand": "-",
+   "interval_nt": 6230,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_041752.1",
+   "strand": "-",
+   "interval_nt": 5278,
+   "exonC_aa8": "DYFSDPWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  },
+  {
+   "contig": "NC_041733.1",
+   "strand": "+",
+   "interval_nt": 288,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

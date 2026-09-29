@@ -1,0 +1,192 @@
+{
+ "note": "the p value depends on how windows containing alignment gaps are treated; reported as a sensitivity range, not as a single p",
+ "rule_definitions": {
+  "any_step1": "all 30-column windows, step 1, gaps allowed (substitutions counted like the cassette)",
+  "gapfree_step1": "gap-free 30-column windows, step 1, both flanks",
+  "gapfree_step3": "gap-free 30-column windows, step 3, both flanks",
+  "gapfree_k0": "gap-free windows, upstream flank only",
+  "gapfree_k1": "gap-free windows, downstream flank only",
+  "seqA_any": "windows of 30 nt of the first species, gaps allowed",
+  "seqA_indel0": "windows of 30 nt of the first species, gap-free"
+ },
+ "two_flank_rules": [
+  "any_step1",
+  "gapfree_step1",
+  "gapfree_step3",
+  "seqA_any",
+  "seqA_indel0"
+ ],
+ "pairs": {
+  "Rattus x Peromyscus": {
+   "cassette_substitutions": 0,
+   "rules": {
+    "any_step1": {
+     "n": 1012,
+     "median": 4.0,
+     "le_cassette": 74,
+     "p": 0.07312252964426877,
+     "p_4dp": "0.0731"
+    },
+    "gapfree_step1": {
+     "n": 311,
+     "median": 6,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "gapfree_step3": {
+     "n": 102,
+     "median": 5.5,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "gapfree_k0": {
+     "n": 112,
+     "median": 7.0,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "gapfree_k1": {
+     "n": 199,
+     "median": 5,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "seqA_any": {
+     "n": 922,
+     "median": 4.0,
+     "le_cassette": 43,
+     "p": 0.046637744034707156,
+     "p_4dp": "0.0466"
+    },
+    "seqA_indel0": {
+     "n": 311,
+     "median": 6,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    }
+   },
+   "two_flank_p_min": 0.0,
+   "two_flank_p_max": 0.07312252964426877,
+   "single_flank_p_max": 0.0
+  },
+  "Mus x Rattus": {
+   "cassette_substitutions": 0,
+   "rules": {
+    "any_step1": {
+     "n": 950,
+     "median": 4.0,
+     "le_cassette": 12,
+     "p": 0.01263157894736842,
+     "p_4dp": "0.0126"
+    },
+    "gapfree_step1": {
+     "n": 470,
+     "median": 4.0,
+     "le_cassette": 10,
+     "p": 0.02127659574468085,
+     "p_4dp": "0.0213"
+    },
+    "gapfree_step3": {
+     "n": 156,
+     "median": 4.0,
+     "le_cassette": 3,
+     "p": 0.019230769230769232,
+     "p_4dp": "0.0192"
+    },
+    "gapfree_k0": {
+     "n": 231,
+     "median": 6,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "gapfree_k1": {
+     "n": 239,
+     "median": 2,
+     "le_cassette": 10,
+     "p": 0.04184100418410042,
+     "p_4dp": "0.0418"
+    },
+    "seqA_any": {
+     "n": 922,
+     "median": 4.0,
+     "le_cassette": 12,
+     "p": 0.013015184381778741,
+     "p_4dp": "0.0130"
+    },
+    "seqA_indel0": {
+     "n": 470,
+     "median": 4.0,
+     "le_cassette": 10,
+     "p": 0.02127659574468085,
+     "p_4dp": "0.0213"
+    }
+   },
+   "two_flank_p_min": 0.01263157894736842,
+   "two_flank_p_max": 0.02127659574468085,
+   "single_flank_p_max": 0.04184100418410042
+  },
+  "Bos x Hippopotamus": {
+   "cassette_substitutions": 0,
+   "rules": {
+    "any_step1": {
+     "n": 963,
+     "median": 4,
+     "le_cassette": 18,
+     "p": 0.018691588785046728,
+     "p_4dp": "0.0187"
+    },
+    "gapfree_step1": {
+     "n": 537,
+     "median": 5,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "gapfree_step3": {
+     "n": 180,
+     "median": 5.0,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "gapfree_k0": {
+     "n": 276,
+     "median": 6.0,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "gapfree_k1": {
+     "n": 261,
+     "median": 4,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    },
+    "seqA_any": {
+     "n": 922,
+     "median": 4.0,
+     "le_cassette": 5,
+     "p": 0.005422993492407809,
+     "p_4dp": "0.0054"
+    },
+    "seqA_indel0": {
+     "n": 537,
+     "median": 5,
+     "le_cassette": 0,
+     "p": 0.0,
+     "p_4dp": "0.0000"
+    }
+   },
+   "two_flank_p_min": 0.0,
+   "two_flank_p_max": 0.018691588785046728,
+   "single_flank_p_max": 0.0
+  }
+ }
+}

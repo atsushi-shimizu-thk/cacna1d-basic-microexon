@@ -1,0 +1,6 @@
+species	locus	miniprot_id	score	contig	strand	start	end	inter_nt	query_end_A	mrna_start	mrna_end	state	cassette_aa	net
+Oryzias_latipes	locus1	MP000001	7061	NC_136243.1	+	29027810	29028846	1037	1262	28973868	29042125	cassette-		
+Oryzias_latipes	locus2	MP000002	7004	NC_136241.1	+	6947797	6949270	1474	1262	6899677	6961294	cassette+	LCVPKKDRML	+2
+Oryzias_latipes	locus3	MP000003	6465	NC_136259.1	+	17174468	17177387	2920	1262	17078798	17193018	cassette-		
+Oryzias_latipes	locus4	MP000004	6096	NC_136243.1	-	1187369	1187469	101	1262	1165663	1231741	cassette-		
+Oryzias_latipes	locus5	MP000005	5584	NC_136243.1	-	14786378	14786453	76	1262	14782114	14799342	cassette-		

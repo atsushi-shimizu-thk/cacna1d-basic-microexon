@@ -1,0 +1,38 @@
+{
+ "label": "Tursiops_truncatus",
+ "source": "R2_package_20260904",
+ "gff": "Tursiops_truncatus.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_011762595.1_mTurTru1.mat.Y_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_047043.1",
+   "strand": "+",
+   "interval_nt": 8458,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_047044.1",
+   "strand": "+",
+   "interval_nt": 13673,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_047055.1",
+   "strand": "+",
+   "interval_nt": 229,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  }
+ ],
+ "status": "ok"
+}

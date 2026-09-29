@@ -1,0 +1,11 @@
+species	order	paralog	state	cassette_aa	net	evidence	locus
+Electrophorus electricus	Gymnotiformes	cacna1da	cassette+	LFVKKKDRKL	+4	RefSeq annotation (GCF_041902795.1) locus	NC_137518.1
+Electrophorus electricus	Gymnotiformes	cacna1db	cassette-	-	-	RefSeq annotation; exonA->exonC joined directly (300nt)	NC_137516.1
+Ictalurus punctatus	Siluriformes	cacna1da	cassette+	LFVPKKERVL	+2	RefSeq annotation (GCF_001660625.3) locus	NC_030436.2
+Ictalurus punctatus	Siluriformes	cacna1db	cassette-	-	-	RefSeq annotation; exonA->exonC joined directly (273nt)	NC_030420.2
+Danio rerio	Cypriniformes	cacna1da	cassette+	ICVQKKDRML	+2	miniprot bracket; chr11 39.74Mb=within RefSeq cacna1da region (39.69-39.88Mb)	CM124817.1
+Danio rerio	Cypriniformes	cacna1db	cassette-	-	-	miniprot bracket; chr8 61.11Mb=within RefSeq cacna1db region (61.06-61.13Mb); 2852nt between anchors	CM124814.1
+Oryzias latipes	Beloniformes	cacna1da	cassette+	LCVPKKDRML	+2	miniprot bracket; chr5 6.95Mb=within RefSeq cacna1da region (6.90-6.97Mb)	NC_136241.1
+Oryzias latipes	Beloniformes	cacna1db	cassette-	-	-	miniprot bracket; chr7 29.03Mb=within RefSeq cacna1db region (28.97-29.06Mb); 1037nt between anchors	NC_136243.1
+Oncorhynchus mykiss	Salmoniformes	copy_with_module	cassette+	LCVEKKDRDP	+0	miniprot bracket; NC_048571.1 71.69Mb	NC_048571.1
+Oncorhynchus mykiss	Salmoniformes	cacna1da-annotated	cassette-	-	-	miniprot bracket; chr17 49.56Mb=within RefSeq cacna1da region but no cassette (Ss4R)	NC_048581.1

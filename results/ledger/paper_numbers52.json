@@ -1,0 +1,309 @@
+{
+ "N_taxa": 52,
+ "N_genomes": 51,
+ "pos3_V": "51/52",
+ "pos3_breaks": [
+  "Sarcophilus harrisii"
+ ],
+ "pos6_basic": "52/52",
+ "pos6_K": 51,
+ "pos6_notK": [
+  [
+   "Acipenser ruthenus",
+   "R"
+  ]
+ ],
+ "pos8_basic": "49/52",
+ "pos8_R": 48,
+ "pos8_other": [
+  [
+   "Sminthopsis crassicaudata",
+   "S"
+  ],
+  [
+   "Sarcophilus harrisii",
+   "S"
+  ],
+  [
+   "Rattus norvegicus",
+   "G"
+  ],
+  [
+   "Mesoplodon densirostris",
+   "K"
+  ]
+ ],
+ "pos8_breaks_er": [
+  [
+   "Sminthopsis crassicaudata",
+   "S",
+   "absent"
+  ],
+  [
+   "Sarcophilus harrisii",
+   "S",
+   "absent"
+  ],
+  [
+   "Rattus norvegicus",
+   "G",
+   "absent"
+  ]
+ ],
+ "pos3_breaks_er": [
+  [
+   "Sarcophilus harrisii",
+   "L",
+   "absent"
+  ]
+ ],
+ "net_min": -1,
+ "net_max": 4,
+ "net_le0": "27/52",
+ "net_le0_n": 27,
+ "acceptor_intact": 46,
+ "acceptor_broken": [
+  "Cricetulus griseus",
+  "Mesocricetus auratus",
+  "Peromyscus leucopus",
+  "Rattus norvegicus",
+  "Mus musculus"
+ ],
+ "pos8_basic_among_intact": "44/46",
+ "2x2": {
+  "present": [
+   13,
+   0
+  ],
+  "absent": [
+   9,
+   19
+  ],
+  "untested": [
+   3,
+   8
+  ]
+ },
+ "present_n": 13,
+ "absent_n": 28,
+ "untested_n": 11,
+ "present_list": [
+  [
+   "Leucoraja erinacea",
+   "+3"
+  ],
+  [
+   "Scyliorhinus retifer",
+   "+2"
+  ],
+  [
+   "Acipenser ruthenus",
+   "+3"
+  ],
+  [
+   "Polyodon spathula",
+   "+3"
+  ],
+  [
+   "Paramormyrops kingsleyae",
+   "+2"
+  ],
+  [
+   "Ictalurus punctatus",
+   "+2"
+  ],
+  [
+   "Electrophorus electricus",
+   "+4"
+  ],
+  [
+   "Latimeria chalumnae",
+   "+1"
+  ],
+  [
+   "Ambystoma mexicanum",
+   "+3"
+  ],
+  [
+   "Ornithorhynchus anatinus",
+   "+1"
+  ],
+  [
+   "Tachyglossus aculeatus",
+   "+2"
+  ],
+  [
+   "Sotalia guianensis",
+   "+1"
+  ],
+  [
+   "Tursiops truncatus",
+   "+1"
+  ]
+ ],
+ "lower_left": [
+  [
+   "Danio rerio",
+   "+2"
+  ],
+  [
+   "Oryzias latipes",
+   "+2"
+  ],
+  [
+   "Xenopus laevis",
+   "+2"
+  ],
+  [
+   "Xenopus tropicalis",
+   "+2"
+  ],
+  [
+   "Anolis carolinensis",
+   "+4"
+  ],
+  [
+   "Columba livia",
+   "+3"
+  ],
+  [
+   "Gallus gallus",
+   "+3"
+  ],
+  [
+   "Rattus norvegicus",
+   "+1"
+  ],
+  [
+   "Mus musculus",
+   "+1"
+  ]
+ ],
+ "evidence_class": {
+  "organ": [
+   "Leucoraja erinacea",
+   "Scyliorhinus retifer",
+   "Acipenser ruthenus",
+   "Polyodon spathula",
+   "Paramormyrops kingsleyae",
+   "Ictalurus punctatus",
+   "Electrophorus electricus",
+   "Latimeria chalumnae",
+   "Ambystoma mexicanum"
+  ],
+  "threshold": [
+   "Ornithorhynchus anatinus",
+   "Sotalia guianensis",
+   "Tursiops truncatus"
+  ],
+  "physiology": [
+   "Tachyglossus aculeatus"
+  ]
+ },
+ "evidence_counts": {
+  "organ": 9,
+  "threshold": 3,
+  "physiology": 1
+ },
+ "pos5_nonplacental_K": null,
+ "pos5_K_outside_theria": "19/19",
+ "pos5_outside_theria_nonK": [],
+ "theria_n": 33,
+ "theria_pos5": {
+  "Q": [
+   "Monodelphis domestica",
+   "Sminthopsis crassicaudata",
+   "Sarcophilus harrisii",
+   "Heterocephalus glaber",
+   "Cricetulus griseus",
+   "Mesocricetus auratus",
+   "Peromyscus leucopus",
+   "Rattus norvegicus",
+   "Homo sapiens",
+   "Pongo abelii",
+   "Macaca fascicularis",
+   "Loxodonta africana",
+   "Choloepus didactylus",
+   "Dasypus novemcinctus",
+   "Phoca vitulina",
+   "Sus scrofa",
+   "Bos taurus",
+   "Hippopotamus amphibius",
+   "Eubalaena glacialis",
+   "Balaenoptera musculus",
+   "Balaenoptera ricei",
+   "Physeter macrocephalus",
+   "Kogia breviceps",
+   "Phocoena sinus",
+   "Mesoplodon densirostris"
+  ],
+  "P": [
+   "Vombatus ursinus",
+   "Myotis brandtii"
+  ],
+  "R": [
+   "Mus musculus"
+  ],
+  "K": [
+   "Peponocephala electra",
+   "Lagenorhynchus albirostris",
+   "Sotalia guianensis",
+   "Tursiops truncatus",
+   "Pseudorca crassidens"
+  ]
+ },
+ "theria_pos5_counts": {
+  "Q": 25,
+  "P": 2,
+  "R": 1,
+  "K": 5
+ },
+ "marsupials": [
+  [
+   "Monodelphis domestica",
+   "IFVDQKERTL",
+   "+0",
+   "Q"
+  ],
+  [
+   "Sminthopsis crassicaudata",
+   "IFVDQKESTL",
+   "-1",
+   "Q"
+  ],
+  [
+   "Sarcophilus harrisii",
+   "IFLDQKESTL",
+   "-1",
+   "Q"
+  ],
+  [
+   "Vombatus ursinus",
+   "IFVDPKERTL",
+   "+0",
+   "P"
+  ]
+ ],
+ "muroidea_net": [
+  [
+   "Cricetulus griseus",
+   "0"
+  ],
+  [
+   "Mesocricetus auratus",
+   "0"
+  ],
+  [
+   "Peromyscus leucopus",
+   "0"
+  ],
+  [
+   "Rattus norvegicus",
+   "+1"
+  ],
+  [
+   "Mus musculus",
+   "+1"
+  ]
+ ]
+}

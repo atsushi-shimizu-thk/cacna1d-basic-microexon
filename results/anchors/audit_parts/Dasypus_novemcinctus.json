@@ -1,0 +1,20 @@
+{
+ "label": "Dasypus_novemcinctus",
+ "source": "R2_package_20260904",
+ "gff": "Dasypus_novemcinctus.gff",
+ "n_mrna": 1,
+ "n_loci": 1,
+ "genome": "GCF_030445035.2_mDasNov1.1.hap2_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_080698.1",
+   "strand": "+",
+   "interval_nt": 8572,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,12 @@
+{
+ "label": "Paramormyrops_kingsleyae",
+ "interval_nt": 1371,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFTDAWN",
+ "cassette_aa": "LFVPKKERTL",
+ "cassette_dna": "CTCTTTGTGCCAAAGAAGGAACGAACACTT",
+ "cassette_offset": 244,
+ "dist_from_exonA_end": 244,
+ "dist_to_interval_end": 1097,
+ "inner_anchor_like": []
+}

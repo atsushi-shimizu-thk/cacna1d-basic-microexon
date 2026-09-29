@@ -1,0 +1,6 @@
+species	locus	miniprot_id	score	contig	strand	start	end	inter_nt	query_end_A	mrna_start	mrna_end	state	cassette_aa	net
+Danio_rerio	locus1	MP000001	6986	CM124817.1	-	39740458	39746171	5714	1262	39712018	39863645	cassette+	ICVQKKDRML	+2
+Danio_rerio	locus2	MP000002	6894	CM124814.1	+	61106899	61109750	2852	1262	61064903	61119538	cassette-		
+Danio_rerio	locus3	MP000003	6537	CM124810.2	+	21014353	21015926	1574	1262	20931725	21026944	cassette-		
+Danio_rerio	locus4	MP000004	6114	CM124814.1	+	24913291	24913421	131	1262	24866727	24921684	cassette-		
+Danio_rerio	locus5	MP000005	5624	CM124814.1	-	52230563	52230692	130	1262	52218425	52261294	cassette-		

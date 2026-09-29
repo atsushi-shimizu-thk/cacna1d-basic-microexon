@@ -1,0 +1,38 @@
+{
+ "label": "Leucoraja_erinacea",
+ "source": "R2_package_20260904",
+ "gff": "Leucoraja_erinacea.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "JAMYXN01.fasta.gz",
+ "loci": [
+  {
+   "contig": "ENA|JAMYXN010000016|JAMYXN010000016.1",
+   "strand": "+",
+   "interval_nt": 10934,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|JAMYXN010000019|JAMYXN010000019.1",
+   "strand": "-",
+   "interval_nt": 11002,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|JAMYXN010000024|JAMYXN010000024.1",
+   "strand": "+",
+   "interval_nt": 6443,
+   "exonC_aa8": "GYFGDPWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  }
+ ],
+ "status": "ok"
+}

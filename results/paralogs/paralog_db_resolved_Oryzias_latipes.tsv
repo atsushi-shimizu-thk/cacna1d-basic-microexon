@@ -1,0 +1,6 @@
+species	locus	contig	start	state	cassette_aa	net	inter_nt
+Oryzias_latipes	locus1	NC_136243.1	29027810	cassette-			1037
+Oryzias_latipes	locus2	NC_136241.1	6947797	cassette+	LCVPKKDRML	+2	1474
+Oryzias_latipes	locus3	NC_136259.1	17174468	cassette-			2920
+Oryzias_latipes	locus4	NC_136243.1	1187369	cassette-			101
+Oryzias_latipes	locus5	NC_136243.1	14786378	cassette-			76

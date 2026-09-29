@@ -1,0 +1,12 @@
+{
+ "label": "Polyodon_spathula",
+ "interval_nt": 2263,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFTDAWN",
+ "cassette_aa": "LCVEKKKRVL",
+ "cassette_dna": "CTCTGTGTGGAAAAAAAGAAGAGAGTGCTA",
+ "cassette_offset": 639,
+ "dist_from_exonA_end": 639,
+ "dist_to_interval_end": 1594,
+ "inner_anchor_like": []
+}

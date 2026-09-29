@@ -1,0 +1,342 @@
+{
+ "pending_taxa": [],
+ "items": [
+  {
+   "section": "5.5",
+   "text": "A local audit of the 42 taxa",
+   "expected": 42,
+   "value": 42,
+   "value_recomputed_only": 42,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "recovered the recorded interval length in every case",
+   "expected": 0,
+   "value": 0,
+   "value_recomputed_only": 0,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "beginning with histidine rather than glycine in 8 of them",
+   "expected": 8,
+   "value": 8,
+   "value_recomputed_only": 8,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "in 2 of those (*Danio rerio*, *Oncorhynchus mykiss*)",
+   "expected": [
+    "Danio_rerio",
+    "Oncorhynchus_mykiss"
+   ],
+   "value": [
+    "Danio_rerio",
+    "Oncorhynchus_mykiss"
+   ],
+   "value_recomputed_only": [
+    "Danio_rerio",
+    "Oncorhynchus_mykiss"
+   ],
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "downstream of the detected cassette",
+   "expected": true,
+   "value": true,
+   "value_recomputed_only": true,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "in the remaining 6 no second anchor-like exon",
+   "expected": 6,
+   "value": 6,
+   "value_recomputed_only": 6,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "across 42 taxa",
+   "expected": 42,
+   "value": 42,
+   "value_recomputed_only": 42,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "this returns 1,013 windows",
+   "expected": 1013,
+   "value": 1013,
+   "value_recomputed_only": 1013,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "mean 24.1 per taxon",
+   "expected": 24.1,
+   "value": 24.1,
+   "value_recomputed_only": 24.1,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "range 1\u201375",
+   "expected": [
+    1,
+    75
+   ],
+   "value": [
+    1,
+    75
+   ],
+   "value_recomputed_only": [
+    1,
+    75
+   ],
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "is one in 31 taxa",
+   "expected": 31,
+   "value": 31,
+   "value_recomputed_only": 31,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "zero in the remaining 11",
+   "expected": 11,
+   "value": 11,
+   "value_recomputed_only": 11,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "the five Muroidea, the two dasyurids, and four teleosts",
+   "expected": [
+    5,
+    2,
+    4,
+    0
+   ],
+   "value": [
+    5,
+    2,
+    4,
+    0
+   ],
+   "value_recomputed_only": [
+    5,
+    2,
+    4,
+    0
+   ],
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "(*Electrophorus*, *Ictalurus*, *Oncorhynchus*, *Paramormyrops*)",
+   "expected": [
+    "Electrophorus electricus",
+    "Ictalurus punctatus",
+    "Oncorhynchus mykiss",
+    "Paramormyrops kingsleyae"
+   ],
+   "value": [
+    "Electrophorus electricus",
+    "Ictalurus punctatus",
+    "Oncorhynchus mykiss",
+    "Paramormyrops kingsleyae"
+   ],
+   "value_recomputed_only": [
+    "Electrophorus electricus",
+    "Ictalurus punctatus",
+    "Oncorhynchus mykiss",
+    "Paramormyrops kingsleyae"
+   ],
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "No taxon yields two core-satisfying windows",
+   "expected": true,
+   "value": true,
+   "value_recomputed_only": true,
+   "match": true,
+   "phrase_found_in_manuscript": null
+  },
+  {
+   "section": "5.5",
+   "text": "admits no additional core-satisfying window in any taxon",
+   "expected": [
+    [],
+    true
+   ],
+   "value": [
+    [],
+    true
+   ],
+   "value_recomputed_only": [
+    [],
+    true
+   ],
+   "match": true,
+   "phrase_found_in_manuscript": null
+  }
+ ],
+ "notes": {
+  "taxa_compared_with_T7_record": 34,
+  "loci_compared_with_T7_record": 97,
+  "not_audited": [
+   "Oryzias_latipes"
+  ],
+  "widening_check_scope": "exon C start of the representative locus of each taxon (anchor pattern match), not windows"
+ },
+ "values": {
+  "recomputed": {
+   "audit": {
+    "n_audited_ok": 42,
+    "not_read": [
+     "Oryzias_latipes"
+    ],
+    "interval_mismatches": 0,
+    "n_taxa_with_t7_record": 34,
+    "n_loci_with_t7_record": 97,
+    "H": 8,
+    "H_taxa": [
+     "Danio_rerio",
+     "Electrophorus_electricus",
+     "Ictalurus_punctatus",
+     "Leucoraja_erinacea",
+     "Mesocricetus_auratus",
+     "Oncorhynchus_mykiss",
+     "Paramormyrops_kingsleyae",
+     "Polyodon_spathula"
+    ],
+    "inner": [
+     "Danio_rerio",
+     "Oncorhynchus_mykiss"
+    ],
+    "n_inner": 2,
+    "remaining": 6,
+    "cassette_upstream": true
+   },
+   "corefree": {
+    "n_species": 42,
+    "total_windows": 1013,
+    "mean": 24.1,
+    "range": [
+     1,
+     75
+    ],
+    "one_core": 31,
+    "zero_core": 11,
+    "zero_core_taxa": [
+     "Cricetulus griseus",
+     "Electrophorus electricus",
+     "Ictalurus punctatus",
+     "Mesocricetus auratus",
+     "Mus musculus",
+     "Oncorhynchus mykiss",
+     "Paramormyrops kingsleyae",
+     "Peromyscus leucopus",
+     "Rattus norvegicus",
+     "Sarcophilus harrisii",
+     "Sminthopsis crassicaudata"
+    ],
+    "max_core": 1,
+    "zero_core_groups": [
+     5,
+     2,
+     4,
+     0
+    ],
+    "anchor_old_hits": 41,
+    "anchor_new_hits": 41,
+    "anchor_new_only": []
+   }
+  },
+  "filled": {
+   "audit": {
+    "n_audited_ok": 42,
+    "not_read": [
+     "Oryzias_latipes"
+    ],
+    "interval_mismatches": 0,
+    "n_taxa_with_t7_record": 34,
+    "n_loci_with_t7_record": 97,
+    "H": 8,
+    "H_taxa": [
+     "Danio_rerio",
+     "Electrophorus_electricus",
+     "Ictalurus_punctatus",
+     "Leucoraja_erinacea",
+     "Mesocricetus_auratus",
+     "Oncorhynchus_mykiss",
+     "Paramormyrops_kingsleyae",
+     "Polyodon_spathula"
+    ],
+    "inner": [
+     "Danio_rerio",
+     "Oncorhynchus_mykiss"
+    ],
+    "n_inner": 2,
+    "remaining": 6,
+    "cassette_upstream": true
+   },
+   "corefree": {
+    "n_species": 42,
+    "total_windows": 1013,
+    "mean": 24.1,
+    "range": [
+     1,
+     75
+    ],
+    "one_core": 31,
+    "zero_core": 11,
+    "zero_core_taxa": [
+     "Cricetulus griseus",
+     "Electrophorus electricus",
+     "Ictalurus punctatus",
+     "Mesocricetus auratus",
+     "Mus musculus",
+     "Oncorhynchus mykiss",
+     "Paramormyrops kingsleyae",
+     "Peromyscus leucopus",
+     "Rattus norvegicus",
+     "Sarcophilus harrisii",
+     "Sminthopsis crassicaudata"
+    ],
+    "max_core": 1,
+    "zero_core_groups": [
+     5,
+     2,
+     4,
+     0
+    ],
+    "anchor_old_hits": 41,
+    "anchor_new_hits": 41,
+    "anchor_new_only": []
+   }
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "label": "Xenopus_laevis",
+ "source": "R2_package_20260904",
+ "gff": "Xenopus_laevis.gff",
+ "n_mrna": 5,
+ "n_loci": 5,
+ "genome": "GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_054377.1",
+   "strand": "-",
+   "interval_nt": 2568,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_054378.1",
+   "strand": "-",
+   "interval_nt": 2719,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_054375.1",
+   "strand": "+",
+   "interval_nt": 23022,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_054376.1",
+   "strand": "-",
+   "interval_nt": 19416,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_054385.1",
+   "strand": "-",
+   "interval_nt": 280,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

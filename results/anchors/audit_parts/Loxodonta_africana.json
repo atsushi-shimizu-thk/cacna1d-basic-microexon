@@ -1,0 +1,29 @@
+{
+ "label": "Loxodonta_africana",
+ "source": "R2_package_20260904",
+ "gff": "Loxodonta_africana.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCA_032717405.1_LafrH1_LGv1.0_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "CM064767.1",
+   "strand": "+",
+   "interval_nt": 8182,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "CM064752.1",
+   "strand": "-",
+   "interval_nt": 24848,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

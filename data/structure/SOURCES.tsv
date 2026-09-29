@@ -1,0 +1,5 @@
+pdb_id	title	method	resolution_A	latest_revision	md5_uncompressed_cif	retrieved	used_for
+7UHF	Human L-type voltage-gated calcium channel Cav1.3 in the presence of cinnarizine at 3.1 Angstrom resolution	cryo-EM	3.1	2022-05-11	da5f77aa25344024c64a7c38ab484cfe	2026-09-01	reported values; Figure 2
+7UHG	Human L-type voltage-gated calcium channel Cav1.3 at 3.0 Angstrom resolution	cryo-EM	3.0	2022-05-11	3a266bbf18de99e1e7536c968d81cc7f	2026-09-01	consistency check
+8E59	Human L-type voltage-gated calcium channel Cav1.3 in the presence of Amiodarone at 3.1 Angstrom resolution	cryo-EM	3.1	2022-12-21	76ee70d12fafb0157d3a0ed489cafd4f	2026-09-01	consistency check
+8E5A	Human L-type voltage-gated calcium channel Cav1.3 treated with 1.4 mM Sofosbuvir at 3.3 Angstrom resolution	cryo-EM	3.3	2022-12-21	f48ac6e6877f876ab90ac1d81725ca7f	2026-09-01	consistency check

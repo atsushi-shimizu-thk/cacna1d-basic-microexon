@@ -1,0 +1,29 @@
+{
+ "label": "Rattus_norvegicus",
+ "source": "R2_package_20260904",
+ "gff": "Rattus_norvegicus.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCF_036323735.1_GRCr8_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_086034.1",
+   "strand": "-",
+   "interval_nt": 4879,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_086022.1",
+   "strand": "-",
+   "interval_nt": 13852,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

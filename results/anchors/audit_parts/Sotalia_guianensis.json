@@ -1,0 +1,29 @@
+{
+ "label": "Sotalia_guianensis",
+ "source": "R2_package_20260904",
+ "gff": "Sotalia_guianensis.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCA_059578245.1_Sgui_1.0_genomic.fna",
+ "loci": [
+  {
+   "contig": "CM184177.1",
+   "strand": "+",
+   "interval_nt": 8661,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "CM184178.1",
+   "strand": "-",
+   "interval_nt": 13691,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

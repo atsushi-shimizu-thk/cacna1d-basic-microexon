@@ -1,0 +1,543 @@
+{
+ "taxa": 52,
+ "net_recomputed_mismatches": 0,
+ "net": {
+  "ordered": {
+   "cost": "|a-b|",
+   "states": [
+    -2,
+    5
+   ],
+   "tree_length": 16,
+   "key_nodes": {
+    "Gnathostomata": [
+     2
+    ],
+    "Osteichthyes": [
+     2
+    ],
+    "Actinopterygii": [
+     2
+    ],
+    "Sarcopterygii": [
+     2
+    ],
+    "Tetrapoda": [
+     2
+    ],
+    "Amniota": [
+     2
+    ],
+    "Mammalia": [
+     1,
+     2
+    ],
+    "Theria": [
+     0
+    ],
+    "Marsupialia": [
+     0
+    ],
+    "Placentalia": [
+     0
+    ],
+    "Cetacea": [
+     0
+    ],
+    "Odontoceti": [
+     0
+    ],
+    "Delphinoidea": [
+     0
+    ],
+    "Delphinidae": [
+     1
+    ]
+   },
+   "all_internal_nodes": {
+    "Gnathostomata": [
+     2
+    ],
+    "Chondrichthyes": [
+     2
+    ],
+    "Osteichthyes": [
+     2
+    ],
+    "Actinopterygii": [
+     2
+    ],
+    "Acipenseriformes": [
+     3
+    ],
+    "Teleostei": [
+     2
+    ],
+    "Clupeocephala": [
+     2
+    ],
+    "Ostariophysi": [
+     2
+    ],
+    "Siluriphysi": [
+     2
+    ],
+    "Euteleosteomorpha": [
+     2
+    ],
+    "Sarcopterygii": [
+     2
+    ],
+    "Tetrapoda": [
+     2
+    ],
+    "Amphibia": [
+     2
+    ],
+    "Pipidae": [
+     2
+    ],
+    "Amniota": [
+     2
+    ],
+    "Reptilia": [
+     3
+    ],
+    "Aves": [
+     3
+    ],
+    "Mammalia": [
+     1,
+     2
+    ],
+    "Monotremata": [
+     1,
+     2
+    ],
+    "Theria": [
+     0
+    ],
+    "Marsupialia": [
+     0
+    ],
+    "Australidelphia": [
+     0
+    ],
+    "Dasyuromorphia": [
+     -1
+    ],
+    "Placentalia": [
+     0
+    ],
+    "Atlantogenata": [
+     0
+    ],
+    "Xenarthra": [
+     0
+    ],
+    "Boreoeutheria": [
+     0
+    ],
+    "Euarchontoglires": [
+     0
+    ],
+    "Primates": [
+     0
+    ],
+    "Hominidae": [
+     0
+    ],
+    "Rodentia": [
+     0
+    ],
+    "Muroidea": [
+     0
+    ],
+    "Cricetidae": [
+     0
+    ],
+    "Cricetinae": [
+     0
+    ],
+    "Murinae": [
+     1
+    ],
+    "Laurasiatheria": [
+     0
+    ],
+    "Carnivora_Cetart": [
+     0
+    ],
+    "Cetartiodactyla": [
+     0
+    ],
+    "Ruminantia_Whippo": [
+     0
+    ],
+    "Whippomorpha": [
+     0
+    ],
+    "Cetacea": [
+     0
+    ],
+    "Mysticeti": [
+     0
+    ],
+    "Balaenopteridae": [
+     0
+    ],
+    "Odontoceti": [
+     0
+    ],
+    "Physeteroidea": [
+     0
+    ],
+    "Ziphi_Delphinoidea": [
+     0
+    ],
+    "Delphinoidea": [
+     0
+    ],
+    "Delphinidae": [
+     1
+    ],
+    "Delphinidae_core": [
+     1
+    ],
+    "Globicephalinae": [
+     1
+    ],
+    "Delphininae": [
+     1
+    ]
+   },
+   "same_with_observed_state_range": true,
+   "observed_state_range": [
+    -1,
+    4
+   ]
+  },
+  "unordered": {
+   "cost": "0/1",
+   "states": [
+    -2,
+    5
+   ],
+   "tree_length": 13,
+   "key_nodes": {
+    "Gnathostomata": [
+     2,
+     3
+    ],
+    "Osteichthyes": [
+     2,
+     3
+    ],
+    "Actinopterygii": [
+     2,
+     3
+    ],
+    "Sarcopterygii": [
+     2,
+     3
+    ],
+    "Tetrapoda": [
+     2,
+     3
+    ],
+    "Amniota": [
+     2,
+     3
+    ],
+    "Mammalia": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "Theria": [
+     0
+    ],
+    "Marsupialia": [
+     0
+    ],
+    "Placentalia": [
+     0
+    ],
+    "Cetacea": [
+     0
+    ],
+    "Odontoceti": [
+     0
+    ],
+    "Delphinoidea": [
+     0
+    ],
+    "Delphinidae": [
+     1
+    ]
+   },
+   "all_internal_nodes": {
+    "Gnathostomata": [
+     2,
+     3
+    ],
+    "Chondrichthyes": [
+     2,
+     3
+    ],
+    "Osteichthyes": [
+     2,
+     3
+    ],
+    "Actinopterygii": [
+     2,
+     3
+    ],
+    "Acipenseriformes": [
+     3
+    ],
+    "Teleostei": [
+     2
+    ],
+    "Clupeocephala": [
+     2
+    ],
+    "Ostariophysi": [
+     2
+    ],
+    "Siluriphysi": [
+     2
+    ],
+    "Euteleosteomorpha": [
+     2
+    ],
+    "Sarcopterygii": [
+     2,
+     3
+    ],
+    "Tetrapoda": [
+     2,
+     3
+    ],
+    "Amphibia": [
+     2,
+     3
+    ],
+    "Pipidae": [
+     2
+    ],
+    "Amniota": [
+     2,
+     3
+    ],
+    "Reptilia": [
+     2,
+     3,
+     4
+    ],
+    "Aves": [
+     3
+    ],
+    "Mammalia": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "Monotremata": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "Theria": [
+     0
+    ],
+    "Marsupialia": [
+     0
+    ],
+    "Australidelphia": [
+     0
+    ],
+    "Dasyuromorphia": [
+     -1
+    ],
+    "Placentalia": [
+     0
+    ],
+    "Atlantogenata": [
+     0
+    ],
+    "Xenarthra": [
+     0
+    ],
+    "Boreoeutheria": [
+     0
+    ],
+    "Euarchontoglires": [
+     0
+    ],
+    "Primates": [
+     0
+    ],
+    "Hominidae": [
+     0
+    ],
+    "Rodentia": [
+     0
+    ],
+    "Muroidea": [
+     0
+    ],
+    "Cricetidae": [
+     0
+    ],
+    "Cricetinae": [
+     0
+    ],
+    "Murinae": [
+     1
+    ],
+    "Laurasiatheria": [
+     0
+    ],
+    "Carnivora_Cetart": [
+     0
+    ],
+    "Cetartiodactyla": [
+     0
+    ],
+    "Ruminantia_Whippo": [
+     0
+    ],
+    "Whippomorpha": [
+     0
+    ],
+    "Cetacea": [
+     0
+    ],
+    "Mysticeti": [
+     0
+    ],
+    "Balaenopteridae": [
+     0
+    ],
+    "Odontoceti": [
+     0
+    ],
+    "Physeteroidea": [
+     0
+    ],
+    "Ziphi_Delphinoidea": [
+     0
+    ],
+    "Delphinoidea": [
+     0
+    ],
+    "Delphinidae": [
+     1
+    ],
+    "Delphinidae_core": [
+     1
+    ],
+    "Globicephalinae": [
+     1
+    ],
+    "Delphininae": [
+     1
+    ]
+   },
+   "same_with_observed_state_range": true,
+   "observed_state_range": [
+    -1,
+    4
+   ]
+  }
+ },
+ "pos5": {
+  "cost": "0/1",
+  "states": [
+   "K",
+   "P",
+   "Q",
+   "R"
+  ],
+  "tree_length": 5,
+  "key_nodes": {
+   "Gnathostomata": [
+    "K"
+   ],
+   "Osteichthyes": [
+    "K"
+   ],
+   "Actinopterygii": [
+    "K"
+   ],
+   "Sarcopterygii": [
+    "K"
+   ],
+   "Tetrapoda": [
+    "K"
+   ],
+   "Amniota": [
+    "K"
+   ],
+   "Mammalia": [
+    "K"
+   ],
+   "Theria": [
+    "Q"
+   ],
+   "Marsupialia": [
+    "Q"
+   ],
+   "Placentalia": [
+    "Q"
+   ],
+   "Cetacea": [
+    "Q"
+   ],
+   "Odontoceti": [
+    "Q"
+   ],
+   "Delphinoidea": [
+    "Q"
+   ],
+   "Delphinidae": [
+    "K"
+   ]
+  },
+  "internal_nodes_outside_Theria_all_K": true,
+  "n_internal_nodes_outside_Theria": 19,
+  "internal_node_changes": [
+   {
+    "branch_to": "Theria",
+    "from": "K",
+    "to": "Q"
+   },
+   {
+    "branch_to": "Delphinidae",
+    "from": "Q",
+    "to": "K"
+   }
+  ],
+  "tip_changes": [
+   {
+    "tip": "Vombatus ursinus",
+    "from": "Q",
+    "to": "P"
+   },
+   {
+    "tip": "Mus musculus",
+    "from": "Q",
+    "to": "R"
+   },
+   {
+    "tip": "Myotis brandtii",
+    "from": "Q",
+    "to": "P"
+   }
+  ]
+ }
+}

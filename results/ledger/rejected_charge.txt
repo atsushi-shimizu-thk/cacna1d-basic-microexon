@@ -1,0 +1,25 @@
+taxa scanned 27 / all in-frame AG..GT 30-nt windows (accepted and rejected) 339
+net charge distribution:
+   -3 :    2 negative
+   -2 :   21 negative
+   -1 :   49 negative
+   +0 :  110
+   +1 :   87
+   +2 :   46
+   +3 :   17
+   +4 :    6
+   +5 :    1
+
+negative windows 72
+   Acipenser ruthenus       DRTNSDPIEH -2
+   Acipenser ruthenus       HCHPTPQSDA -1
+   Acipenser ruthenus       NHLDSGSYPS -1
+   Bos taurus               FSDPQYLFIG -1
+   Bos taurus               LPEGTLPMAH -1
+   Bos taurus               AHCPWHTCES -1
+   Bos taurus               LGGEFSGQGE -2
+   Bos taurus               ECGGTRAGDG -1
+   Bos taurus               TASQEEGFRP -1
+   Bos taurus               FISECIYLSD -2
+   Bos taurus               ACLECGLLMT -1
+   Bos taurus               PQHSVVGDPP -1

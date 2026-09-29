@@ -1,0 +1,95 @@
+{
+ "pairwise_30mer": [
+  {
+   "pair": "Mus x Rattus",
+   "substitutions": 0,
+   "aligned": 29,
+   "indel_events": 2,
+   "score": 48
+  },
+  {
+   "pair": "Mus x Peromyscus",
+   "substitutions": 1,
+   "aligned": 30,
+   "indel_events": 0,
+   "score": 55
+  },
+  {
+   "pair": "Mus x Cricetulus",
+   "substitutions": 2,
+   "aligned": 30,
+   "indel_events": 0,
+   "score": 50
+  },
+  {
+   "pair": "Rattus x Peromyscus",
+   "substitutions": 0,
+   "aligned": 29,
+   "indel_events": 2,
+   "score": 48
+  },
+  {
+   "pair": "Rattus x Cricetulus",
+   "substitutions": 1,
+   "aligned": 29,
+   "indel_events": 2,
+   "score": 43
+  },
+  {
+   "pair": "Peromyscus x Cricetulus",
+   "substitutions": 1,
+   "aligned": 30,
+   "indel_events": 0,
+   "score": 55
+  },
+  {
+   "pair": "Bos x Hippopotamus",
+   "substitutions": 0,
+   "aligned": 30,
+   "indel_events": 0,
+   "score": 60
+  },
+  {
+   "pair": "Physeter x Kogia",
+   "substitutions": 0,
+   "aligned": 30,
+   "indel_events": 0,
+   "score": 60
+  }
+ ],
+ "ancestral": "Peromyscus_leucopus",
+ "elements_vs_ancestral": [
+  {
+   "species": "Mus_musculus",
+   "element_nt": 31,
+   "substitutions": 1,
+   "indel_events": 1,
+   "changes": [
+    "A14G"
+   ]
+  },
+  {
+   "species": "Rattus_norvegicus",
+   "element_nt": 30,
+   "substitutions": 0,
+   "indel_events": 2,
+   "changes": []
+  },
+  {
+   "species": "Cricetulus_griseus",
+   "element_nt": 30,
+   "substitutions": 1,
+   "indel_events": 0,
+   "changes": [
+    "A1C"
+   ]
+  }
+ ],
+ "observed_substitutions": 2,
+ "observed_indel_events": 3,
+ "rattus_vs_peromyscus": {
+  "gapped_score": 48,
+  "ungapped_score": 25,
+  "ungapped_mismatches": 7
+ }
+}

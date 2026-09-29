@@ -1,0 +1,38 @@
+{
+ "label": "Xenopus_tropicalis",
+ "source": "R2_package_20260904",
+ "gff": "Xenopus_tropicalis.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_030680.2",
+   "strand": "-",
+   "interval_nt": 3038,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_030679.2",
+   "strand": "-",
+   "interval_nt": 25059,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_030684.2",
+   "strand": "-",
+   "interval_nt": 904,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

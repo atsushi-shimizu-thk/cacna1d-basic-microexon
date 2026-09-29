@@ -1,0 +1,138 @@
+species	state	note	contig	strand	intron_nt	cassette	net
+Leucoraja erinacea [locus 1]	present		ENA|JAMYXN010000016|JAMYXN010000016.1	+	10934	VCVKKKERWL	3
+Leucoraja erinacea [locus 2]	absent		ENA|JAMYXN010000019|JAMYXN010000019.1	-	11002	LFCAPVIKWL	1
+Leucoraja erinacea [locus 3]	absent		ENA|JAMYXN010000024|JAMYXN010000024.1	+	6443	HFHPRHPLSL	1
+Leucoraja erinacea	present	species call	ENA|JAMYXN010000016|JAMYXN010000016.1	+	10934	VCVKKKERWL	3
+Acipenser ruthenus	NA	no-bracket					
+Polyodon spathula [locus 1]	present		ENA|JADDYA010000669|JADDYA010000669.1	+	2263	LCVEKKKRVL	3
+Polyodon spathula [locus 2]	absent		ENA|JADDYA010000858|JADDYA010000858.1	-	1693		
+Polyodon spathula [locus 3]	absent		ENA|JADDYA010000285|JADDYA010000285.1	-	12287	TLFRKKTLFI	3
+Polyodon spathula [locus 4]	absent		ENA|JADDYA010002076|JADDYA010002076.1	+	849	QKRGKDRFSS	3
+Polyodon spathula [locus 5]	absent		ENA|JADDYA010000355|JADDYA010000355.1	-	8212	TFTNLYIALL	0
+Polyodon spathula [locus 6]	absent		ENA|JADDYA010000941|JADDYA010000941.1	-	239	IKMKPCFPYA	2
+Polyodon spathula [locus 7]	absent		ENA|JADDYA010000942|JADDYA010000942.1	-	239	IKMKPCFPYA	2
+Polyodon spathula	present	species call	ENA|JADDYA010000669|JADDYA010000669.1	+	2263	LCVEKKKRVL	3
+Paramormyrops kingsleyae [locus 1]	absent		NC_132802.1	-	4342	HFSGKSNPIT	1
+Paramormyrops kingsleyae [locus 2]	absent		NC_132799.1	-	4500	YTVTTPSSHS	0
+Paramormyrops kingsleyae [locus 3]	absent		NC_132802.1	+	204		
+Paramormyrops kingsleyae [locus 4]	present		NC_132804.1	+	1371	LFVPKKERTL	2
+Paramormyrops kingsleyae [locus 5]	absent		NC_132804.1	-	160		
+Paramormyrops kingsleyae	present	species call	NC_132804.1	+	1371	LFVPKKERTL	2
+Danio rerio [locus 1]	present		CM124817.1	-	5714	ICVQKKDRML	2
+Danio rerio [locus 2]	absent		CM124814.1	+	2852	RLKTPSCVDD	0
+Danio rerio [locus 3]	absent		CM124810.2	+	1574	TSRITWQPFP	1
+Danio rerio [locus 4]	absent		CM124814.1	+	131		
+Danio rerio [locus 5]	absent		CM124814.1	-	130		
+Danio rerio	present	species call	CM124817.1	-	5714	ICVQKKDRML	2
+Ictalurus punctatus [locus 1]	absent		NC_030420.2	+	1727	RKVFSPENLP	1
+Ictalurus punctatus [locus 2]	present		NC_030436.2	-	2333	LFVPKKERVL	2
+Ictalurus punctatus [locus 3]	absent		NC_030434.2	+	15482	YDSQKAQFCL	0
+Ictalurus punctatus [locus 4]	absent		NC_030420.2	+	135		
+Ictalurus punctatus [locus 5]	absent		NC_030420.2	+	116		
+Ictalurus punctatus	present	species call	NC_030436.2	-	2333	LFVPKKERVL	2
+Electrophorus electricus [locus 1]	absent		NC_137516.1	+	1174	GSTRNLLFLI	1
+Electrophorus electricus [locus 2]	absent		NC_137500.1	-	3656	YVEELPMTRL	-1
+Electrophorus electricus [locus 3]	absent		NC_137521.1	-	132		
+Electrophorus electricus [locus 4]	present		NC_137518.1	-	1413	LFVKKKDRKL	4
+Electrophorus electricus [locus 5]	absent		NC_137516.1	+	272		
+Electrophorus electricus	present	species call	NC_137518.1	-	1413	LFVKKKDRKL	4
+Oncorhynchus mykiss [locus 1]	absent		NC_048580.1	-	863	HCVGTVSVRD	0
+Oncorhynchus mykiss [locus 2]	absent		NC_048573.1	+	1336	TSATQMLFLL	0
+Oncorhynchus mykiss [locus 3]	present		NC_048571.1	-	1642	LCVEKKDRDP	0
+Oncorhynchus mykiss [locus 4]	absent		NC_048581.1	+	1685	MHLTCRYRLK	3
+Oncorhynchus mykiss [locus 5]	absent		NC_048585.1	+	10227	ESVRFLVVLL	0
+Oncorhynchus mykiss [locus 6]	absent		NC_048573.1	+	229		
+Oncorhynchus mykiss [locus 7]	absent		NC_048579.1	+	8534	ESVRFLVVLL	0
+Oncorhynchus mykiss	present	species call	NC_048571.1	-	1642	LCVEKKDRDP	0
+Latimeria chalumnae [locus 1]	present		NC_088152.1	+	11077	VCVEKKERWL	1
+Latimeria chalumnae [locus 2]	absent		NC_088145.1	+	45073	PERRLKEESS	0
+Latimeria chalumnae [locus 3]	absent		NC_088143.1	+	629	ITQAVHRNPL	1
+Latimeria chalumnae [locus 4]	absent		NC_088162.1	+	2055	QCIPHRRLIL	2
+Latimeria chalumnae	present	species call	NC_088152.1	+	11077	VCVEKKERWL	1
+Ambystoma mexicanum	NA	no miniprot output					
+Ornithorhynchus anatinus [locus 1]	present		NC_041749.1	-	6230	IFVDKKERTF	1
+Ornithorhynchus anatinus [locus 2]	absent		NC_041752.1	-	5278	HRSRYKIINS	3
+Ornithorhynchus anatinus [locus 3]	absent		NC_041733.1	+	288		
+Ornithorhynchus anatinus	present	species call	NC_041749.1	-	6230	IFVDKKERTF	1
+Tachyglossus aculeatus [locus 1]	present		NC_052101.1	-	6244	IFVNKKERTF	2
+Tachyglossus aculeatus [locus 2]	absent		NC_052071.1	-	280	ESVQTLRKKS	2
+Tachyglossus aculeatus [locus 3]	absent		NC_052092.1	+	5455	HRGRCKIINS	3
+Tachyglossus aculeatus	present	species call	NC_052101.1	-	6244	IFVNKKERTF	2
+Heterocephalus glaber [locus 1]	present		OX090949.1	+	11541	IFVDQKERTF	0
+Heterocephalus glaber	present	species call	OX090949.1	+	11541	IFVDQKERTF	0
+Cricetulus griseus [locus 1]	absent		NW_023276807.1	+	5599	QLVRAPLLSW	1
+Cricetulus griseus [locus 2]	absent		NC_048604.1	+	249	EAYSTVRAGE	-1
+Cricetulus griseus [locus 3]	absent		NC_048601.1	+	14127	KETKKERKKL	4
+Cricetulus griseus	absent	species call	NW_023276807.1	+	5599		
+Mesocricetus auratus [locus 1]	absent		NW_004801678.1	-	2622	SAQAHKAQRL	2
+Mesocricetus auratus [locus 2]	absent		NW_004801786.1	+	245		
+Mesocricetus auratus [locus 3]	absent?		NW_004801609.1	+	14198	DVVGSKRSLL	1
+Mesocricetus auratus	absent?	species call	NW_004801609.1	+	14198		
+Peromyscus leucopus [locus 1]	absent		NC_051070.1	+	6280	IFLICQISLF	0
+Peromyscus leucopus [locus 2]	absent		NC_051083.1	-	241	EAHSTALGGG	-1
+Peromyscus leucopus	absent	species call	NC_051070.1	+	6280		
+Rattus norvegicus [locus 1]	absent		NC_086034.1	-	4879	ISRKKKSSQR	5
+Rattus norvegicus [locus 2]	absent		NC_086022.1	-	13852	TGVSFPCRSS	1
+Rattus norvegicus	absent	species call	NC_086034.1	-	4879		
+Mus musculus [locus 1]	absent		OZ077255.1	-	5413	PRKHKYTSEL	2
+Mus musculus [locus 2]	absent		OZ077247.1	-	14135	TFHHCFHRFL	1
+Mus musculus	absent	species call	OZ077255.1	-	5413		
+Loxodonta africana [locus 1]	present		CM064767.1	+	8182	IFVDQKERTL	0
+Loxodonta africana [locus 2]	absent		CM064752.1	-	24848	RAERQKEGEV	0
+Loxodonta africana	present	species call	CM064767.1	+	8182	IFVDQKERTL	0
+Choloepus didactylus [locus 1]	present		NC_051307.1	+	22105	IFVDQKERTF	0
+Choloepus didactylus [locus 2]	absent		NC_051314.1	+	22258	QSRSIPERQL	1
+Choloepus didactylus [locus 3]	absent		NC_051334.1	+	252		
+Choloepus didactylus	present	species call	NC_051307.1	+	22105	IFVDQKERTF	0
+Dasypus novemcinctus [locus 1]	present		NC_080698.1	+	8572	VFVDQKERTL	0
+Dasypus novemcinctus	present	species call	NC_080698.1	+	8572	VFVDQKERTL	0
+Sus scrofa [locus 1]	present		NC_010455.5	+	8307	IFVEQKERTL	0
+Sus scrofa	present	species call	NC_010455.5	+	8307	IFVEQKERTL	0
+Bos taurus [locus 1]	present		NC_037349.1	-	9705	IFVDQKERTL	0
+Bos taurus [locus 2]	absent		NC_037332.1	+	7987	IGSLFSDRIL	0
+Bos taurus	present	species call	NC_037349.1	-	9705	IFVDQKERTL	0
+Hippopotamus amphibius [locus 1]	present		NC_080198.1	-	9255	IFVDQKERTL	0
+Hippopotamus amphibius [locus 2]	absent		NC_080203.1	+	228	GVMRLGRKRD	3
+Hippopotamus amphibius	present	species call	NC_080198.1	-	9255	IFVDQKERTL	0
+Eubalaena glacialis [locus 1]	present		NC_083722.1	+	8324	IFVDQKERTL	0
+Eubalaena glacialis [locus 2]	absent		NC_083736.1	-	229		
+Eubalaena glacialis [locus 3]	absent		NC_083726.1	+	13254	RHPRPESRSR	3
+Eubalaena glacialis	present	species call	NC_083722.1	+	8324	IFVDQKERTL	0
+Balaenoptera musculus [locus 1]	present		NC_045795.1	+	8217	IFVDQKERTL	0
+Balaenoptera musculus	present	species call	NC_045795.1	+	8217	IFVDQKERTL	0
+Balaenoptera ricei [locus 1]	present		NC_082649.1	+	8222	IFVDQKERTL	0
+Balaenoptera ricei [locus 2]	absent		NC_082660.1	-	229		
+Balaenoptera ricei	present	species call	NC_082649.1	+	8222	IFVDQKERTL	0
+Physeter macrocephalus [locus 1]	present		NC_041231.1	-	8483	IFVDQKERTL	0
+Physeter macrocephalus [locus 2]	absent		NC_041234.1	+	234		
+Physeter macrocephalus	present	species call	NC_041231.1	-	8483	IFVDQKERTL	0
+Kogia breviceps [locus 1]	present		NC_081319.1	-	8538	IFVDQKERTL	0
+Kogia breviceps [locus 2]	absent		NC_081330.1	+	231		
+Kogia breviceps	present	species call	NC_081319.1	-	8538	IFVDQKERTL	0
+Phocoena sinus [locus 1]	present		NC_045773.1	-	8423	LFVDQKERTL	0
+Phocoena sinus [locus 2]	absent		NC_045784.1	-	231		
+Phocoena sinus	present	species call	NC_045773.1	-	8423	LFVDQKERTL	0
+Peponocephala electra [locus 1]	present		CM121042.1	+	8456	LFVDKKERTL	1
+Peponocephala electra [locus 2]	absent		CM121054.1	+	229		
+Peponocephala electra	present	species call	CM121042.1	+	8456	LFVDKKERTL	1
+Lagenorhynchus albirostris [locus 1]	present		NC_083104.1	-	8987	LFVDKKERTL	1
+Lagenorhynchus albirostris [locus 2]	absent		NC_083116.1	+	229		
+Lagenorhynchus albirostris	present	species call	NC_083104.1	-	8987	LFVDKKERTL	1
+Tursiops truncatus [locus 1]	present		NC_047043.1	+	8458	LFVDKKERTL	1
+Tursiops truncatus [locus 2]	absent		NC_047044.1	+	13673	TPVDPSHHRP	0
+Tursiops truncatus [locus 3]	absent		NC_047055.1	+	229		
+Tursiops truncatus	present	species call	NC_047043.1	+	8458	LFVDKKERTL	1
+Pseudorca crassidens [locus 1]	present		NC_090305.1	+	8449	LFVDKKERTL	1
+Pseudorca crassidens [locus 2]	absent		NC_090306.1	-	13653	VCVRVCVCMC	1
+Pseudorca crassidens [locus 3]	absent		NC_090317.1	+	229		
+Pseudorca crassidens	present	species call	NC_090305.1	+	8449	LFVDKKERTL	1
+Mesoplodon densirostris [locus 1]	present		NC_082670.1	+	8449	IFVDQKEKTL	0
+Mesoplodon densirostris [locus 2]	absent		NC_082681.1	+	229		
+Mesoplodon densirostris	present	species call	NC_082670.1	+	8449	IFVDQKEKTL	0
+Sotalia guianensis [locus 1]	present		CM184177.1	+	8661	LFVDKKERTL	1
+Sotalia guianensis [locus 2]	absent		CM184178.1	-	13691	TPVDPSHHRP	0
+Sotalia guianensis	present	species call	CM184177.1	+	8661	LFVDKKERTL	1
+Platanista gangetica [locus 1]	present		JBLRPT010000012.1	-	8707	IFVDQKERTL	0
+Platanista gangetica [locus 2]	absent		JBLRPT010000011.1	+	13266	TPETQKSRAR	2
+Platanista gangetica	present	species call	JBLRPT010000012.1	-	8707	IFVDQKERTL	0
+Ichthyophis bannanicus	NA	no miniprot output					

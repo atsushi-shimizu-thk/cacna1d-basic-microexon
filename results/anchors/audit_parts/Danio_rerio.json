@@ -1,0 +1,56 @@
+{
+ "label": "Danio_rerio",
+ "source": "R2_package_20260904",
+ "gff": "Danio_rerio.gff",
+ "n_mrna": 5,
+ "n_loci": 5,
+ "genome": "GCA_052040795.2_GRCz13ab_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "CM124817.1",
+   "strand": "-",
+   "interval_nt": 5714,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "CM124814.1",
+   "strand": "+",
+   "interval_nt": 2852,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "CM124810.2",
+   "strand": "+",
+   "interval_nt": 1574,
+   "exonC_aa8": "HYFVDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "CM124814.1",
+   "strand": "+",
+   "interval_nt": 131,
+   "exonC_aa8": "HYFVDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "CM124814.1",
+   "strand": "-",
+   "interval_nt": 130,
+   "exonC_aa8": "HYFIDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

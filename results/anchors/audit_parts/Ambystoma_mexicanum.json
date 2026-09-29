@@ -1,0 +1,20 @@
+{
+ "label": "Ambystoma_mexicanum",
+ "source": "R2_package_20260904",
+ "gff": "Ambystoma_mexicanum.gff",
+ "n_mrna": 1,
+ "n_loci": 1,
+ "genome": "GCF_040938575.1_AmexF1_CACNA1D_locus.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_090923.1_CACNA1D_locus",
+   "strand": "+",
+   "interval_nt": 35494,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  }
+ ],
+ "status": "ok"
+}

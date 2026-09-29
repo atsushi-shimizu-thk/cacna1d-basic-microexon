@@ -1,0 +1,35 @@
+{
+ "quartet": "((Mus,Rattus),(Peromyscus,Cricetulus))",
+ "internal_branch": 0.03493656633356005,
+ "subtree_length": 0.2810850257173136,
+ "subtree_length_4dp": "0.2811",
+ "expected_substitutions": 8.432550771519407,
+ "expected_2dp": "8.43",
+ "observed_substitutions": 2,
+ "poisson_P_le_observed": 0.00979201353933983,
+ "P_4dp": "0.0098",
+ "suppression_fold": 4.216275385759704,
+ "min_P_muroidea": 0.00021766556654653478,
+ "indel_rate_mus_rattus": 0.029411764705882353,
+ "expected_indel_events": 1.6745490893797403,
+ "expected_indel_2dp": "1.67",
+ "observed_indel_events": 3,
+ "ceiling": {
+  "Physeter x Kogia": {
+   "rate": 0.027607361963190184,
+   "percent_1dp": "2.8%",
+   "percent_2dp": "2.76%",
+   "min_P_poisson": 0.436825770062579,
+   "min_P_binomial": 0.43176741596867296,
+   "verdict": "indeterminate"
+  },
+  "Bos x Hippopotamus": {
+   "rate": 0.1554845580404686,
+   "percent_1dp": "15.5%",
+   "percent_2dp": "15.55%",
+   "min_P_poisson": 0.009423612783889026,
+   "min_P_binomial": 0.006283879545586081,
+   "verdict": "testable"
+  }
+ }
+}

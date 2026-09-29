@@ -1,0 +1,382 @@
+{
+ "n_taxa_scanned": 27,
+ "n_windows": 339,
+ "charge_distribution": {
+  "-3": 2,
+  "-2": 21,
+  "-1": 49,
+  "+0": 110,
+  "+1": 87,
+  "+2": 46,
+  "+3": 17,
+  "+4": 6,
+  "+5": 1
+ },
+ "n_negative": 72,
+ "n_minus3": 2,
+ "frac_negative": 0.2124,
+ "negatives": [
+  [
+   "Acipenser ruthenus",
+   "DRTNSDPIEH",
+   -2
+  ],
+  [
+   "Acipenser ruthenus",
+   "HCHPTPQSDA",
+   -1
+  ],
+  [
+   "Acipenser ruthenus",
+   "NHLDSGSYPS",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "FSDPQYLFIG",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "LPEGTLPMAH",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "AHCPWHTCES",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "LGGEFSGQGE",
+   -2
+  ],
+  [
+   "Bos taurus",
+   "ECGGTRAGDG",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "TASQEEGFRP",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "FISECIYLSD",
+   -2
+  ],
+  [
+   "Bos taurus",
+   "ACLECGLLMT",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "PQHSVVGDPP",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "EGQWVFTGLC",
+   -1
+  ],
+  [
+   "Bos taurus",
+   "EGLLLPQLGV",
+   -1
+  ],
+  [
+   "Dasypus novemcinctus",
+   "QECFLDTLCH",
+   -2
+  ],
+  [
+   "Dasypus novemcinctus",
+   "EATGEETSNF",
+   -3
+  ],
+  [
+   "Dasypus novemcinctus",
+   "LPALVVDFCP",
+   -1
+  ],
+  [
+   "Dasypus novemcinctus",
+   "WVVLSYDEIM",
+   -2
+  ],
+  [
+   "Dasypus novemcinctus",
+   "LLEVMDWVFL",
+   -2
+  ],
+  [
+   "Dasypus novemcinctus",
+   "QESSRICGTD",
+   -1
+  ],
+  [
+   "Hippopotamus amphibius",
+   "GCGPDTPCSF",
+   -1
+  ],
+  [
+   "Hippopotamus amphibius",
+   "LDLSGIMDIS",
+   -2
+  ],
+  [
+   "Hippopotamus amphibius",
+   "LTTVSLQVEG",
+   -1
+  ],
+  [
+   "Hippopotamus amphibius",
+   "EGTGSPGLQA",
+   -1
+  ],
+  [
+   "Hippopotamus amphibius",
+   "NPVDPSHHHP",
+   -1
+  ],
+  [
+   "Hippopotamus amphibius",
+   "DLNPDTLPPG",
+   -2
+  ],
+  [
+   "Hippopotamus amphibius",
+   "GLTAGSETAF",
+   -1
+  ],
+  [
+   "Hippopotamus amphibius",
+   "ALALGPQDRE",
+   -1
+  ],
+  [
+   "Latimeria chalumnae",
+   "TEWEEQRKQT",
+   -1
+  ],
+  [
+   "Latimeria chalumnae",
+   "LAVAADEVLR",
+   -1
+  ],
+  [
+   "Latimeria chalumnae",
+   "DEVNSDRTIP",
+   -2
+  ],
+  [
+   "Latimeria chalumnae",
+   "LYNYVQENKD",
+   -1
+  ],
+  [
+   "Latimeria chalumnae",
+   "GTCAWPWHSE",
+   -1
+  ],
+  [
+   "Leucoraja erinacea",
+   "HLEYIISTVS",
+   -1
+  ],
+  [
+   "Leucoraja erinacea",
+   "WFGICHHCDV",
+   -1
+  ],
+  [
+   "Leucoraja erinacea",
+   "REGWEGTANA",
+   -1
+  ],
+  [
+   "Leucoraja erinacea",
+   "VPVIQSHLDF",
+   -1
+  ],
+  [
+   "Loxodonta africana",
+   "KKEGGENWEF",
+   -1
+  ],
+  [
+   "Loxodonta africana",
+   "SSSVESEKVL",
+   -1
+  ],
+  [
+   "Loxodonta africana",
+   "LGESKNSGDC",
+   -1
+  ],
+  [
+   "Loxodonta africana",
+   "WGLCEKESIL",
+   -1
+  ],
+  [
+   "Loxodonta africana",
+   "LPDPNAHISL",
+   -1
+  ],
+  [
+   "Loxodonta africana",
+   "IAKRFHDPEE",
+   -1
+  ],
+  [
+   "Mesoplodon densirostris",
+   "GSFPDLPFPT",
+   -1
+  ],
+  [
+   "Mesoplodon densirostris",
+   "LGGEWGSWIL",
+   -1
+  ],
+  [
+   "Mesoplodon densirostris",
+   "HQAVGPGQAD",
+   -1
+  ],
+  [
+   "Mesoplodon densirostris",
+   "PVKDQEMEEK",
+   -2
+  ],
+  [
+   "Mesoplodon densirostris",
+   "SLAGDEAPAP",
+   -2
+  ],
+  [
+   "Mesoplodon densirostris",
+   "LNSTEETRAD",
+   -2
+  ],
+  [
+   "Mesoplodon densirostris",
+   "TPVDPSHHHP",
+   -1
+  ],
+  [
+   "Mesoplodon densirostris",
+   "DSNPDTLPLQ",
+   -2
+  ],
+  [
+   "Mesoplodon densirostris",
+   "MGDNRCVCEC",
+   -1
+  ],
+  [
+   "Mus musculus",
+   "DSSWAVSIPA",
+   -1
+  ],
+  [
+   "Mus musculus",
+   "EVTYPQSEGA",
+   -2
+  ],
+  [
+   "Mus musculus",
+   "IDIDLKHIYD",
+   -2
+  ],
+  [
+   "Mus musculus",
+   "HRADIFDDES",
+   -3
+  ],
+  [
+   "Mus musculus",
+   "GTLDVQVPLL",
+   -1
+  ],
+  [
+   "Mus musculus",
+   "EKQNPEFCNG",
+   -1
+  ],
+  [
+   "Mus musculus",
+   "LPPDYWSECF",
+   -2
+  ],
+  [
+   "Mus musculus",
+   "MPGNLESPFP",
+   -1
+  ],
+  [
+   "Paramormyrops kingsleyae",
+   "GVPNEAHYLH",
+   -1
+  ],
+  [
+   "Paramormyrops kingsleyae",
+   "AHYLHVWEHQ",
+   -1
+  ],
+  [
+   "Paramormyrops kingsleyae",
+   "SECGPTTLHL",
+   -1
+  ],
+  [
+   "Polyodon spathula",
+   "DAWNVFDALV",
+   -2
+  ],
+  [
+   "Sus scrofa",
+   "AQPPDPPAGS",
+   -1
+  ],
+  [
+   "Sus scrofa",
+   "GGWDREGLQG",
+   -1
+  ],
+  [
+   "Sus scrofa",
+   "PVKDQETEEK",
+   -2
+  ],
+  [
+   "Sus scrofa",
+   "GLLCWVDQER",
+   -1
+  ],
+  [
+   "Sus scrofa",
+   "ESFCPEALGH",
+   -2
+  ],
+  [
+   "Tachyglossus aculeatus",
+   "FPHLENGEKS",
+   -1
+  ],
+  [
+   "Tachyglossus aculeatus",
+   "SVSLDWDRDG",
+   -2
+  ],
+  [
+   "Tachyglossus aculeatus",
+   "RQEGSQTEIE",
+   -2
+  ]
+ ],
+ "n_windows_equal_to_ledger_cassette": 6,
+ "n_negative_equal_to_ledger_cassette": 0
+}

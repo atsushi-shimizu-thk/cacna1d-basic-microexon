@@ -1,0 +1,108 @@
+{
+ "Danio_rerio": {
+  "label": "Danio_rerio",
+  "interval_nt": 5714,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFTDAWN",
+  "cassette_aa": "ICVQKKDRML",
+  "cassette_dna": "ATTTGTGTTCAGAAGAAGGACAGAATGCTA",
+  "cassette_offset": 2274,
+  "dist_from_exonA_end": 2274,
+  "dist_to_interval_end": 3410,
+  "inner_anchor_like": [
+   {
+    "offset": 5397,
+    "aa8": "GYFGDAWN"
+   }
+  ]
+ },
+ "Electrophorus_electricus": {
+  "label": "Electrophorus_electricus",
+  "interval_nt": 1413,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFTDAWN",
+  "cassette_aa": "LFVKKKDRKL",
+  "cassette_dna": "CTCTTTGTTAAGAAGAAGGACAGAAAGCTT",
+  "cassette_offset": 276,
+  "dist_from_exonA_end": 276,
+  "dist_to_interval_end": 1107,
+  "inner_anchor_like": []
+ },
+ "Ictalurus_punctatus": {
+  "label": "Ictalurus_punctatus",
+  "interval_nt": 2333,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFTDAWN",
+  "cassette_aa": "LFVPKKERVL",
+  "cassette_dna": "CTGTTTGTTCCGAAGAAGGAAAGAGTACTT",
+  "cassette_offset": 138,
+  "dist_from_exonA_end": 138,
+  "dist_to_interval_end": 2165,
+  "inner_anchor_like": []
+ },
+ "Leucoraja_erinacea": {
+  "label": "Leucoraja_erinacea",
+  "interval_nt": 10934,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFADAWN",
+  "cassette_aa": "VCVKKKERWL",
+  "cassette_dna": "GTGTGTGTGAAAAAAAAGGAGAGATGGCTA",
+  "cassette_offset": 8482,
+  "dist_from_exonA_end": 8482,
+  "dist_to_interval_end": 2422,
+  "inner_anchor_like": []
+ },
+ "Mesocricetus_auratus": {
+  "label": "Mesocricetus_auratus",
+  "interval_nt": 14198,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFCDAWN",
+  "cassette_aa": "",
+  "cassette_dna": "GATGTTGTAGGTAGCAAGAGAAGTCTTCTA",
+  "cassette_offset": 10176,
+  "dist_from_exonA_end": 10176,
+  "dist_to_interval_end": 3992,
+  "inner_anchor_like": []
+ },
+ "Oncorhynchus_mykiss": {
+  "label": "Oncorhynchus_mykiss",
+  "interval_nt": 1642,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFTDAWN",
+  "cassette_aa": "LCVEKKDRDP",
+  "cassette_dna": "CTTTGTGTTGAGAAGAAGGACAGGGACCCA",
+  "cassette_offset": 302,
+  "dist_from_exonA_end": 302,
+  "dist_to_interval_end": 1310,
+  "inner_anchor_like": [
+   {
+    "offset": 965,
+    "aa8": "GYFGDAWN"
+   }
+  ]
+ },
+ "Paramormyrops_kingsleyae": {
+  "label": "Paramormyrops_kingsleyae",
+  "interval_nt": 1371,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFTDAWN",
+  "cassette_aa": "LFVPKKERTL",
+  "cassette_dna": "CTCTTTGTGCCAAAGAAGGAACGAACACTT",
+  "cassette_offset": 244,
+  "dist_from_exonA_end": 244,
+  "dist_to_interval_end": 1097,
+  "inner_anchor_like": []
+ },
+ "Polyodon_spathula": {
+  "label": "Polyodon_spathula",
+  "interval_nt": 2263,
+  "anchor_type": "H",
+  "anchor_aa8": "HYFTDAWN",
+  "cassette_aa": "LCVEKKKRVL",
+  "cassette_dna": "CTCTGTGTGGAAAAAAAGAAGAGAGTGCTA",
+  "cassette_offset": 639,
+  "dist_from_exonA_end": 639,
+  "dist_to_interval_end": 1594,
+  "inner_anchor_like": []
+ }
+}

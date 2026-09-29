@@ -1,0 +1,403 @@
+{
+ "cacna1da": {
+  "Danio rerio": {
+   "cassette_aa": "ICVQKKDRML",
+   "chromosome": "11",
+   "contig": "CM124817.1",
+   "inter_anchor_nt": 5714,
+   "interval": "NC_141031.1:39693082-39877281",
+   "interval_Mb": "39.69-39.88",
+   "locus": "locus1",
+   "net": "+2",
+   "start": 39740458,
+   "start_Mb": "39.74",
+   "state": "cassette+"
+  },
+  "Electrophorus electricus": {
+   "cassette_aa": "LFVKKKDRKL",
+   "chromosome": "22",
+   "contig": "NC_137518.1",
+   "inter_anchor_nt": 1415,
+   "interval": "NC_137518.1:17153000-17234506",
+   "interval_Mb": "17.15-17.23",
+   "locus": "cacna1da",
+   "net": "+4",
+   "start": 17153000,
+   "start_Mb": "17.15",
+   "state": "cassette+"
+  },
+  "Ictalurus punctatus": {
+   "cassette_aa": "LFVPKKERVL",
+   "chromosome": "21",
+   "contig": "NC_030436.2",
+   "inter_anchor_nt": 2335,
+   "interval": "NC_030436.2:19861207-19946128",
+   "interval_Mb": "19.86-19.95",
+   "locus": "cacna1da",
+   "net": "+2",
+   "start": 19861207,
+   "start_Mb": "19.86",
+   "state": "cassette+"
+  },
+  "Oncorhynchus mykiss": {
+   "cassette_aa": "",
+   "chromosome": "17",
+   "contig": "NC_048581.1",
+   "inter_anchor_nt": 1685,
+   "interval": "NC_048581.1:49478916-49594500",
+   "interval_Mb": "49.48-49.59",
+   "locus": "locus4",
+   "net": "",
+   "start": 49563886,
+   "start_Mb": "49.56",
+   "state": "cassette-"
+  },
+  "Oryzias latipes": {
+   "cassette_aa": "LCVPKKDRML",
+   "chromosome": "5",
+   "contig": "NC_136241.1",
+   "inter_anchor_nt": 1474,
+   "interval": "NC_136241.1:6895944-6969210",
+   "interval_Mb": "6.90-6.97",
+   "locus": "locus2",
+   "net": "+2",
+   "start": 6947797,
+   "start_Mb": "6.95",
+   "state": "cassette+"
+  }
+ },
+ "cacna1db": {
+  "Danio rerio": {
+   "chromosome": "8",
+   "contig": "CM124814.1",
+   "inter_anchor_nt": 2852,
+   "interval": "NC_141028.1:61062869-61126948",
+   "interval_Mb": "61.06-61.13",
+   "locus": "locus2",
+   "start": 61106899,
+   "start_Mb": "61.11",
+   "state": "cassette-"
+  },
+  "Electrophorus electricus": {
+   "chromosome": "20",
+   "contig": "NC_137516.1",
+   "inter_anchor_nt": 300,
+   "interval": "NC_137516.1:7667499-7734320",
+   "interval_Mb": "7.67-7.73",
+   "locus": "cacna1db",
+   "start": 7667499,
+   "start_Mb": "7.67",
+   "state": "cassette-"
+  },
+  "Ictalurus punctatus": {
+   "chromosome": "5",
+   "contig": "NC_030420.2",
+   "inter_anchor_nt": 273,
+   "interval": "NC_030420.2:9597609-9745510",
+   "interval_Mb": "9.60-9.75",
+   "locus": "cacna1db",
+   "start": 9597609,
+   "start_Mb": "9.60",
+   "state": "cassette-"
+  },
+  "Oryzias latipes": {
+   "chromosome": "7",
+   "contig": "NC_136243.1",
+   "inter_anchor_nt": 1037,
+   "interval": "NC_136243.1:28971554-29055935",
+   "interval_Mb": "28.97-29.06",
+   "locus": "locus1",
+   "start": 29027810,
+   "start_Mb": "29.03",
+   "state": "cassette-"
+  }
+ },
+ "module_on_at_least_one_copy_all": true,
+ "n_orders_analysed": 5,
+ "n_orders_resolved": 4,
+ "oncorhynchus_module_copy": {
+  "assigned": "LOC100135991",
+  "cassette_aa": "LCVEKKDRDP",
+  "chromosome": "7",
+  "contig": "NC_048571.1",
+  "net": "+0",
+  "start_Mb": "71.69"
+ },
+ "orders": {
+  "Danio rerio": "Cypriniformes",
+  "Electrophorus electricus": "Gymnotiformes",
+  "Ictalurus punctatus": "Siluriformes",
+  "Oncorhynchus mykiss": "Salmoniformes",
+  "Oryzias latipes": "Beloniformes"
+ },
+ "outside_both_intervals": {
+  "Danio rerio": {
+   "n": 3,
+   "paralog_scores": [
+    6986,
+    6894
+   ],
+   "score_ratio_to_lower_paralog": [
+    0.948,
+    0.887,
+    0.816
+   ],
+   "scores": [
+    6537,
+    6114,
+    5624
+   ]
+  },
+  "Oncorhynchus mykiss": {
+   "n": 4,
+   "paralog_scores": [
+    6891
+   ],
+   "score_ratio_to_lower_paralog": [
+    1.046,
+    1.038,
+    0.936,
+    0.896
+   ],
+   "scores": [
+    7206,
+    7154,
+    6449,
+    6174
+   ]
+  },
+  "Oryzias latipes": {
+   "n": 3,
+   "paralog_scores": [
+    7061,
+    7004
+   ],
+   "score_ratio_to_lower_paralog": [
+    0.923,
+    0.87,
+    0.797
+   ],
+   "scores": [
+    6465,
+    6096,
+    5584
+   ]
+  }
+ },
+ "placements": {
+  "Danio rerio": [
+   {
+    "assigned": "cacna1da",
+    "chromosome": "11",
+    "contig": "CM124817.1",
+    "locus": "locus1",
+    "score": 6986,
+    "start_Mb": "39.74",
+    "state": "cassette+"
+   },
+   {
+    "assigned": "cacna1db",
+    "chromosome": "8",
+    "contig": "CM124814.1",
+    "locus": "locus2",
+    "score": 6894,
+    "start_Mb": "61.11",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "4",
+    "contig": "CM124810.2",
+    "locus": "locus3",
+    "score": 6537,
+    "start_Mb": "21.01",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "8",
+    "contig": "CM124814.1",
+    "locus": "locus4",
+    "score": 6114,
+    "start_Mb": "24.91",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "8",
+    "contig": "CM124814.1",
+    "locus": "locus5",
+    "score": 5624,
+    "start_Mb": "52.23",
+    "state": "cassette-"
+   }
+  ],
+  "Oncorhynchus mykiss": [
+   {
+    "assigned": "outside",
+    "chromosome": "16",
+    "contig": "NC_048580.1",
+    "locus": "locus1",
+    "score": 7206,
+    "start_Mb": "55.42",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "9",
+    "contig": "NC_048573.1",
+    "locus": "locus2",
+    "score": 7154,
+    "start_Mb": "40.31",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "LOC100135991",
+    "chromosome": "7",
+    "contig": "NC_048571.1",
+    "locus": "locus3",
+    "score": 6931,
+    "start_Mb": "71.69",
+    "state": "cassette+"
+   },
+   {
+    "assigned": "cacna1da",
+    "chromosome": "17",
+    "contig": "NC_048581.1",
+    "locus": "locus4",
+    "score": 6891,
+    "start_Mb": "49.56",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "21",
+    "contig": "NC_048585.1",
+    "locus": "locus5",
+    "score": 6449,
+    "start_Mb": "1.26",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "9",
+    "contig": "NC_048573.1",
+    "locus": "locus6",
+    "score": 6174,
+    "start_Mb": "75.95",
+    "state": "cassette-"
+   }
+  ],
+  "Oryzias latipes": [
+   {
+    "assigned": "cacna1db",
+    "chromosome": "7",
+    "contig": "NC_136243.1",
+    "locus": "locus1",
+    "score": 7061,
+    "start_Mb": "29.03",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "cacna1da",
+    "chromosome": "5",
+    "contig": "NC_136241.1",
+    "locus": "locus2",
+    "score": 7004,
+    "start_Mb": "6.95",
+    "state": "cassette+"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "23",
+    "contig": "NC_136259.1",
+    "locus": "locus3",
+    "score": 6465,
+    "start_Mb": "17.17",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "7",
+    "contig": "NC_136243.1",
+    "locus": "locus4",
+    "score": 6096,
+    "start_Mb": "1.19",
+    "state": "cassette-"
+   },
+   {
+    "assigned": "outside",
+    "chromosome": "7",
+    "contig": "NC_136243.1",
+    "locus": "locus5",
+    "score": 5584,
+    "start_Mb": "14.79",
+    "state": "cassette-"
+   }
+  ]
+ },
+ "resolved_species": [
+  "Electrophorus electricus",
+  "Ictalurus punctatus",
+  "Danio rerio",
+  "Oryzias latipes"
+ ],
+ "status": {
+  "Danio rerio": {
+   "cacna1da_states": [
+    "cassette+"
+   ],
+   "cacna1db_states": [
+    "cassette-"
+   ],
+   "module_copy_assigned": "cacna1da",
+   "n_copies_with_module": 1,
+   "resolved": true
+  },
+  "Electrophorus electricus": {
+   "cacna1da_states": [
+    "cassette+"
+   ],
+   "cacna1db_states": [
+    "cassette-"
+   ],
+   "module_copy_assigned": "cacna1da",
+   "n_copies_with_module": 1,
+   "resolved": true
+  },
+  "Ictalurus punctatus": {
+   "cacna1da_states": [
+    "cassette+"
+   ],
+   "cacna1db_states": [
+    "cassette-"
+   ],
+   "module_copy_assigned": "cacna1da",
+   "n_copies_with_module": 1,
+   "resolved": true
+  },
+  "Oncorhynchus mykiss": {
+   "cacna1da_states": [
+    "cassette-"
+   ],
+   "cacna1db_states": [],
+   "module_copy_assigned": "LOC100135991",
+   "n_copies_with_module": 1,
+   "resolved": false
+  },
+  "Oryzias latipes": {
+   "cacna1da_states": [
+    "cassette+"
+   ],
+   "cacna1db_states": [
+    "cassette-"
+   ],
+   "module_copy_assigned": "cacna1da",
+   "n_copies_with_module": 1,
+   "resolved": true
+  }
+ },
+ "unresolved_species": [
+  "Oncorhynchus mykiss"
+ ]
+}

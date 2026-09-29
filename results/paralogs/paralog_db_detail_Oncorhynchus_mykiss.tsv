@@ -1,0 +1,7 @@
+species	locus	miniprot_id	score	contig	strand	start	end	inter_nt	query_end_A	mrna_start	mrna_end	state	cassette_aa	net
+Oncorhynchus_mykiss	locus1	MP000001	7206	NC_048580.1	-	55419842	55420704	863	1262	55405423	55513961	cassette-		
+Oncorhynchus_mykiss	locus2	MP000002	7154	NC_048573.1	+	40312601	40313936	1336	1262	40224624	40323731	cassette-		
+Oncorhynchus_mykiss	locus3	MP000003	6931	NC_048571.1	-	71685567	71687208	1642	1262	71661207	71770100	cassette+	LCVEKKDRDP	+0
+Oncorhynchus_mykiss	locus4	MP000004	6891	NC_048581.1	+	49563886	49565570	1685	1262	49488304	49583433	cassette-		
+Oncorhynchus_mykiss	locus5	MP000005	6449	NC_048585.1	+	1261424	1271650	10227	1262	980443	1289290	cassette-		
+Oncorhynchus_mykiss	locus6	MP000006	6174	NC_048573.1	+	75950934	75951162	229	1262	75836019	76027694	cassette-		

@@ -1,0 +1,21 @@
+species	locus	contig	chromosome	start	end	score	state	cassette_aa	net	inter_nt	assigned	interval	interval_Mb	seq_check	basis
+Electrophorus electricus	cacna1da	NC_137518.1	22	17153000	17234506		cassette+	LFVKKKDRKL	+4	1415	cacna1da	NC_137518.1:17153000-17234506	17.15-17.23	n/a (same annotation)	RefSeq GFF3 gene interval
+Electrophorus electricus	cacna1db	NC_137516.1	20	7667499	7734320		cassette-			300	cacna1db	NC_137516.1:7667499-7734320	7.67-7.73	n/a (same annotation)	RefSeq GFF3 gene interval
+Ictalurus punctatus	cacna1da	NC_030436.2	21	19861207	19946128		cassette+	LFVPKKERVL	+2	2335	cacna1da	NC_030436.2:19861207-19946128	19.86-19.95	n/a (same annotation)	RefSeq GFF3 gene interval
+Ictalurus punctatus	cacna1db	NC_030420.2	5	9597609	9745510		cassette-			273	cacna1db	NC_030420.2:9597609-9745510	9.60-9.75	n/a (same annotation)	RefSeq GFF3 gene interval
+Danio rerio	locus1	CM124817.1	11	39740458	39746171	6986	cassette+	ICVQKKDRML	+2	5714	cacna1da	NC_141031.1:39693082-39877281	39.69-39.88	NC_141031.1:identical	miniprot placement; NCBI Gene record (Danio_rerio__cacna1da.fna.gz)
+Danio rerio	locus2	CM124814.1	8	61106899	61109750	6894	cassette-			2852	cacna1db	NC_141028.1:61062869-61126948	61.06-61.13	NC_141028.1:identical	miniprot placement; NCBI Gene record (Danio_rerio__cacna1db.fna.gz)
+Danio rerio	locus3	CM124810.2	4	21014353	21015926	6537	cassette-			1574	outside			-	miniprot placement; outside all annotated intervals
+Danio rerio	locus4	CM124814.1	8	24913291	24913421	6114	cassette-			131	outside			-	miniprot placement; outside all annotated intervals
+Danio rerio	locus5	CM124814.1	8	52230563	52230692	5624	cassette-			130	outside			-	miniprot placement; outside all annotated intervals
+Oryzias latipes	locus1	NC_136243.1	7	29027810	29028846	7061	cassette-			1037	cacna1db	NC_136243.1:28971554-29055935	28.97-29.06	NC_136243.1:identical	miniprot placement; NCBI Gene record (Oryzias_latipes__cacna1db.fna.gz)
+Oryzias latipes	locus2	NC_136241.1	5	6947797	6949270	7004	cassette+	LCVPKKDRML	+2	1474	cacna1da	NC_136241.1:6895944-6969210	6.90-6.97	NC_136241.1:identical	miniprot placement; NCBI Gene record (Oryzias_latipes__cacna1da.fna.gz)
+Oryzias latipes	locus3	NC_136259.1	23	17174468	17177387	6465	cassette-			2920	outside			-	miniprot placement; outside all annotated intervals
+Oryzias latipes	locus4	NC_136243.1	7	1187369	1187469	6096	cassette-			101	outside			-	miniprot placement; outside all annotated intervals
+Oryzias latipes	locus5	NC_136243.1	7	14786378	14786453	5584	cassette-			76	outside			-	miniprot placement; outside all annotated intervals
+Oncorhynchus mykiss	locus1	NC_048580.1	16	55419842	55420704	7206	cassette-			863	outside			-	miniprot placement; outside all annotated intervals
+Oncorhynchus mykiss	locus2	NC_048573.1	9	40312601	40313936	7154	cassette-			1336	outside			-	miniprot placement; outside all annotated intervals
+Oncorhynchus mykiss	locus3	NC_048571.1	7	71685567	71687208	6931	cassette+	LCVEKKDRDP	+0	1642	LOC100135991	NC_048571.1:71647403-71774345	71.65-71.77	NC_048571.1:identical	miniprot placement; NCBI Gene record (Oncorhynchus_mykiss__cacna1da.fna.gz)
+Oncorhynchus mykiss	locus4	NC_048581.1	17	49563886	49565570	6891	cassette-			1685	cacna1da	NC_048581.1:49478916-49594500	49.48-49.59	NC_048581.1:identical	miniprot placement; NCBI Gene record (Oncorhynchus_mykiss__cacna1da.fna.gz)
+Oncorhynchus mykiss	locus5	NC_048585.1	21	1261424	1271650	6449	cassette-			10227	outside			-	miniprot placement; outside all annotated intervals
+Oncorhynchus mykiss	locus6	NC_048573.1	9	75950934	75951162	6174	cassette-			229	outside			-	miniprot placement; outside all annotated intervals

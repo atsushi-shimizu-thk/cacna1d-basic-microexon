@@ -1,0 +1,92 @@
+{
+ "exon": "chr3:53754915-53754944",
+ "compilation": "gtexv2",
+ "occurrences_both_junctions": 48,
+ "samples_distinct": 34,
+ "samples_both_junctions": 14,
+ "samples_min_over_junctions": 22,
+ "reads_min_over_junctions": 24,
+ "n_tissues": 13,
+ "max_rate_pct": 2.8,
+ "max_tissue": "Brain - Cerebellar Hemisphere",
+ "rows": [
+  {
+   "tissue": "Brain - Cerebellar Hemisphere",
+   "positive": 7,
+   "total": 250,
+   "rate_pct": 2.8
+  },
+  {
+   "tissue": "Brain - Hippocampus",
+   "positive": 4,
+   "total": 220,
+   "rate_pct": 1.82
+  },
+  {
+   "tissue": "Brain - Cerebellum",
+   "positive": 5,
+   "total": 285,
+   "rate_pct": 1.75
+  },
+  {
+   "tissue": "Brain - Frontal Cortex (BA9)",
+   "positive": 3,
+   "total": 224,
+   "rate_pct": 1.34
+  },
+  {
+   "tissue": "Small Intestine - Terminal Ileum",
+   "positive": 2,
+   "total": 193,
+   "rate_pct": 1.04
+  },
+  {
+   "tissue": "Brain - Anterior cingulate cortex (BA24)",
+   "positive": 2,
+   "total": 201,
+   "rate_pct": 1.0
+  },
+  {
+   "tissue": "Brain - Putamen (basal ganglia)",
+   "positive": 2,
+   "total": 221,
+   "rate_pct": 0.9
+  },
+  {
+   "tissue": "Testis",
+   "positive": 3,
+   "total": 410,
+   "rate_pct": 0.73
+  },
+  {
+   "tissue": "Heart - Atrial Appendage",
+   "positive": 2,
+   "total": 450,
+   "rate_pct": 0.44
+  },
+  {
+   "tissue": "Breast - Mammary Tissue",
+   "positive": 1,
+   "total": 482,
+   "rate_pct": 0.21
+  },
+  {
+   "tissue": "Lung",
+   "positive": 1,
+   "total": 655,
+   "rate_pct": 0.15
+  },
+  {
+   "tissue": "Nerve - Tibial",
+   "positive": 1,
+   "total": 659,
+   "rate_pct": 0.15
+  },
+  {
+   "tissue": "Muscle - Skeletal",
+   "positive": 1,
+   "total": 881,
+   "rate_pct": 0.11
+  }
+ ]
+}

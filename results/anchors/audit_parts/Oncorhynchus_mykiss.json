@@ -1,0 +1,74 @@
+{
+ "label": "Oncorhynchus_mykiss",
+ "source": "R2_package_20260904",
+ "gff": "Oncorhynchus_mykiss.gff",
+ "n_mrna": 7,
+ "n_loci": 7,
+ "genome": "GCF_013265735.2_USDA_OmykA_1.1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_048580.1",
+   "strand": "-",
+   "interval_nt": 863,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_048573.1",
+   "strand": "+",
+   "interval_nt": 1336,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_048571.1",
+   "strand": "-",
+   "interval_nt": 1642,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_048581.1",
+   "strand": "+",
+   "interval_nt": 1685,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_048585.1",
+   "strand": "+",
+   "interval_nt": 10227,
+   "exonC_aa8": "HYFVDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_048573.1",
+   "strand": "+",
+   "interval_nt": 229,
+   "exonC_aa8": "HYFIDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_048579.1",
+   "strand": "+",
+   "interval_nt": 8534,
+   "exonC_aa8": "HYFVDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

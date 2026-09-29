@@ -1,0 +1,20 @@
+{
+ "label": "Balaenoptera_musculus",
+ "source": "R2_package_20260904",
+ "gff": "Balaenoptera_musculus.gff",
+ "n_mrna": 1,
+ "n_loci": 1,
+ "genome": "GCF_009873245.2_mBalMus1.pri.v3_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_045795.1",
+   "strand": "+",
+   "interval_nt": 8217,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  }
+ ],
+ "status": "ok"
+}

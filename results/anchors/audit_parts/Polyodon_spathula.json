@@ -1,0 +1,74 @@
+{
+ "label": "Polyodon_spathula",
+ "source": "R2_package_20260904",
+ "gff": "Polyodon_spathula.gff",
+ "n_mrna": 7,
+ "n_loci": 7,
+ "genome": "JADDYA01.fasta.gz",
+ "loci": [
+  {
+   "contig": "ENA|JADDYA010000669|JADDYA010000669.1",
+   "strand": "+",
+   "interval_nt": 2263,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "ENA|JADDYA010000858|JADDYA010000858.1",
+   "strand": "-",
+   "interval_nt": 1693,
+   "exonC_aa8": "GYVEDAWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  },
+  {
+   "contig": "ENA|JADDYA010000285|JADDYA010000285.1",
+   "strand": "-",
+   "interval_nt": 12287,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|JADDYA010002076|JADDYA010002076.1",
+   "strand": "+",
+   "interval_nt": 849,
+   "exonC_aa8": "HYFMDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|JADDYA010000355|JADDYA010000355.1",
+   "strand": "-",
+   "interval_nt": 8212,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|JADDYA010000941|JADDYA010000941.1",
+   "strand": "-",
+   "interval_nt": 239,
+   "exonC_aa8": "GYFGDPWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  },
+  {
+   "contig": "ENA|JADDYA010000942|JADDYA010000942.1",
+   "strand": "-",
+   "interval_nt": 239,
+   "exonC_aa8": "GYFGDPWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  }
+ ],
+ "status": "ok"
+}

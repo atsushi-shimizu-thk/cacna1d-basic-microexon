@@ -1,0 +1,38 @@
+{
+ "label": "Tachyglossus_aculeatus",
+ "source": "R2_package_20260904",
+ "gff": "Tachyglossus_aculeatus.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "echidna_sb.fna",
+ "loci": [
+  {
+   "contig": "NC_052101.1",
+   "strand": "-",
+   "interval_nt": 6244,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_052071.1",
+   "strand": "-",
+   "interval_nt": 280,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_052092.1",
+   "strand": "+",
+   "interval_nt": 5455,
+   "exonC_aa8": "DYFSDPWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,169 @@
+{
+ "panel": 52,
+ "taxa_in_ledger": 52,
+ "rule": "Methods 5.10 (Opportunity, Resolution, Sampling, Reversal)",
+ "reversal_rule": "exclude taxa where (position 5 == K) XOR (net > 0)",
+ "reversal_excluded_n": 3,
+ "reversal_excluded": [
+  {
+   "species": "Mus musculus",
+   "pos5": "R",
+   "net": 1
+  },
+  {
+   "species": "Oncorhynchus mykiss",
+   "pos5": "K",
+   "net": 0
+  },
+  {
+   "species": "Rattus norvegicus",
+   "pos5": "Q",
+   "net": 1
+  }
+ ],
+ "taxa_counted": 49,
+ "n_branches": 13,
+ "branches": [
+  "Marsupialia",
+  "Atlantogenata",
+  "Euarchontoglires",
+  "Myotis_brandtii",
+  "Phoca_vitulina",
+  "Sus_scrofa",
+  "Bos_taurus",
+  "Hippopotamus_amphibius",
+  "Mysticeti",
+  "Physeteroidea",
+  "Mesoplodon_densirostris",
+  "Phocoena_sinus",
+  "Delphinidae"
+ ],
+ "n_opportunity": 12,
+ "opportunity": [
+  "Marsupialia",
+  "Atlantogenata",
+  "Euarchontoglires",
+  "Myotis_brandtii",
+  "Phoca_vitulina",
+  "Sus_scrofa",
+  "Bos_taurus",
+  "Hippopotamus_amphibius",
+  "Mysticeti",
+  "Physeteroidea",
+  "Mesoplodon_densirostris",
+  "Phocoena_sinus"
+ ],
+ "n_regain": 1,
+ "regains": [
+  "Delphinidae"
+ ],
+ "readings_identical": true,
+ "enumeration_v2_identical": true,
+ "detail": {
+  "neutral": {
+   "n_opportunity": 12,
+   "opportunity": [
+    "Marsupialia",
+    "Atlantogenata",
+    "Euarchontoglires",
+    "Myotis_brandtii",
+    "Phoca_vitulina",
+    "Sus_scrofa",
+    "Bos_taurus",
+    "Hippopotamus_amphibius",
+    "Mysticeti",
+    "Physeteroidea",
+    "Mesoplodon_densirostris",
+    "Phocoena_sinus"
+   ],
+   "n_gain": 1,
+   "gains": [
+    "Delphinidae"
+   ],
+   "n_branches": 13,
+   "branches": [
+    "Marsupialia",
+    "Atlantogenata",
+    "Euarchontoglires",
+    "Myotis_brandtii",
+    "Phoca_vitulina",
+    "Sus_scrofa",
+    "Bos_taurus",
+    "Hippopotamus_amphibius",
+    "Mysticeti",
+    "Physeteroidea",
+    "Mesoplodon_densirostris",
+    "Phocoena_sinus",
+    "Delphinidae"
+   ]
+  },
+  "charged": {
+   "n_opportunity": 12,
+   "opportunity": [
+    "Marsupialia",
+    "Atlantogenata",
+    "Euarchontoglires",
+    "Myotis_brandtii",
+    "Phoca_vitulina",
+    "Sus_scrofa",
+    "Bos_taurus",
+    "Hippopotamus_amphibius",
+    "Mysticeti",
+    "Physeteroidea",
+    "Mesoplodon_densirostris",
+    "Phocoena_sinus"
+   ],
+   "n_gain": 1,
+   "gains": [
+    "Delphinidae"
+   ],
+   "n_branches": 13,
+   "branches": [
+    "Marsupialia",
+    "Atlantogenata",
+    "Euarchontoglires",
+    "Myotis_brandtii",
+    "Phoca_vitulina",
+    "Sus_scrofa",
+    "Bos_taurus",
+    "Hippopotamus_amphibius",
+    "Mysticeti",
+    "Physeteroidea",
+    "Mesoplodon_densirostris",
+    "Phocoena_sinus",
+    "Delphinidae"
+   ]
+  }
+ },
+ "diagnostic_as_coded_no_reversal": {
+  "note": "NOT the manuscript count: Reversal rule not applied (all taxa kept); kept only to trace the effect of the rule",
+  "taxa": 52,
+  "n_opportunity": 14,
+  "n_gain": 2,
+  "n_branches": 16,
+  "gains": [
+   "Murinae",
+   "Delphinidae"
+  ],
+  "branches": [
+   "Marsupialia",
+   "Atlantogenata",
+   "Primates",
+   "Heterocephalus_glaber",
+   "Cricetidae",
+   "Murinae",
+   "Myotis_brandtii",
+   "Phoca_vitulina",
+   "Sus_scrofa",
+   "Bos_taurus",
+   "Hippopotamus_amphibius",
+   "Mysticeti",
+   "Physeteroidea",
+   "Mesoplodon_densirostris",
+   "Phocoena_sinus",
+   "Delphinidae"
+  ],
+  "readings_identical": true,
+  "enumeration_v2_identical": true
+ }
+}

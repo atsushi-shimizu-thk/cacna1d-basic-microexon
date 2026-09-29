@@ -1,0 +1,74 @@
+{
+ "label": "Acipenser_ruthenus",
+ "source": "R2_package_20260904",
+ "gff": "Acipenser_ruthenus.gff",
+ "n_mrna": 7,
+ "n_loci": 7,
+ "genome": "CACTIF01.fasta.gz",
+ "loci": [
+  {
+   "contig": "ENA|CACTIF010000216|CACTIF010000216.1",
+   "strand": "+",
+   "interval_nt": 2288,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "ENA|CACTIF010000214|CACTIF010000214.1",
+   "strand": "+",
+   "interval_nt": 2201,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "ENA|CACTIF010000185|CACTIF010000185.1",
+   "strand": "-",
+   "interval_nt": 406,
+   "exonC_aa8": "HYFMDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|CACTIF010000223|CACTIF010000223.1",
+   "strand": "+",
+   "interval_nt": 10026,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|CACTIF010000052|CACTIF010000052.1",
+   "strand": "+",
+   "interval_nt": 11905,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "ENA|CACTIF010000012|CACTIF010000012.1",
+   "strand": "-",
+   "interval_nt": 291,
+   "exonC_aa8": "GYFGDPWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  },
+  {
+   "contig": "ENA|CACTIF010000011|CACTIF010000011.1",
+   "strand": "+",
+   "interval_nt": 281,
+   "exonC_aa8": "GYFGDPWN",
+   "type": "G",
+   "id_to_G": 6,
+   "id_to_H": 5
+  }
+ ],
+ "status": "ok"
+}

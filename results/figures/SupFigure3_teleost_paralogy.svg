@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="586" viewBox="0 0 1180 586" font-family="Helvetica,Arial,sans-serif">
+<rect width="1180" height="586" fill="#ffffff"/>
+<text x="26" y="30" font-size="17" font-weight="700" fill="#1a1a1a">Supplementary Figure 3.  Teleost <tspan font-style="italic">cacna1d</tspan> paralogy: the microexon is kept on one copy, and is not recovered at <tspan font-style="italic">cacna1db</tspan></text>
+<text x="26" y="52" font-size="12" fill="#8a9099">After the teleost genome duplication (Ts3R), the ancestral <tspan font-style="italic">cacna1d</tspan> is retained as two paralogs. The module is kept on one copy in all five teleost orders analysed for paralogy; the reciprocal pattern is</text>
+<text x="26" y="68" font-size="12" fill="#8a9099">resolved in four of them — <tspan font-style="italic">cacna1da</tspan> keeps the 30-nt module and no qualifying cassette is recovered at <tspan font-style="italic">cacna1db</tspan>, exon A joining exon C — with Salmoniformes unresolved.</text>
+<text x="26" y="84" font-size="12" fill="#8a9099">Paralog identity is fixed by reference annotation and by genomic coordinates.</text>
+<g transform="translate(0,16)">
+<text x="26" y="96" font-size="12" font-weight="700" fill="#b26b00">Ts3R duplication</text>
+<text x="176" y="93" font-size="12" font-style="italic" fill="#8a9099">ancestral cacna1d</text>
+<line x1="296" y1="90" x2="366" y2="80" stroke="#8a9099"/>
+<line x1="296" y1="90" x2="366" y2="104" stroke="#8a9099"/>
+<text x="372" y="84" font-size="12" font-style="italic" fill="#2e7d32">cacna1da  (cassette kept +)</text>
+<text x="372" y="108" font-size="12" font-style="italic" fill="#c0392b">cacna1db  (not recovered −)</text>
+<line x1="26" y1="122" x2="1154" y2="122" stroke="#e3e6ea"/>
+<text x="26" y="136" font-size="11" fill="#8a9099">species (order)</text>
+<text x="276" y="136" font-size="11" fill="#8a9099">paralog</text>
+<text x="356" y="136" font-size="11" fill="#8a9099">domain-IV S2–S3:  exon A …IAFKP  |  cassette (10 aa)  |  GYF… exon C</text>
+<rect x="22" y="150" width="1136" height="56" fill="#fff6e0" opacity="0.5"/>
+<text x="26" y="166" font-size="12.5" font-style="italic" fill="#1a1a1a">Electrophorus electricus</text>
+<text x="26" y="181" font-size="10" fill="#8a9099">electric eel · Gymnotiformes</text>
+<text x="276" y="166" font-size="11.5" font-style="italic" fill="#2e7d32">cacna1da</text>
+<text x="356" y="166" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="156" x2="408" y2="169" stroke="#e3e6ea"/>
+<text x="416" y="166" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">L</text>
+<text x="431" y="166" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">F</text>
+<text x="446" y="166" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">V</text>
+<text x="461" y="166" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="476" y="166" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="491" y="166" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="506" y="166" font-family="monospace" font-size="12.5" font-weight="700" fill="#d05a9e">D</text>
+<text x="521" y="166" font-family="monospace" font-size="12.5" font-weight="700" fill="#0b3ea8">R</text>
+<text x="536" y="166" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="551" y="166" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">L</text>
+<line x1="570" y1="156" x2="570" y2="169" stroke="#e3e6ea"/>
+<text x="578" y="166" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="166" font-size="11.5" font-weight="700" fill="#1a1a1a">net +4</text>
+<text x="696" y="166" font-size="11" fill="#2e7d32">cassette kept</text>
+<text x="276" y="188" font-size="11.5" font-style="italic" fill="#c0392b">cacna1db</text>
+<text x="356" y="188" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="178" x2="408" y2="191" stroke="#e3e6ea"/>
+<rect x="416" y="177" width="146" height="15" fill="none" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="489.0" y="188" font-size="10.5" text-anchor="middle" fill="#c0392b">not recovered</text>
+<line x1="570" y1="178" x2="570" y2="191" stroke="#e3e6ea"/>
+<text x="578" y="188" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="188" font-size="11.5" font-weight="700" fill="#8a9099">net 0</text>
+<text x="696" y="188" font-size="11" fill="#c0392b">no qualifying cassette recovered</text>
+<rect x="22" y="212" width="1136" height="56" fill="#fff6e0" opacity="0.5"/>
+<text x="26" y="228" font-size="12.5" font-style="italic" fill="#1a1a1a">Ictalurus punctatus</text>
+<text x="26" y="243" font-size="10" fill="#8a9099">channel catfish · Siluriformes</text>
+<text x="276" y="228" font-size="11.5" font-style="italic" fill="#2e7d32">cacna1da</text>
+<text x="356" y="228" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="218" x2="408" y2="231" stroke="#e3e6ea"/>
+<text x="416" y="228" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">L</text>
+<text x="431" y="228" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">F</text>
+<text x="446" y="228" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">V</text>
+<text x="461" y="228" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">P</text>
+<text x="476" y="228" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="491" y="228" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="506" y="228" font-family="monospace" font-size="12.5" font-weight="700" fill="#a3106a">E</text>
+<text x="521" y="228" font-family="monospace" font-size="12.5" font-weight="700" fill="#0b3ea8">R</text>
+<text x="536" y="228" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">V</text>
+<text x="551" y="228" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">L</text>
+<line x1="570" y1="218" x2="570" y2="231" stroke="#e3e6ea"/>
+<text x="578" y="228" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="228" font-size="11.5" font-weight="700" fill="#1a1a1a">net +2</text>
+<text x="696" y="228" font-size="11" fill="#2e7d32">cassette kept</text>
+<text x="276" y="250" font-size="11.5" font-style="italic" fill="#c0392b">cacna1db</text>
+<text x="356" y="250" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="240" x2="408" y2="253" stroke="#e3e6ea"/>
+<rect x="416" y="239" width="146" height="15" fill="none" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="489.0" y="250" font-size="10.5" text-anchor="middle" fill="#c0392b">not recovered</text>
+<line x1="570" y1="240" x2="570" y2="253" stroke="#e3e6ea"/>
+<text x="578" y="250" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="250" font-size="11.5" font-weight="700" fill="#8a9099">net 0</text>
+<text x="696" y="250" font-size="11" fill="#c0392b">no qualifying cassette recovered</text>
+<text x="26" y="290" font-size="12.5" font-style="italic" fill="#1a1a1a">Danio rerio</text>
+<text x="26" y="305" font-size="10" fill="#8a9099">zebrafish · Cypriniformes</text>
+<text x="276" y="290" font-size="11.5" font-style="italic" fill="#2e7d32">cacna1da</text>
+<text x="356" y="290" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="280" x2="408" y2="293" stroke="#e3e6ea"/>
+<text x="416" y="290" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">I</text>
+<text x="431" y="290" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">C</text>
+<text x="446" y="290" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">V</text>
+<text x="461" y="290" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">Q</text>
+<text x="476" y="290" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="491" y="290" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="506" y="290" font-family="monospace" font-size="12.5" font-weight="700" fill="#d05a9e">D</text>
+<text x="521" y="290" font-family="monospace" font-size="12.5" font-weight="700" fill="#0b3ea8">R</text>
+<text x="536" y="290" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">M</text>
+<text x="551" y="290" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">L</text>
+<line x1="570" y1="280" x2="570" y2="293" stroke="#e3e6ea"/>
+<text x="578" y="290" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="290" font-size="11.5" font-weight="700" fill="#1a1a1a">net +2</text>
+<text x="696" y="290" font-size="11" fill="#2e7d32">cassette kept</text>
+<text x="276" y="312" font-size="11.5" font-style="italic" fill="#c0392b">cacna1db</text>
+<text x="356" y="312" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="302" x2="408" y2="315" stroke="#e3e6ea"/>
+<rect x="416" y="301" width="146" height="15" fill="none" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="489.0" y="312" font-size="10.5" text-anchor="middle" fill="#c0392b">not recovered</text>
+<line x1="570" y1="302" x2="570" y2="315" stroke="#e3e6ea"/>
+<text x="578" y="312" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="312" font-size="11.5" font-weight="700" fill="#8a9099">net 0</text>
+<text x="696" y="312" font-size="11" fill="#c0392b">no qualifying cassette recovered</text>
+<text x="26" y="352" font-size="12.5" font-style="italic" fill="#1a1a1a">Oryzias latipes</text>
+<text x="26" y="367" font-size="10" fill="#8a9099">medaka · Beloniformes</text>
+<text x="276" y="352" font-size="11.5" font-style="italic" fill="#2e7d32">cacna1da</text>
+<text x="356" y="352" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="342" x2="408" y2="355" stroke="#e3e6ea"/>
+<text x="416" y="352" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">L</text>
+<text x="431" y="352" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">C</text>
+<text x="446" y="352" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">V</text>
+<text x="461" y="352" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">P</text>
+<text x="476" y="352" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="491" y="352" font-family="monospace" font-size="12.5" font-weight="700" fill="#4a86e8">K</text>
+<text x="506" y="352" font-family="monospace" font-size="12.5" font-weight="700" fill="#d05a9e">D</text>
+<text x="521" y="352" font-family="monospace" font-size="12.5" font-weight="700" fill="#0b3ea8">R</text>
+<text x="536" y="352" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">M</text>
+<text x="551" y="352" font-family="monospace" font-size="12.5" font-weight="400" fill="#1a1a1a">L</text>
+<line x1="570" y1="342" x2="570" y2="355" stroke="#e3e6ea"/>
+<text x="578" y="352" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="352" font-size="11.5" font-weight="700" fill="#1a1a1a">net +2</text>
+<text x="696" y="352" font-size="11" fill="#2e7d32">cassette kept</text>
+<text x="276" y="374" font-size="11.5" font-style="italic" fill="#c0392b">cacna1db</text>
+<text x="356" y="374" font-family="monospace" font-size="12" fill="#8a9099">…IAFKP</text>
+<line x1="408" y1="364" x2="408" y2="377" stroke="#e3e6ea"/>
+<rect x="416" y="363" width="146" height="15" fill="none" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="489.0" y="374" font-size="10.5" text-anchor="middle" fill="#c0392b">not recovered</text>
+<line x1="570" y1="364" x2="570" y2="377" stroke="#e3e6ea"/>
+<text x="578" y="374" font-family="monospace" font-size="12" fill="#8a9099">GYF…</text>
+<text x="636" y="374" font-size="11.5" font-weight="700" fill="#8a9099">net 0</text>
+<text x="696" y="374" font-size="11" fill="#c0392b">no qualifying cassette recovered</text>
+<rect x="22" y="406" width="1136" height="70" fill="#f7f8fa" stroke="#e3e6ea"/>
+<text x="32" y="422" font-size="12" font-weight="700" fill="#1a1a1a">Two independent routes to the same functional loss of the charged insert:</text>
+<text x="32" y="442" font-size="11.5" fill="#1a1a1a">• teleost <tspan font-style="italic">cacna1db</tspan>: <tspan fill="#c0392b">no qualifying cassette recovered</tspan> — exon A adjoins exon C (not recovered, rather than deleted, pending synteny).</text>
+<text x="32" y="460" font-size="11.5" fill="#1a1a1a">• rodent (Muroidea): <tspan fill="#c0392b">splice-acceptor point mutation</tspan> (<tspan font-family="monospace">AG→GG</tspan>) — the 30 nt persist as a pseudo-exon that cannot be spliced (see DNA supplementary).</text>
+<text x="26" y="494" font-size="10.5" fill="#1a1a1a"><tspan font-weight="700">Salmonid exception:</tspan> <tspan font-style="italic">Oncorhynchus mykiss</tspan> underwent a further duplication (Ss4R). The module is retained in one copy (<tspan font-family="monospace">LCVEKKDRDP</tspan>, net 0) while the copy carrying the</text>
+<text x="26" y="510" font-size="10.5" fill="#1a1a1a"><tspan font-style="italic">cacna1da</tspan> annotation lacks it, so the two-paralog dichotomy does not map onto the annotation in this lineage.</text>
+<text x="26" y="532" font-size="10.5" fill="#8a9099">Paralog assignment: reference annotation (Electrophorus, Ictalurus) or protein-to-genome placement checked against the annotated gene coordinates (Danio, Oryzias). Non-teleost lineages carry a single cassette-bearing ortholog.</text>
+<text x="26" y="547" font-size="10.5" fill="#8a9099">Orders sampled for paralogy: Beloniformes, Cypriniformes, Gymnotiformes, Salmoniformes, Siluriformes (five of the six teleost orders in the panel of Fig. 1).</text>
+</g>
+</svg>

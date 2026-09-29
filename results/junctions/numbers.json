@@ -1,0 +1,513 @@
+{
+ "numbers": [
+  {
+   "id": "gtex_pair_samples",
+   "section": "2.5",
+   "quantity": "GTEx samples (min over the two junctions)",
+   "value": 22,
+   "expected": 22,
+   "match": true,
+   "source": "human_detect.json:hits"
+  },
+  {
+   "id": "gtex_pair_reads",
+   "section": "2.5",
+   "quantity": "GTEx reads (min over the two junctions)",
+   "value": 24,
+   "expected": 24,
+   "match": true,
+   "source": "human_detect.json:hits"
+  },
+  {
+   "id": "srav3h_pair_samples",
+   "section": "2.5",
+   "quantity": "SRAv3h samples (min over the two junctions)",
+   "value": 152,
+   "expected": 152,
+   "match": true,
+   "source": "human_detect.json:hits"
+  },
+  {
+   "id": "srav3h_pair_reads",
+   "section": "2.5",
+   "quantity": "SRAv3h reads (min over the two junctions)",
+   "value": 261,
+   "expected": 261,
+   "match": true,
+   "source": "human_detect.json:hits"
+  },
+  {
+   "id": "gtex_consensus_match",
+   "section": "2.5",
+   "quantity": "GTEx cassette consensus match (/10)",
+   "value": 9,
+   "expected": 9,
+   "match": true,
+   "source": "human_detect.json:hits"
+  },
+  {
+   "id": "gtex_up_samples",
+   "section": "2.5",
+   "quantity": "GTEx upstream-junction samples",
+   "value": 26,
+   "expected": 26,
+   "match": true,
+   "source": "psi.json:gtexv2.incl1_samples"
+  },
+  {
+   "id": "gtex_down_samples",
+   "section": "2.5",
+   "quantity": "GTEx downstream-junction samples",
+   "value": 22,
+   "expected": 22,
+   "match": true,
+   "source": "psi.json:gtexv2.incl2_samples"
+  },
+  {
+   "id": "tissue_distinct_samples",
+   "section": "2.5/Table 2",
+   "quantity": "distinct GTEx samples with >=1 junction",
+   "value": 34,
+   "expected": 34,
+   "match": true,
+   "source": "tissue_table.json:samples_distinct"
+  },
+  {
+   "id": "tissue_both_samples",
+   "section": "2.5/Table 2",
+   "quantity": "samples with both junctions",
+   "value": 14,
+   "expected": 14,
+   "match": true,
+   "source": "tissue_table.json:samples_both_junctions"
+  },
+  {
+   "id": "tissue_n",
+   "section": "2.5/Table 2/Abstract",
+   "quantity": "tissues with detection",
+   "value": 13,
+   "expected": 13,
+   "match": true,
+   "source": "tissue_table.json:n_tissues"
+  },
+  {
+   "id": "tissue_max_rate_pct",
+   "section": "2.5/Abstract/3.x",
+   "quantity": "maximum detection rate (%)",
+   "value": 2.8,
+   "expected": 2.8,
+   "match": true,
+   "source": "tissue_table.json:max_rate_pct"
+  },
+  {
+   "id": "tissue_max_tissue",
+   "section": "2.5",
+   "quantity": "tissue with the maximum rate",
+   "value": "Brain - Cerebellar Hemisphere",
+   "expected": "Brain - Cerebellar Hemisphere",
+   "match": true,
+   "source": "tissue_table.json:max_tissue"
+  },
+  {
+   "id": "tissue_cerebellum_pct",
+   "section": "2.5",
+   "quantity": "cerebellum detection rate (%)",
+   "value": 1.75,
+   "expected": 1.75,
+   "match": true,
+   "source": "tissue_table.json:rows (text rounds to 1.8%)"
+  },
+  {
+   "id": "psi_gtex_pct",
+   "section": "2.5/3.x",
+   "quantity": "PSI GTEx (%)",
+   "value": 0.064,
+   "expected": 0.064,
+   "match": true,
+   "source": "psi.json:gtexv2.psi"
+  },
+  {
+   "id": "psi_srav3h_pct",
+   "section": "2.5/3.x",
+   "quantity": "PSI SRAv3h (%)",
+   "value": 0.076,
+   "expected": 0.076,
+   "match": true,
+   "source": "psi.json:srav3h.psi"
+  },
+  {
+   "id": "psi_gtex_incl_reads",
+   "section": "2.5",
+   "quantity": "GTEx inclusion reads up/down",
+   "value": [
+    26,
+    24
+   ],
+   "expected": [
+    26,
+    24
+   ],
+   "match": true,
+   "source": "psi.json:gtexv2.incl1_reads/incl2_reads"
+  },
+  {
+   "id": "psi_gtex_incl_samples",
+   "section": "2.5",
+   "quantity": "GTEx inclusion samples up/down",
+   "value": [
+    26,
+    22
+   ],
+   "expected": [
+    26,
+    22
+   ],
+   "match": true,
+   "source": "psi.json:gtexv2.incl1_samples/incl2_samples"
+  },
+  {
+   "id": "psi_gtex_skip",
+   "section": "2.5",
+   "quantity": "GTEx skipping junctions / reads / samples",
+   "value": [
+    1,
+    39052,
+    8982
+   ],
+   "expected": [
+    1,
+    39052,
+    8982
+   ],
+   "match": true,
+   "source": "psi.json:gtexv2.skip_*"
+  },
+  {
+   "id": "psi_srav3h_incl_reads",
+   "section": "2.5",
+   "quantity": "SRAv3h inclusion reads up/down",
+   "value": [
+    293,
+    265
+   ],
+   "expected": [
+    293,
+    265
+   ],
+   "match": true,
+   "source": "psi.json:srav3h.incl1_reads/incl2_reads"
+  },
+  {
+   "id": "psi_srav3h_incl_samples",
+   "section": "2.5",
+   "quantity": "SRAv3h inclusion samples up/down",
+   "value": [
+    168,
+    156
+   ],
+   "expected": [
+    168,
+    156
+   ],
+   "match": true,
+   "source": "psi.json:srav3h.incl1_samples/incl2_samples"
+  },
+  {
+   "id": "psi_srav3h_skip",
+   "section": "2.5",
+   "quantity": "SRAv3h skipping junctions / reads",
+   "value": [
+    3,
+    368861
+   ],
+   "expected": [
+    3,
+    368861
+   ],
+   "match": true,
+   "source": "psi.json:srav3h.skip_*"
+  },
+  {
+   "id": "human_calib_pairs_gtexv2",
+   "section": "2.5/5.8",
+   "quantity": "human calibration flanking-junction pairs (gtexv2)",
+   "value": 9,
+   "expected": 9,
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "human_calib_exons_gtexv2",
+   "section": "2.5/5.8",
+   "quantity": "human calibration distinct exons (gtexv2)",
+   "value": 7,
+   "expected": 7,
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "human_calib_len_range_gtexv2",
+   "section": "2.5",
+   "quantity": "human calibration exon length range (nt)",
+   "value": [
+    27,
+    60
+   ],
+   "expected": [
+    27,
+    60
+   ],
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "human_calib_pairs_srav3h",
+   "section": "2.5/5.8",
+   "quantity": "human calibration flanking-junction pairs (srav3h)",
+   "value": 9,
+   "expected": 9,
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "human_calib_exons_srav3h",
+   "section": "2.5/5.8",
+   "quantity": "human calibration distinct exons (srav3h)",
+   "value": 7,
+   "expected": 7,
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "human_calib_len_range_srav3h",
+   "section": "2.5",
+   "quantity": "human calibration exon length range (nt)",
+   "value": [
+    27,
+    60
+   ],
+   "expected": [
+    27,
+    60
+   ],
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "human_obs_gtex",
+   "section": "2.5",
+   "quantity": "observability GTEx (max samples of an annotated junction)",
+   "value": 13552,
+   "expected": 13552,
+   "match": true,
+   "source": "human_detect.json:compilations.gtexv2.annotated_max_samples"
+  },
+  {
+   "id": "human_obs_srav3h",
+   "section": "2.5",
+   "quantity": "observability SRAv3h",
+   "value": 62665,
+   "expected": 62665,
+   "match": true,
+   "source": "human_detect.json:compilations.srav3h.annotated_max_samples"
+  },
+  {
+   "id": "thresholds",
+   "section": "2.5/5.7",
+   "quantity": "detection thresholds (samples, reads)",
+   "value": [
+    2,
+    5
+   ],
+   "expected": [
+    2,
+    5
+   ],
+   "match": true,
+   "source": "human_detect.json:criteria"
+  },
+  {
+   "id": "mouse_obs",
+   "section": "2.7/Sup Note 1",
+   "quantity": "observability SRAv1M",
+   "value": 176889,
+   "expected": 176889,
+   "match": true,
+   "source": "mouse_detect_29to31nt.json:annotated_max_samples"
+  },
+  {
+   "id": "mouse_calib_pairs",
+   "section": "2.7/Sup Note 1",
+   "quantity": "mouse calibration flanking-junction pairs",
+   "value": 16,
+   "expected": 16,
+   "match": true,
+   "source": "mouse_detect_29to31nt.json:calibration_annotated_short_exons"
+  },
+  {
+   "id": "mouse_calib_exons",
+   "section": "2.7/Sup Note 1",
+   "quantity": "mouse calibration distinct exons",
+   "value": 10,
+   "expected": 10,
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "mouse_calib_len_range",
+   "section": "2.7/Sup Note 1",
+   "quantity": "mouse calibration exon length range (nt)",
+   "value": [
+    27,
+    60
+   ],
+   "expected": [
+    27,
+    60
+   ],
+   "match": true,
+   "source": "numbers.json:calibration"
+  },
+  {
+   "id": "mouse_30nt_candidates",
+   "section": "Sup Note 1",
+   "quantity": "30-nt candidate junction pairs scanned",
+   "value": 4866,
+   "expected": 4866,
+   "match": true,
+   "source": "mouse_detect_30nt.json:compilations.srav1m.exon30_candidates"
+  },
+  {
+   "id": "mouse_best_match",
+   "section": "Sup Note 1",
+   "quantity": "best consensus match among 30-nt candidates (/10)",
+   "value": 4,
+   "expected": 4,
+   "match": true,
+   "source": "mouse_detect_30nt.json:hits.match_consensus"
+  },
+  {
+   "id": "mouse_29_31_matched",
+   "section": "2.7/5.7",
+   "quantity": "sequence-matched (>=8/10) junctions at 29/30/31 nt",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "expected": [
+    0,
+    0,
+    0
+   ],
+   "match": true,
+   "source": "mouse_detect_29to31nt.json:per_length.*.sequence_matched"
+  },
+  {
+   "id": "mouse_29_31_raw",
+   "section": "(not in text)",
+   "quantity": "threshold-passing pairs at 29/30/31 nt",
+   "value": [
+    23,
+    21,
+    17
+   ],
+   "expected": [
+    23,
+    21,
+    17
+   ],
+   "match": true,
+   "source": "mouse_detect_29to31nt.json:per_length.*.threshold_passing_raw"
+  },
+  {
+   "id": "mouse_match_min",
+   "section": "2.7/5.7",
+   "quantity": "consensus match threshold (/10)",
+   "value": 8,
+   "expected": 8,
+   "match": true,
+   "source": "mouse_detect_29to31nt.json:match_min"
+  },
+  {
+   "id": "mouse_compilations",
+   "section": "Table 9/Sup Note 1",
+   "quantity": "mouse compilations used",
+   "value": [
+    "srav1m"
+   ],
+   "expected": [
+    "srav1m"
+   ],
+   "match": true,
+   "source": "mouse_detect_29to31nt.json:compilations"
+  }
+ ],
+ "calibration": {
+  "gtexv2": {
+   "pairs": 9,
+   "exons": 7,
+   "exon_lengths": [
+    27,
+    45,
+    53,
+    60
+   ],
+   "exon_coords": [
+    "chr3:53718682-53718741",
+    "chr3:53719755-53719781",
+    "chr3:53740280-53740339",
+    "chr3:53740419-53740478",
+    "chr3:53745823-53745875",
+    "chr3:53769973-53770017",
+    "chr3:53802147-53802173"
+   ]
+  },
+  "srav3h": {
+   "pairs": 9,
+   "exons": 7,
+   "exon_lengths": [
+    27,
+    45,
+    53,
+    60
+   ],
+   "exon_coords": [
+    "chr3:53718682-53718741",
+    "chr3:53719755-53719781",
+    "chr3:53740280-53740339",
+    "chr3:53740419-53740478",
+    "chr3:53745823-53745875",
+    "chr3:53769973-53770017",
+    "chr3:53802147-53802173"
+   ]
+  },
+  "srav1m": {
+   "pairs": 16,
+   "exons": 10,
+   "exon_lengths": [
+    27,
+    34,
+    41,
+    45,
+    49,
+    53,
+    60
+   ],
+   "exon_coords": [
+    "chr14:30050234-30050260",
+    "chr14:30082952-30082996",
+    "chr14:30102211-30102263",
+    "chr14:30107653-30107712",
+    "chr14:30107786-30107845",
+    "chr14:30128772-30128798",
+    "chr14:30129789-30129848",
+    "chr14:30482193-30482233",
+    "chr14:30487450-30487498",
+    "chr14:30487465-30487498"
+   ]
+  }
+ },
+ "note": "Calibration is counted by the detectors as flanking-junction pairs; distinct exons are the unique (start,end) of those pairs. Destructive tests (main 2.5/5.8) are NOT produced here: no harness for them survives in this area.",
+ "fail": 0
+}

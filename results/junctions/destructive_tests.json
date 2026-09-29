@@ -1,0 +1,208 @@
+{
+ "tests": [
+  {
+   "test": "B1",
+   "perturbation": "none (real input)",
+   "detector": "detect.py human",
+   "expected": [
+    "positive"
+   ],
+   "got": "positive",
+   "verdict": "used (junction pair of a 30-nt exon with consensus match >= 8/10 detected)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "",
+   "calibration": 18,
+   "annotated_max": 62665,
+   "hits_at_cassette": 5,
+   "passed": true
+  },
+  {
+   "test": "B2",
+   "perturbation": "none (real input)",
+   "detector": "detect.py mouse 30nt",
+   "expected": [
+    "negative"
+   ],
+   "got": "negative",
+   "verdict": "not used (193 threshold-passing 30-nt pairs, but 0 with consensus match >= 8/10; all are unrelated 30-nt exons)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "",
+   "calibration": 16,
+   "annotated_max": 176889,
+   "hits_at_cassette": 0,
+   "passed": true
+  },
+  {
+   "test": "B3",
+   "perturbation": "none (real input)",
+   "detector": "mouse_detect.py 29-31",
+   "expected": [
+    "negative"
+   ],
+   "got": "negative",
+   "verdict": "not detected (threshold-passing pairs exist, but 0 with sequence match >= 8/10 at 29, 30 and 31 nt; all are unrelated exons). The 30-nt-only conclusion holds when the length window is widened",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "",
+   "calibration": 16,
+   "annotated_max": 176889,
+   "passed": true
+  },
+  {
+   "test": "D1",
+   "perturbation": "cassette junction pair removed",
+   "detector": "detect.py human",
+   "expected": [
+    "negative"
+   ],
+   "got": "negative",
+   "verdict": "not used (44 threshold-passing 30-nt pairs, but 0 with consensus match >= 8/10; all are unrelated 30-nt exons)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "gtexv2: removed 2 rows; srav3h: removed 5 rows",
+   "calibration": 18,
+   "annotated_max": 62665,
+   "hits_at_cassette": 0,
+   "passed": true
+  },
+  {
+   "test": "D2",
+   "perturbation": "cassette junctions cut to 1 sample",
+   "detector": "detect.py human",
+   "expected": [
+    "undetermined"
+   ],
+   "got": "undetermined",
+   "verdict": "undetermined - 5 30-nt pair(s) with consensus match >= 8/10, all below the pre-registered thresholds (2 samples, 5 reads)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "gtexv2: 2 rows cut to 1 sample; srav3h: 5 rows cut to 1 sample",
+   "calibration": 18,
+   "annotated_max": 62665,
+   "hits_at_cassette": 5,
+   "passed": true
+  },
+  {
+   "test": "D3",
+   "perturbation": "cassette junctions cut to 4 reads",
+   "detector": "detect.py human",
+   "expected": [
+    "undetermined"
+   ],
+   "got": "undetermined",
+   "verdict": "undetermined - 5 30-nt pair(s) with consensus match >= 8/10, all below the pre-registered thresholds (2 samples, 5 reads)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "gtexv2: 2 rows cut to <= 2 samples, <= 4 reads; srav3h: 5 rows cut to <= 2 samples, <= 4 reads",
+   "calibration": 18,
+   "annotated_max": 62665,
+   "hits_at_cassette": 5,
+   "passed": true
+  },
+  {
+   "test": "D4",
+   "perturbation": "29-nt decoy (downstream -1 nt)",
+   "detector": "detect.py human",
+   "expected": [
+    "negative"
+   ],
+   "got": "negative",
+   "verdict": "not used (44 threshold-passing 30-nt pairs, but 0 with consensus match >= 8/10; all are unrelated 30-nt exons)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "gtexv2: 1 downstream rows moved -1 nt; srav3h: 4 downstream rows moved -1 nt",
+   "calibration": 18,
+   "annotated_max": 62665,
+   "hits_at_cassette": 0,
+   "passed": true
+  },
+  {
+   "test": "D5",
+   "perturbation": "31-nt decoy (downstream +1 nt)",
+   "detector": "detect.py human",
+   "expected": [
+    "negative"
+   ],
+   "got": "negative",
+   "verdict": "not used (44 threshold-passing 30-nt pairs, but 0 with consensus match >= 8/10; all are unrelated 30-nt exons)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "gtexv2: 1 downstream rows moved +1 nt; srav3h: 4 downstream rows moved +1 nt",
+   "calibration": 18,
+   "annotated_max": 62665,
+   "hits_at_cassette": 0,
+   "passed": true
+  },
+  {
+   "test": "D6",
+   "perturbation": "calibration set removed",
+   "detector": "detect.py mouse 30nt",
+   "expected": [
+    "undetermined"
+   ],
+   "got": "undetermined",
+   "verdict": "undetermined - detector recovered no annotated short cassette exon (possibly blind)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "removed 22 annotated rows",
+   "calibration": 0,
+   "annotated_max": 156674,
+   "hits_at_cassette": 0,
+   "passed": true
+  },
+  {
+   "test": "D6",
+   "perturbation": "calibration set removed",
+   "detector": "mouse_detect.py 29-31",
+   "expected": [
+    "undetermined"
+   ],
+   "got": "undetermined",
+   "verdict": "undetermined - detector recovered no annotated short exon (possibly blind)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "removed 22 annotated rows",
+   "calibration": 0,
+   "annotated_max": 156674,
+   "passed": true
+  },
+  {
+   "test": "D7",
+   "perturbation": "annotated junctions cut to 99 samples",
+   "detector": "detect.py mouse 30nt",
+   "expected": [
+    "undetermined"
+   ],
+   "got": "undetermined",
+   "verdict": "undetermined - adjacent annotated junctions seen in fewer than 100 samples (locus not measured)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "82 annotated rows cut to 99 samples",
+   "calibration": 16,
+   "annotated_max": 99,
+   "hits_at_cassette": 0,
+   "passed": true
+  },
+  {
+   "test": "D7",
+   "perturbation": "annotated junctions cut to 99 samples",
+   "detector": "mouse_detect.py 29-31",
+   "expected": [
+    "undetermined"
+   ],
+   "got": "undetermined",
+   "verdict": "undetermined - adjacent annotated junctions seen in fewer than 100 samples (locus not measured)",
+   "perturbation_check": true,
+   "manuscript_criterion_met": true,
+   "note": "82 annotated rows cut to 99 samples",
+   "calibration": 16,
+   "annotated_max": 99,
+   "passed": true
+  }
+ ],
+ "n_checks": 12,
+ "n_failed": 0,
+ "note": "perturbed copies of data/junctions inputs; detectors run unmodified"
+}

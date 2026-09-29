@@ -1,0 +1,34 @@
+{
+ "cassette": "chr3:53754915-53754944",
+ "compilations": {
+  "gtexv2": {
+   "junctions": 2057,
+   "incl1_junctions": 1,
+   "incl1_reads": 26,
+   "incl1_samples": 26,
+   "incl2_junctions": 1,
+   "incl2_reads": 24,
+   "incl2_samples": 22,
+   "skip_junctions": 1,
+   "skip_reads": 39052,
+   "skip_samples": 8982,
+   "psi": 0.00064,
+   "skip_observed": true
+  },
+  "srav3h": {
+   "junctions": 14533,
+   "incl1_junctions": 1,
+   "incl1_reads": 293,
+   "incl1_samples": 168,
+   "incl2_junctions": 4,
+   "incl2_reads": 265,
+   "incl2_samples": 156,
+   "skip_junctions": 3,
+   "skip_reads": 368861,
+   "skip_samples": 56258,
+   "psi": 0.00076,
+   "skip_observed": true
+  }
+ },
+ "note": "PSI = inclusion reads / (inclusion + skipping). The detection rate (Table 2) is a different quantity with a different numerator and is reported separately."
+}

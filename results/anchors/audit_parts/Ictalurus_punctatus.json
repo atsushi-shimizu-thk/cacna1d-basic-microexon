@@ -1,0 +1,56 @@
+{
+ "label": "Ictalurus_punctatus",
+ "source": "R2_package_20260904",
+ "gff": "Ictalurus_punctatus.gff",
+ "n_mrna": 5,
+ "n_loci": 5,
+ "genome": "GCF_001660625.3_Coco_2.0_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_030420.2",
+   "strand": "+",
+   "interval_nt": 1727,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_030436.2",
+   "strand": "-",
+   "interval_nt": 2333,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_030434.2",
+   "strand": "+",
+   "interval_nt": 15482,
+   "exonC_aa8": "GYFSDPWN",
+   "type": "G",
+   "id_to_G": 7,
+   "id_to_H": 5
+  },
+  {
+   "contig": "NC_030420.2",
+   "strand": "+",
+   "interval_nt": 135,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_030420.2",
+   "strand": "+",
+   "interval_nt": 116,
+   "exonC_aa8": "HYFIDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

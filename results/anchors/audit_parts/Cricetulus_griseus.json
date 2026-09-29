@@ -1,0 +1,38 @@
+{
+ "label": "Cricetulus_griseus",
+ "source": "R2_package_20260904",
+ "gff": "Cricetulus_griseus.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_003668045.3_CriGri-PICRH-1.0_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NW_023276807.1",
+   "strand": "+",
+   "interval_nt": 5599,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_048604.1",
+   "strand": "+",
+   "interval_nt": 249,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_048601.1",
+   "strand": "+",
+   "interval_nt": 14127,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

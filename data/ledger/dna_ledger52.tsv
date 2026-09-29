@@ -1,0 +1,53 @@
+order	species	clade	cassette_aa	cassette_dna	er	splice
+1	Leucoraja erinacea	Elasmobranchii	VCVKKKERWL	GTGTGTGTGAAAAAAAAGGAGAGATGGCTA	present	ok
+2	Scyliorhinus retifer	Elasmobranchii	VCVPKKERWL	GTATGTGTGCCAAAAAAGGAAAGATGGCTA	present	cDNA
+3	Acipenser ruthenus	Actinopterygii (Acipenseridae)	LCVEKRKRML	CTCTGTGTGGAGAAAAGGAAGAGAATGCTA	present	ok
+4	Polyodon spathula	Actinopterygii (Polyodontidae)	LCVEKKKRVL	CTCTGTGTGGAAAAAAAGAAGAGAGTGCTA	present	ok
+5	Paramormyrops kingsleyae	Teleostei (Mormyridae)	LFVPKKERTL	CTCTTTGTGCCAAAGAAGGAACGAACACTT	present	ok
+6	Danio rerio	Teleostei (Cypriniformes)	ICVQKKDRML	ATTTGTGTTCAGAAGAAGGACAGAATGCTA	absent	ok
+7	Ictalurus punctatus	Teleostei (Siluriformes)	LFVPKKERVL	CTGTTTGTTCCGAAGAAGGAAAGAGTACTT	present	ok
+8	Electrophorus electricus	Teleostei (Gymnotiformes)	LFVKKKDRKL	CTCTTTGTTAAGAAGAAGGACAGAAAGCTT	present	ok
+9	Oncorhynchus mykiss	Teleostei	LCVEKKDRDP	CTTTGTGTTGAGAAGAAGGACAGGGACCCA	absent	ok
+10	Oryzias latipes	Teleostei (Beloniformes)	LCVPKKDRML	CTTTGTGTTCCGAAGAAGGACAGGATGCTA	absent	ok
+11	Latimeria chalumnae	Sarcopterygii (Actinistia)	VCVEKKERWL	GTTTGTGTGGAGAAAAAGGAAAGATGGCTA	present	ok
+12	Ambystoma mexicanum	Amphibia (Urodela)	LCVKKKDRWL	CTGTGCGTGAAAAAAAAGGACAGATGGCTA	present	ok
+13	Xenopus laevis	Amphibia (Anura)	ICVAKKERWL	ATTTGTGTGGCTAAAAAAGAACGATGGCTC	absent	ok
+14	Xenopus tropicalis	Amphibia (Anura)	ICVAKKERWL	ATTTGTGTGGCCAAAAAAGAACGATGGCTC	absent	ok
+15	Anolis carolinensis	Squamata	ICVPKKKRYL	ATTTGTGTGCCAAAAAAGAAAAGATATCTA	absent	ok
+16	Columba livia	Aves	IFVRKKERWL	ATTTTTGTAAGAAAAAAGGAAAGATGGCTA	absent	ok
+17	Gallus gallus	Aves	IFVRKKERWL	ATTTTTGTAAGAAAAAAGGAAAGATGGCTA	absent	ok
+18	Ornithorhynchus anatinus	Monotremata	IFVDKKERTF	ATTTTTGTCGACAAAAAAGAAAGAACATTT	present	ok
+19	Tachyglossus aculeatus	Monotremata	IFVNKKERTF	ATTTTTGTCAACAAAAAAGAAAGAACATTT	present	ok
+20	Monodelphis domestica	Marsupialia (Didelphimorphia)	IFVDQKERTL	ATTTTTGTGGACCAAAAAGAAAGAACACTT	absent	ok
+21	Sminthopsis crassicaudata	Marsupialia (Dasyuromorphia)	IFVDQKESTL	ATTTTTGTGGATCAAAAAGAAAGCACGCTT	absent	ok
+22	Sarcophilus harrisii	Marsupialia (Dasyuromorphia)	IFLDQKESTL	ATTTTTTTGGATCAAAAAGAAAGCACACTT	absent	ok
+23	Vombatus ursinus	Marsupialia (Diprotodontia)	IFVDPKERTL	ATTTTTGTGGACCCAAAAGAAAGAACACTT	absent	ok
+24	Heterocephalus glaber	Rodentia (Hystricomorpha)	IFVDQKERTF	ATCTTTGTGGACCAAAAAGAAAGGACATTT	absent	ok
+25	Cricetulus griseus	Rodentia (Muroidea)	LFVDQKERTF	CTCTTTGTGGACCAAAAAGAAAGGACATTT	absent	broken
+26	Mesocricetus auratus	Rodentia (Muroidea)	IFVDQKERTF	ATCTTTGTGGACCAAAAAGAAAGGACATTT	absent	broken
+27	Peromyscus leucopus	Rodentia (Muroidea)	IFVDQKERTF	ATCTTTGTGGACCAAAAAGAAAGGACATTT	absent	broken
+28	Rattus norvegicus	Rodentia (Muroidea)	IFVDQKKGHF	ATCTTTGTGGACCAAAAGAAAGGACATTTT	absent	broken
+29	Mus musculus	Rodentia	IFVDRKERTF	ATCTTTGTGGACCGAAAAGAAAGGACATTT	absent	broken
+30	Homo sapiens	Primates	IFVDQKERTF	ATCTTTGTGGACCAAAAAGAAAGGACATTT	absent	ok
+31	Pongo abelii	Primates	IFVDQKERTF	ATCTTTGTGGACCAAAAAGAAAGGACATTT	absent	ok
+32	Macaca fascicularis	Primates	IFVDQKERTF	ATCTTTGTGGACCAAAAAGAAAGGACATTT	absent	ok
+33	Loxodonta africana	Proboscidea (Afrotheria)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACACTA	absent	ok
+34	Choloepus didactylus	Xenarthra (Pilosa)	IFVDQKERTF	ATCTTTGTGGACCAAAAAGAAAGGACATTT	absent	ok
+35	Dasypus novemcinctus	Xenarthra (Cingulata)	VFVDQKERTL	GTCTTTGTAGACCAAAAAGAAAGGACACTT	absent	ok
+36	Myotis brandtii	Chiroptera	LFVDPKERTL	CTCTTTGTGGACCCAAAAGAAAGGACACTA	absent	ok
+37	Phoca vitulina	Carnivora	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACACTT	absent	ok
+38	Sus scrofa	Cetartiodactyla (Suidae)	IFVEQKERTL	ATCTTTGTGGAGCAAAAAGAAAGGACCCTT	absent	ok
+39	Bos taurus	Cetartiodactyla (Bovidae)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACACTT	absent	ok
+40	Hippopotamus amphibius	Hippopotamidae (sister to Cetacea)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACACTT	untested	ok
+41	Eubalaena glacialis	Mysticeti (Balaenidae)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACGCTT	untested	ok
+42	Balaenoptera musculus	Mysticeti (Balaenopteridae)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACGCTT	untested	ok
+43	Balaenoptera ricei	Mysticeti (Balaenopteridae)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACGCTT	untested	ok
+44	Physeter macrocephalus	Odontoceti (Physeteridae)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACGCTT	untested	ok
+45	Kogia breviceps	Odontoceti (Kogiidae)	IFVDQKERTL	ATCTTTGTGGACCAAAAAGAAAGGACGCTT	untested	ok
+46	Phocoena sinus	Odontoceti (Phocoenidae)	LFVDQKERTL	CTCTTTGTGGACCAAAAAGAAAGGACGCTT	untested	ok
+47	Peponocephala electra	Odontoceti (Delphinidae)	LFVDKKERTL	CTCTTTGTGGACAAAAAAGAAAGGACGCTT	untested	ok
+48	Lagenorhynchus albirostris	Odontoceti (Delphinidae)	LFVDKKERTL	CTCTTTGTGGACAAAAAAGAAAGGACGCTT	untested	ok
+49	Sotalia guianensis	Odontoceti (Delphinidae)	LFVDKKERTL	CTCTTTGTGGACAAAAAAGAAAGGACGCTT	present	ok
+50	Tursiops truncatus	Odontoceti (Delphinidae)	LFVDKKERTL	CTCTTTGTGGACAAAAAAGAAAGGACGCTT	present (validated)	ok
+51	Pseudorca crassidens	Odontoceti (Delphinidae)	LFVDKKERTL	CTCTTTGTGGACAAAAAAGAAAGGACGCTT	untested	ok
+52	Mesoplodon densirostris	Odontoceti (Ziphiidae)	IFVDQKEKTL	ATCTTTGTGGACCAAAAAGAAAAGACGCTT	untested	ok

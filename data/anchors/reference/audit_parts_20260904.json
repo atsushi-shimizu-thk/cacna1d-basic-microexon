@@ -1,0 +1,1597 @@
+{
+ "Acipenser_ruthenus": {
+  "label": "Acipenser_ruthenus",
+  "source": "R2_package_20260904",
+  "gff": "Acipenser_ruthenus.gff",
+  "n_mrna": 7,
+  "n_loci": 7,
+  "genome": "CACTIF01.fasta.gz",
+  "loci": [
+   {
+    "contig": "ENA|CACTIF010000216|CACTIF010000216.1",
+    "strand": "+",
+    "interval_nt": 2288,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "ENA|CACTIF010000214|CACTIF010000214.1",
+    "strand": "+",
+    "interval_nt": 2201,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "ENA|CACTIF010000185|CACTIF010000185.1",
+    "strand": "-",
+    "interval_nt": 406,
+    "exonC_aa8": "HYFMDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|CACTIF010000223|CACTIF010000223.1",
+    "strand": "+",
+    "interval_nt": 10026,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|CACTIF010000052|CACTIF010000052.1",
+    "strand": "+",
+    "interval_nt": 11905,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|CACTIF010000012|CACTIF010000012.1",
+    "strand": "-",
+    "interval_nt": 291,
+    "exonC_aa8": "GYFGDPWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   },
+   {
+    "contig": "ENA|CACTIF010000011|CACTIF010000011.1",
+    "strand": "+",
+    "interval_nt": 281,
+    "exonC_aa8": "GYFGDPWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   }
+  ],
+  "status": "ok"
+ },
+ "Ambystoma_mexicanum": {
+  "label": "Ambystoma_mexicanum",
+  "source": "R2_package_20260904",
+  "gff": "Ambystoma_mexicanum.gff",
+  "n_mrna": 1,
+  "n_loci": 1,
+  "genome": "GCF_040938575.1_AmexF1_CACNA1D_locus.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_090923.1_CACNA1D_locus",
+    "strand": "+",
+    "interval_nt": 35494,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   }
+  ],
+  "status": "ok"
+ },
+ "Balaenoptera_musculus": {
+  "label": "Balaenoptera_musculus",
+  "source": "R2_package_20260904",
+  "gff": "Balaenoptera_musculus.gff",
+  "n_mrna": 1,
+  "n_loci": 1,
+  "genome": "GCF_009873245.2_mBalMus1.pri.v3_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_045795.1",
+    "strand": "+",
+    "interval_nt": 8217,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   }
+  ],
+  "status": "ok"
+ },
+ "Balaenoptera_ricei": {
+  "label": "Balaenoptera_ricei",
+  "source": "R2_package_20260904",
+  "gff": "Balaenoptera_ricei.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_028023285.1_mBalRic1.hap2_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_082649.1",
+    "strand": "+",
+    "interval_nt": 8222,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_082660.1",
+    "strand": "-",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Bos_taurus": {
+  "label": "Bos_taurus",
+  "source": "R2_package_20260904",
+  "gff": "Bos_taurus.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_002263795.3_ARS-UCD2.0_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_037349.1",
+    "strand": "-",
+    "interval_nt": 9705,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_037332.1",
+    "strand": "+",
+    "interval_nt": 7987,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Choloepus_didactylus": {
+  "label": "Choloepus_didactylus",
+  "source": "R2_package_20260904",
+  "gff": "Choloepus_didactylus.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_015220235.1_mChoDid1.pri_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_051307.1",
+    "strand": "+",
+    "interval_nt": 22105,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_051314.1",
+    "strand": "+",
+    "interval_nt": 22258,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_051334.1",
+    "strand": "+",
+    "interval_nt": 252,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Cricetulus_griseus": {
+  "label": "Cricetulus_griseus",
+  "source": "R2_package_20260904",
+  "gff": "Cricetulus_griseus.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_003668045.3_CriGri-PICRH-1.0_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NW_023276807.1",
+    "strand": "+",
+    "interval_nt": 5599,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_048604.1",
+    "strand": "+",
+    "interval_nt": 249,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_048601.1",
+    "strand": "+",
+    "interval_nt": 14127,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Danio_rerio": {
+  "label": "Danio_rerio",
+  "source": "R2_package_20260904",
+  "gff": "Danio_rerio.gff",
+  "n_mrna": 5,
+  "n_loci": 5,
+  "genome": "GCA_052040795.2_GRCz13ab_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "CM124817.1",
+    "strand": "-",
+    "interval_nt": 5714,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "CM124814.1",
+    "strand": "+",
+    "interval_nt": 2852,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "CM124810.2",
+    "strand": "+",
+    "interval_nt": 1574,
+    "exonC_aa8": "HYFVDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "CM124814.1",
+    "strand": "+",
+    "interval_nt": 131,
+    "exonC_aa8": "HYFVDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "CM124814.1",
+    "strand": "-",
+    "interval_nt": 130,
+    "exonC_aa8": "HYFIDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Dasypus_novemcinctus": {
+  "label": "Dasypus_novemcinctus",
+  "source": "R2_package_20260904",
+  "gff": "Dasypus_novemcinctus.gff",
+  "n_mrna": 1,
+  "n_loci": 1,
+  "genome": "GCF_030445035.2_mDasNov1.1.hap2_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_080698.1",
+    "strand": "+",
+    "interval_nt": 8572,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   }
+  ],
+  "status": "ok"
+ },
+ "Electrophorus_electricus": {
+  "label": "Electrophorus_electricus",
+  "source": "R2_package_20260904",
+  "gff": "Electrophorus_electricus.gff",
+  "n_mrna": 5,
+  "n_loci": 5,
+  "genome": "GCF_041902795.1_ASM4190279v1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_137516.1",
+    "strand": "+",
+    "interval_nt": 1174,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_137500.1",
+    "strand": "-",
+    "interval_nt": 3656,
+    "exonC_aa8": "HYFVDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_137521.1",
+    "strand": "-",
+    "interval_nt": 132,
+    "exonC_aa8": "HYFMDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_137518.1",
+    "strand": "-",
+    "interval_nt": 1413,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_137516.1",
+    "strand": "+",
+    "interval_nt": 272,
+    "exonC_aa8": "HYFIDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Eubalaena_glacialis": {
+  "label": "Eubalaena_glacialis",
+  "source": "R2_package_20260904",
+  "gff": "Eubalaena_glacialis.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_028564815.1_mEubGla1.1.hap2._XY_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_083722.1",
+    "strand": "+",
+    "interval_nt": 8324,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_083736.1",
+    "strand": "-",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_083726.1",
+    "strand": "+",
+    "interval_nt": 13254,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Heterocephalus_glaber": {
+  "label": "Heterocephalus_glaber",
+  "source": "R2_package_20260904",
+  "gff": "Heterocephalus_glaber.gff",
+  "n_mrna": 1,
+  "n_loci": 1,
+  "genome": "GCA_944319725.1_Naked_mole-rat_paternal_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "OX090949.1",
+    "strand": "+",
+    "interval_nt": 11541,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   }
+  ],
+  "status": "ok"
+ },
+ "Hippopotamus_amphibius": {
+  "label": "Hippopotamus_amphibius",
+  "source": "R2_package_20260904",
+  "gff": "Hippopotamus_amphibius.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_030028045.1_mHipAmp2.hap2_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_080198.1",
+    "strand": "-",
+    "interval_nt": 9255,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_080203.1",
+    "strand": "+",
+    "interval_nt": 228,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Ictalurus_punctatus": {
+  "label": "Ictalurus_punctatus",
+  "source": "R2_package_20260904",
+  "gff": "Ictalurus_punctatus.gff",
+  "n_mrna": 5,
+  "n_loci": 5,
+  "genome": "GCF_001660625.3_Coco_2.0_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_030420.2",
+    "strand": "+",
+    "interval_nt": 1727,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_030436.2",
+    "strand": "-",
+    "interval_nt": 2333,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_030434.2",
+    "strand": "+",
+    "interval_nt": 15482,
+    "exonC_aa8": "GYFSDPWN",
+    "type": "G",
+    "id_to_G": 7,
+    "id_to_H": 5
+   },
+   {
+    "contig": "NC_030420.2",
+    "strand": "+",
+    "interval_nt": 135,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_030420.2",
+    "strand": "+",
+    "interval_nt": 116,
+    "exonC_aa8": "HYFIDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Kogia_breviceps": {
+  "label": "Kogia_breviceps",
+  "source": "R2_package_20260904",
+  "gff": "Kogia_breviceps.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_026419965.1_mKogBre1_haplotype_1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_081319.1",
+    "strand": "-",
+    "interval_nt": 8538,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_081330.1",
+    "strand": "+",
+    "interval_nt": 231,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Lagenorhynchus_albirostris": {
+  "label": "Lagenorhynchus_albirostris",
+  "source": "R2_package_20260904",
+  "gff": "Lagenorhynchus_albirostris.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_949774975.1_mLagAlb1.1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_083104.1",
+    "strand": "-",
+    "interval_nt": 8987,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_083116.1",
+    "strand": "+",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Latimeria_chalumnae": {
+  "label": "Latimeria_chalumnae",
+  "source": "R2_package_20260904",
+  "gff": "Latimeria_chalumnae.gff",
+  "n_mrna": 4,
+  "n_loci": 4,
+  "genome": "GCF_037176945.1_fLatCha1.pri_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_088152.1",
+    "strand": "+",
+    "interval_nt": 11077,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_088145.1",
+    "strand": "+",
+    "interval_nt": 45073,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_088143.1",
+    "strand": "+",
+    "interval_nt": 629,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_088162.1",
+    "strand": "+",
+    "interval_nt": 2055,
+    "exonC_aa8": "GYFSDPWN",
+    "type": "G",
+    "id_to_G": 7,
+    "id_to_H": 5
+   }
+  ],
+  "status": "ok"
+ },
+ "Leucoraja_erinacea": {
+  "label": "Leucoraja_erinacea",
+  "source": "R2_package_20260904",
+  "gff": "Leucoraja_erinacea.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "JAMYXN01.fasta.gz",
+  "loci": [
+   {
+    "contig": "ENA|JAMYXN010000016|JAMYXN010000016.1",
+    "strand": "+",
+    "interval_nt": 10934,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|JAMYXN010000019|JAMYXN010000019.1",
+    "strand": "-",
+    "interval_nt": 11002,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|JAMYXN010000024|JAMYXN010000024.1",
+    "strand": "+",
+    "interval_nt": 6443,
+    "exonC_aa8": "GYFGDPWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   }
+  ],
+  "status": "ok"
+ },
+ "Loxodonta_africana": {
+  "label": "Loxodonta_africana",
+  "source": "R2_package_20260904",
+  "gff": "Loxodonta_africana.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCA_032717405.1_LafrH1_LGv1.0_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "CM064767.1",
+    "strand": "+",
+    "interval_nt": 8182,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "CM064752.1",
+    "strand": "-",
+    "interval_nt": 24848,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Mesocricetus_auratus": {
+  "label": "Mesocricetus_auratus",
+  "source": "R2_package_20260904",
+  "gff": "Mesocricetus_auratus.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_000349665.1_MesAur1.0_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NW_004801678.1",
+    "strand": "-",
+    "interval_nt": 2622,
+    "exonC_aa8": "GRRGRAWV",
+    "type": "G",
+    "id_to_G": 3,
+    "id_to_H": 2
+   },
+   {
+    "contig": "NW_004801786.1",
+    "strand": "+",
+    "interval_nt": 245,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NW_004801609.1",
+    "strand": "+",
+    "interval_nt": 14198,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Mesoplodon_densirostris": {
+  "label": "Mesoplodon_densirostris",
+  "source": "R2_package_20260904",
+  "gff": "Mesoplodon_densirostris.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_025265405.1_mMesDen1_primary_haplotype_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_082670.1",
+    "strand": "+",
+    "interval_nt": 8449,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_082681.1",
+    "strand": "+",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Monodelphis_domestica": {
+  "label": "Monodelphis_domestica",
+  "source": "R2_package_20260904",
+  "gff": "Monodelphis_domestica.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_027887165.1_mMonDom1.pri_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_077233.1",
+    "strand": "+",
+    "interval_nt": 13095,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_077235.1",
+    "strand": "+",
+    "interval_nt": 284,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_077231.1",
+    "strand": "-",
+    "interval_nt": 28413,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Mus_musculus": {
+  "label": "Mus_musculus",
+  "source": "R2_package_20260904",
+  "gff": "Mus_musculus.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCA_964188535.1_C57BL_6J_T2T_v1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "OZ077255.1",
+    "strand": "-",
+    "interval_nt": 5413,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "OZ077247.1",
+    "strand": "-",
+    "interval_nt": 14135,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Oncorhynchus_mykiss": {
+  "label": "Oncorhynchus_mykiss",
+  "source": "R2_package_20260904",
+  "gff": "Oncorhynchus_mykiss.gff",
+  "n_mrna": 7,
+  "n_loci": 7,
+  "genome": "GCF_013265735.2_USDA_OmykA_1.1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_048580.1",
+    "strand": "-",
+    "interval_nt": 863,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_048573.1",
+    "strand": "+",
+    "interval_nt": 1336,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_048571.1",
+    "strand": "-",
+    "interval_nt": 1642,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_048581.1",
+    "strand": "+",
+    "interval_nt": 1685,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_048585.1",
+    "strand": "+",
+    "interval_nt": 10227,
+    "exonC_aa8": "HYFVDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_048573.1",
+    "strand": "+",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFIDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_048579.1",
+    "strand": "+",
+    "interval_nt": 8534,
+    "exonC_aa8": "HYFVDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Ornithorhynchus_anatinus": {
+  "label": "Ornithorhynchus_anatinus",
+  "source": "R2_package_20260904",
+  "gff": "Ornithorhynchus_anatinus.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "platypus.fna",
+  "loci": [
+   {
+    "contig": "NC_041749.1",
+    "strand": "-",
+    "interval_nt": 6230,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_041752.1",
+    "strand": "-",
+    "interval_nt": 5278,
+    "exonC_aa8": "DYFSDPWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   },
+   {
+    "contig": "NC_041733.1",
+    "strand": "+",
+    "interval_nt": 288,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Oryzias_latipes": {
+  "label": "Oryzias_latipes",
+  "source": "T7_package",
+  "gff": "Oryzias_latipes.gff",
+  "n_mrna": 0,
+  "n_loci": 0,
+  "status": "no-bracket"
+ },
+ "Paramormyrops_kingsleyae": {
+  "label": "Paramormyrops_kingsleyae",
+  "source": "R2_package_20260904",
+  "gff": "Paramormyrops_kingsleyae.gff",
+  "n_mrna": 5,
+  "n_loci": 5,
+  "genome": "GCF_048594095.1_PKINGS_0.4_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_132802.1",
+    "strand": "-",
+    "interval_nt": 4342,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_132799.1",
+    "strand": "-",
+    "interval_nt": 4500,
+    "exonC_aa8": "HYFVDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_132802.1",
+    "strand": "+",
+    "interval_nt": 204,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_132804.1",
+    "strand": "+",
+    "interval_nt": 1371,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "NC_132804.1",
+    "strand": "-",
+    "interval_nt": 160,
+    "exonC_aa8": "HYFMDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Peponocephala_electra": {
+  "label": "Peponocephala_electra",
+  "source": "R2_package_20260904",
+  "gff": "Peponocephala_electra.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCA_051427945.1_mPepEle1.hap1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "CM121042.1",
+    "strand": "+",
+    "interval_nt": 8456,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "CM121054.1",
+    "strand": "+",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Peromyscus_leucopus": {
+  "label": "Peromyscus_leucopus",
+  "source": "R2_package_20260904",
+  "gff": "Peromyscus_leucopus.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_004664715.2_UCI_PerLeu_2.1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_051070.1",
+    "strand": "+",
+    "interval_nt": 6280,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_051083.1",
+    "strand": "-",
+    "interval_nt": 241,
+    "exonC_aa8": "HYFADAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Phocoena_sinus": {
+  "label": "Phocoena_sinus",
+  "source": "R2_package_20260904",
+  "gff": "Phocoena_sinus.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_008692025.1_mPhoSin1.pri_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_045773.1",
+    "strand": "-",
+    "interval_nt": 8423,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_045784.1",
+    "strand": "-",
+    "interval_nt": 231,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Physeter_macrocephalus": {
+  "label": "Physeter_macrocephalus",
+  "source": "R2_package_20260904",
+  "gff": "Physeter_macrocephalus.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_002837175.3_ASM283717v5_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_041231.1",
+    "strand": "-",
+    "interval_nt": 8483,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_041234.1",
+    "strand": "+",
+    "interval_nt": 234,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Polyodon_spathula": {
+  "label": "Polyodon_spathula",
+  "source": "R2_package_20260904",
+  "gff": "Polyodon_spathula.gff",
+  "n_mrna": 7,
+  "n_loci": 7,
+  "genome": "JADDYA01.fasta.gz",
+  "loci": [
+   {
+    "contig": "ENA|JADDYA010000669|JADDYA010000669.1",
+    "strand": "+",
+    "interval_nt": 2263,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   },
+   {
+    "contig": "ENA|JADDYA010000858|JADDYA010000858.1",
+    "strand": "-",
+    "interval_nt": 1693,
+    "exonC_aa8": "GYVEDAWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   },
+   {
+    "contig": "ENA|JADDYA010000285|JADDYA010000285.1",
+    "strand": "-",
+    "interval_nt": 12287,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|JADDYA010002076|JADDYA010002076.1",
+    "strand": "+",
+    "interval_nt": 849,
+    "exonC_aa8": "HYFMDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|JADDYA010000355|JADDYA010000355.1",
+    "strand": "-",
+    "interval_nt": 8212,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "ENA|JADDYA010000941|JADDYA010000941.1",
+    "strand": "-",
+    "interval_nt": 239,
+    "exonC_aa8": "GYFGDPWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   },
+   {
+    "contig": "ENA|JADDYA010000942|JADDYA010000942.1",
+    "strand": "-",
+    "interval_nt": 239,
+    "exonC_aa8": "GYFGDPWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   }
+  ],
+  "status": "ok"
+ },
+ "Pseudorca_crassidens": {
+  "label": "Pseudorca_crassidens",
+  "source": "R2_package_20260904",
+  "gff": "Pseudorca_crassidens.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_039906515.1_mPseCra1.hap1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_090305.1",
+    "strand": "+",
+    "interval_nt": 8449,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_090306.1",
+    "strand": "-",
+    "interval_nt": 13653,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_090317.1",
+    "strand": "+",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Rattus_norvegicus": {
+  "label": "Rattus_norvegicus",
+  "source": "R2_package_20260904",
+  "gff": "Rattus_norvegicus.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCF_036323735.1_GRCr8_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_086034.1",
+    "strand": "-",
+    "interval_nt": 4879,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_086022.1",
+    "strand": "-",
+    "interval_nt": 13852,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Sarcophilus_harrisii": {
+  "label": "Sarcophilus_harrisii",
+  "source": "R2_package_20260904",
+  "gff": "Sarcophilus_harrisii.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_902635505.1_mSarHar1.11_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_045426.1",
+    "strand": "+",
+    "interval_nt": 15403,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_045430.1",
+    "strand": "+",
+    "interval_nt": 29444,
+    "exonC_aa8": "GYFSDPWN",
+    "type": "G",
+    "id_to_G": 7,
+    "id_to_H": 5
+   },
+   {
+    "contig": "NC_045432.1",
+    "strand": "-",
+    "interval_nt": 318,
+    "exonC_aa8": "NYFCDAWN",
+    "type": "tie",
+    "id_to_G": 6,
+    "id_to_H": 6
+   }
+  ],
+  "status": "ok"
+ },
+ "Sminthopsis_crassicaudata": {
+  "label": "Sminthopsis_crassicaudata",
+  "source": "R2_package_20260904",
+  "gff": "Sminthopsis_crassicaudata.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_048593235.1_ASM4859323v1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_133617.1",
+    "strand": "-",
+    "interval_nt": 13872,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_133621.1",
+    "strand": "+",
+    "interval_nt": 32557,
+    "exonC_aa8": "GYFSDPWN",
+    "type": "G",
+    "id_to_G": 7,
+    "id_to_H": 5
+   },
+   {
+    "contig": "NC_133623.1",
+    "strand": "+",
+    "interval_nt": 321,
+    "exonC_aa8": "NYFYDAWN",
+    "type": "tie",
+    "id_to_G": 6,
+    "id_to_H": 6
+   }
+  ],
+  "status": "ok"
+ },
+ "Sotalia_guianensis": {
+  "label": "Sotalia_guianensis",
+  "source": "R2_package_20260904",
+  "gff": "Sotalia_guianensis.gff",
+  "n_mrna": 2,
+  "n_loci": 2,
+  "genome": "GCA_059578245.1_Sgui_1.0_genomic.fna",
+  "loci": [
+   {
+    "contig": "CM184177.1",
+    "strand": "+",
+    "interval_nt": 8661,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "CM184178.1",
+    "strand": "-",
+    "interval_nt": 13691,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Sus_scrofa": {
+  "label": "Sus_scrofa",
+  "source": "R2_package_20260904",
+  "gff": "Sus_scrofa.gff",
+  "n_mrna": 1,
+  "n_loci": 1,
+  "genome": "GCF_000003025.6_Sscrofa11.1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_010455.5",
+    "strand": "+",
+    "interval_nt": 8307,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   }
+  ],
+  "status": "ok"
+ },
+ "Tachyglossus_aculeatus": {
+  "label": "Tachyglossus_aculeatus",
+  "source": "R2_package_20260904",
+  "gff": "Tachyglossus_aculeatus.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "echidna_sb.fna",
+  "loci": [
+   {
+    "contig": "NC_052101.1",
+    "strand": "-",
+    "interval_nt": 6244,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_052071.1",
+    "strand": "-",
+    "interval_nt": 280,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_052092.1",
+    "strand": "+",
+    "interval_nt": 5455,
+    "exonC_aa8": "DYFSDPWN",
+    "type": "G",
+    "id_to_G": 6,
+    "id_to_H": 5
+   }
+  ],
+  "status": "ok"
+ },
+ "Tursiops_truncatus": {
+  "label": "Tursiops_truncatus",
+  "source": "R2_package_20260904",
+  "gff": "Tursiops_truncatus.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_011762595.1_mTurTru1.mat.Y_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_047043.1",
+    "strand": "+",
+    "interval_nt": 8458,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_047044.1",
+    "strand": "+",
+    "interval_nt": 13673,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_047055.1",
+    "strand": "+",
+    "interval_nt": 229,
+    "exonC_aa8": "HYFTDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 8
+   }
+  ],
+  "status": "ok"
+ },
+ "Vombatus_ursinus": {
+  "label": "Vombatus_ursinus",
+  "source": "R2_package_20260904",
+  "gff": "Vombatus_ursinus.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_900497805.2_bare-nosed_wombat_genome_assembly_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NW_020954595.1",
+    "strand": "-",
+    "interval_nt": 14560,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NW_020951860.1",
+    "strand": "+",
+    "interval_nt": 33726,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NW_020954631.1",
+    "strand": "-",
+    "interval_nt": 318,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Xenopus_laevis": {
+  "label": "Xenopus_laevis",
+  "source": "R2_package_20260904",
+  "gff": "Xenopus_laevis.gff",
+  "n_mrna": 5,
+  "n_loci": 5,
+  "genome": "GCF_017654675.1_Xenopus_laevis_v10.1_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_054377.1",
+    "strand": "-",
+    "interval_nt": 2568,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_054378.1",
+    "strand": "-",
+    "interval_nt": 2719,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_054375.1",
+    "strand": "+",
+    "interval_nt": 23022,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_054376.1",
+    "strand": "-",
+    "interval_nt": 19416,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_054385.1",
+    "strand": "-",
+    "interval_nt": 280,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ },
+ "Xenopus_tropicalis": {
+  "label": "Xenopus_tropicalis",
+  "source": "R2_package_20260904",
+  "gff": "Xenopus_tropicalis.gff",
+  "n_mrna": 3,
+  "n_loci": 3,
+  "genome": "GCF_000004195.4_UCB_Xtro_10.0_genomic.fna.gz",
+  "loci": [
+   {
+    "contig": "NC_030680.2",
+    "strand": "-",
+    "interval_nt": 3038,
+    "exonC_aa8": "GYFSDAWN",
+    "type": "G",
+    "id_to_G": 8,
+    "id_to_H": 6
+   },
+   {
+    "contig": "NC_030679.2",
+    "strand": "-",
+    "interval_nt": 25059,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   },
+   {
+    "contig": "NC_030684.2",
+    "strand": "-",
+    "interval_nt": 904,
+    "exonC_aa8": "HYFCDAWN",
+    "type": "H",
+    "id_to_G": 6,
+    "id_to_H": 7
+   }
+  ],
+  "status": "ok"
+ }
+}

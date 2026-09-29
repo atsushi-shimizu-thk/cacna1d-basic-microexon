@@ -1,0 +1,975 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="1292" viewBox="0 0 916 1292" font-family="Helvetica,Arial,sans-serif">
+<rect width="916" height="1292" fill="#ffffff"/>
+<text x="24" y="30" font-size="17" font-weight="700" fill="#1a1a1a">Figure 1.  A charged microexon in the Ca<tspan font-size="12" baseline-shift="-18%">V</tspan>1.3 (CACNA1D) domain-IV S2–S3 loop</text>
+<text x="24" y="52" font-size="17" font-weight="700" fill="#1a1a1a">across 52 gnathostome taxa (51 genome assemblies and one ampullary-organ cDNA)</text>
+<text x="24" y="72" font-size="12" fill="#8a9099">The 30-nt in-frame cassette exon (10 residues) between the invariant anchors <tspan font-family="monospace" fill="#1a1a1a">IA[FY]KP</tspan> and <tspan font-family="monospace" fill="#1a1a1a">[GH]YF[SGACT]D[AS][WF]</tspan>,</text>
+<text x="24" y="89" font-size="12" fill="#8a9099">inserted between human residues 1262 and 1263. Taxa in phylogenetic order.</text>
+<g font-size="12">
+<text x="24" y="106" font-family="monospace" font-size="15" font-weight="700" fill="#0b3ea8">R</text>
+<text x="40" y="106" fill="#8a9099">Arg (+)</text>
+<text x="116" y="106" font-family="monospace" font-size="15" font-weight="700" fill="#4a86e8">K</text>
+<text x="132" y="106" fill="#8a9099">Lys (+)</text>
+<text x="208" y="106" font-family="monospace" font-size="15" font-weight="700" fill="#d05a9e">D</text>
+<text x="224" y="106" fill="#8a9099">Asp (−)</text>
+<text x="300" y="106" font-family="monospace" font-size="15" font-weight="700" fill="#a3106a">E</text>
+<text x="316" y="106" fill="#8a9099">Glu (−)</text>
+<text x="404" y="106" fill="#8a9099">net = (K+R) − (D+E)</text>
+<rect x="24" y="114" width="16" height="12" fill="#e3e4e6"/>
+<text x="46" y="124" fill="#8a9099">grey row = splice-disabled (pseudo-cassette, not translated); uncharged residues knocked-out:</text>
+<rect x="584" y="112" width="16" height="15" fill="#e3e4e6"/>
+<text x="592" y="124" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">L</text>
+<rect x="24" y="132" width="16" height="12" fill="#fff6e0" stroke="#e6dcbf" stroke-width="1"/>
+<text x="46.0" y="142" font-size="12" fill="#8a9099">beige row = electroreception reported; evidence class from the ledger:</text>
+<circle cx="430.4" cy="138.28" r="4.56" fill="#0b3ea8"/>
+<text x="439.96" y="142" font-size="12" fill="#8a9099">threshold (3)</text>
+<circle cx="521.88" cy="138.28" r="4.56" fill="#0b3ea8"/>
+<text x="531.44" y="142" font-size="12" fill="#8a9099">physiology (1)</text>
+<circle cx="620.7" cy="138.28" r="4.56" fill="#0b3ea8"/>
+<text x="630.26" y="142" font-size="12" fill="#8a9099">organ described (9)</text>
+<circle cx="50.56" cy="155.28" r="4.56" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 50.56 150.72 A 4.56 4.56 0 0 0 50.56 159.84 Z" fill="#b26b00"/>
+<text x="60.12" y="159" font-size="12" fill="#8a9099">untested</text>
+<circle cx="126.71" cy="155.28" r="4.56" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="136.27" y="159" font-size="12" fill="#8a9099">absent (clade-level inference; see Methods)</text>
+</g>
+<text x="24" y="176" font-size="11" fill="#8a9099">species</text>
+<text x="196" y="176" font-size="11" fill="#8a9099">common name</text>
+<text x="406.0" y="176" font-size="11" text-anchor="middle" fill="#8a9099" font-weight="400">1</text>
+<text x="430.0" y="176" font-size="11" text-anchor="middle" fill="#8a9099" font-weight="400">2</text>
+<rect x="441" y="182" width="24" height="960" fill="#f7f8fa"/>
+<text x="454.0" y="176" font-size="11" text-anchor="middle" fill="#b26b00" font-weight="700">3</text>
+<text x="478.0" y="176" font-size="11" text-anchor="middle" fill="#8a9099" font-weight="400">4</text>
+<text x="502.0" y="176" font-size="11" text-anchor="middle" fill="#8a9099" font-weight="400">5</text>
+<rect x="513" y="182" width="24" height="960" fill="#f7f8fa"/>
+<text x="526.0" y="176" font-size="11" text-anchor="middle" fill="#b26b00" font-weight="700">6</text>
+<text x="550.0" y="176" font-size="11" text-anchor="middle" fill="#8a9099" font-weight="400">7</text>
+<rect x="561" y="182" width="24" height="960" fill="#f7f8fa"/>
+<text x="574.0" y="176" font-size="11" text-anchor="middle" fill="#b26b00" font-weight="700">8</text>
+<text x="598.0" y="176" font-size="11" text-anchor="middle" fill="#8a9099" font-weight="400">9</text>
+<text x="622.0" y="176" font-size="11" text-anchor="middle" fill="#8a9099" font-weight="400">10</text>
+<text x="732" y="176" font-size="11" text-anchor="end" fill="#8a9099">net</text>
+<text x="774" y="176" font-size="11" fill="#8a9099">electroreception</text>
+<text x="24" y="200" font-size="10.5" font-weight="700" fill="#b26b00" letter-spacing="0.4">Fishes (root of gnathostomes)</text>
+<rect x="20" y="203" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="215" font-size="12" font-style="italic" fill="#1a1a1a">Leucoraja erinacea</text>
+<text x="196" y="215" font-size="10.5" fill="#8a9099">Little skate</text>
+<text x="352" y="215" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="215" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="430.0" y="215" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="215" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="215" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="502.0" y="215" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="215" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="215" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="215" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="215" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="215" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="215" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="215" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+3</text>
+<circle cx="779.0" cy="211.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="215" font-size="10.5" fill="#8a9099">reported</text>
+<rect x="20" y="220" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="232" font-size="12" font-style="italic" fill="#1a1a1a">Scyliorhinus retifer</text>
+<text x="196" y="232" font-size="10.5" fill="#8a9099">Chain catshark</text>
+<text x="352" y="232" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="232" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="430.0" y="232" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="232" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="232" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="502.0" y="232" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="232" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="232" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="232" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="232" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="232" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="232" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="232" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="228.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="232" font-size="10.5" fill="#8a9099">reported</text>
+<rect x="20" y="237" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="249" font-size="12" font-style="italic" fill="#1a1a1a">Acipenser ruthenus</text>
+<text x="196" y="249" font-size="10.5" fill="#8a9099">Sterlet sturgeon</text>
+<text x="352" y="249" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="249" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="249" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="249" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="249" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="502.0" y="249" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="249" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="550.0" y="249" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="574.0" y="249" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="249" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">M</text>
+<text x="622.0" y="249" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="249" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="249" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+3</text>
+<circle cx="779.0" cy="245.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="249" font-size="10.5" fill="#8a9099">reported</text>
+<rect x="20" y="254" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="266" font-size="12" font-style="italic" fill="#1a1a1a">Polyodon spathula</text>
+<text x="196" y="266" font-size="10.5" fill="#8a9099">Paddlefish</text>
+<text x="352" y="266" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="266" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="266" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="266" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="266" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="502.0" y="266" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="266" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="266" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="574.0" y="266" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="266" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="622.0" y="266" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="266" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="266" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+3</text>
+<circle cx="779.0" cy="262.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="266" font-size="10.5" fill="#8a9099">reported</text>
+<rect x="20" y="271" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="283" font-size="12" font-style="italic" fill="#1a1a1a">Paramormyrops kingsleyae</text>
+<text x="196" y="283" font-size="10.5" fill="#8a9099">Elephantfish (mormyrid)</text>
+<text x="352" y="283" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="283" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="283" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="283" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="283" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="502.0" y="283" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="283" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="283" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="283" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="283" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="283" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="283" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="283" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="279.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="283" font-size="10.5" fill="#8a9099">reported</text>
+<text x="24" y="300" font-size="12" font-style="italic" fill="#1a1a1a">Danio rerio</text>
+<text x="196" y="300" font-size="10.5" fill="#8a9099">Zebrafish</text>
+<text x="352" y="300" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="300" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="300" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="300" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="300" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="502.0" y="300" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="300" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="300" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="574.0" y="300" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="300" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">M</text>
+<text x="622.0" y="300" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="300" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="300" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="296.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="300" font-size="10.5" fill="#8a9099">absent</text>
+<rect x="20" y="305" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="317" font-size="12" font-style="italic" fill="#1a1a1a">Ictalurus punctatus</text>
+<text x="196" y="317" font-size="10.5" fill="#8a9099">Channel catfish</text>
+<text x="352" y="317" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="317" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="317" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="317" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="317" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="502.0" y="317" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="317" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="317" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="317" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="317" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="622.0" y="317" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="317" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="317" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="313.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="317" font-size="10.5" fill="#8a9099">reported</text>
+<rect x="20" y="322" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="334" font-size="12" font-style="italic" fill="#1a1a1a">Electrophorus electricus</text>
+<text x="196" y="334" font-size="10.5" fill="#8a9099">Electric eel</text>
+<text x="352" y="334" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="334" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="334" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="334" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="334" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="502.0" y="334" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="334" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="334" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="574.0" y="334" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="334" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="622.0" y="334" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="334" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="334" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+4</text>
+<circle cx="779.0" cy="330.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="334" font-size="10.5" fill="#8a9099">reported</text>
+<text x="24" y="351" font-size="12" font-style="italic" fill="#1a1a1a">Oncorhynchus mykiss</text>
+<text x="196" y="351" font-size="10.5" fill="#8a9099">Rainbow trout</text>
+<text x="352" y="351" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="351" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="351" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="351" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="351" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="502.0" y="351" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="351" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="351" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="574.0" y="351" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="351" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="622.0" y="351" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="650" y="351" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="351" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="347.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="351" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="368" font-size="12" font-style="italic" fill="#1a1a1a">Oryzias latipes</text>
+<text x="196" y="368" font-size="10.5" fill="#8a9099">Medaka</text>
+<text x="352" y="368" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="368" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="368" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="368" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="368" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="502.0" y="368" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="368" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="368" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="574.0" y="368" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="368" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">M</text>
+<text x="622.0" y="368" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="368" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="368" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="364.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="368" font-size="10.5" fill="#8a9099">absent</text>
+<rect x="20" y="373" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="385" font-size="12" font-style="italic" fill="#1a1a1a">Latimeria chalumnae</text>
+<text x="196" y="385" font-size="10.5" fill="#8a9099">Coelacanth</text>
+<text x="352" y="385" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="385" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="430.0" y="385" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="385" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="385" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="502.0" y="385" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="385" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="385" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="385" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="385" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="385" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="385" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="385" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+1</text>
+<circle cx="779.0" cy="381.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="385" font-size="10.5" fill="#8a9099">reported</text>
+<text x="24" y="404" font-size="10.5" font-weight="700" fill="#b26b00" letter-spacing="0.4">Tetrapods</text>
+<rect x="20" y="407" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="419" font-size="12" font-style="italic" fill="#1a1a1a">Ambystoma mexicanum</text>
+<text x="196" y="419" font-size="10.5" fill="#8a9099">Axolotl</text>
+<text x="352" y="419" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="419" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="419" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="419" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="419" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="502.0" y="419" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="419" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="419" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="574.0" y="419" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="419" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="419" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="419" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="419" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+3</text>
+<circle cx="779.0" cy="415.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="419" font-size="10.5" fill="#8a9099">reported</text>
+<text x="24" y="436" font-size="12" font-style="italic" fill="#1a1a1a">Xenopus laevis</text>
+<text x="196" y="436" font-size="10.5" fill="#8a9099">African clawed frog</text>
+<text x="352" y="436" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="436" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="436" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="436" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="436" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">A</text>
+<text x="502.0" y="436" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="436" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="436" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="436" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="436" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="436" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="436" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="436" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="432.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="436" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="453" font-size="12" font-style="italic" fill="#1a1a1a">Xenopus tropicalis</text>
+<text x="196" y="453" font-size="10.5" fill="#8a9099">Western clawed frog</text>
+<text x="352" y="453" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="453" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="453" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="453" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="453" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">A</text>
+<text x="502.0" y="453" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="453" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="453" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="453" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="453" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="453" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="453" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="453" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="449.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="453" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="470" font-size="12" font-style="italic" fill="#1a1a1a">Anolis carolinensis</text>
+<text x="196" y="470" font-size="10.5" fill="#8a9099">Green anole</text>
+<text x="352" y="470" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="470" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="470" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">C</text>
+<text x="454.0" y="470" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="470" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="502.0" y="470" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="470" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="470" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="574.0" y="470" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="470" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Y</text>
+<text x="622.0" y="470" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="470" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="470" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+4</text>
+<circle cx="779.0" cy="466.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="470" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="487" font-size="12" font-style="italic" fill="#1a1a1a">Columba livia</text>
+<text x="196" y="487" font-size="10.5" fill="#8a9099">Rock pigeon</text>
+<text x="352" y="487" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="487" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="487" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="487" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="487" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="502.0" y="487" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="487" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="487" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="487" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="487" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="487" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="487" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="487" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+3</text>
+<circle cx="779.0" cy="483.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="487" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="504" font-size="12" font-style="italic" fill="#1a1a1a">Gallus gallus</text>
+<text x="196" y="504" font-size="10.5" fill="#8a9099">Chicken</text>
+<text x="352" y="504" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="504" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="504" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="504" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="504" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="502.0" y="504" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="504" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="504" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="504" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="504" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">W</text>
+<text x="622.0" y="504" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="504" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="504" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+3</text>
+<circle cx="779.0" cy="500.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="504" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="523" font-size="10.5" font-weight="700" fill="#b26b00" letter-spacing="0.4">Mammals (excl. Cetartiodactyla)</text>
+<rect x="20" y="526" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="538" font-size="12" font-style="italic" fill="#1a1a1a">Ornithorhynchus anatinus</text>
+<text x="196" y="538" font-size="10.5" fill="#8a9099">Platypus</text>
+<text x="352" y="538" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="538" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="538" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="538" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="538" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="538" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="538" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="538" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="538" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="538" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="538" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="650" y="538" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="538" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+1</text>
+<circle cx="779.0" cy="534.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="538" font-size="10.5" fill="#8a9099">reported</text>
+<rect x="20" y="543" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="555" font-size="12" font-style="italic" fill="#1a1a1a">Tachyglossus aculeatus</text>
+<text x="196" y="555" font-size="10.5" fill="#8a9099">Echidna</text>
+<text x="352" y="555" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="555" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="555" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="555" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="555" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">N</text>
+<text x="502.0" y="555" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="555" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="555" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="555" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="555" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="555" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="650" y="555" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="555" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+2</text>
+<circle cx="779.0" cy="551.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="555" font-size="10.5" fill="#8a9099">reported</text>
+<text x="24" y="572" font-size="12" font-style="italic" fill="#1a1a1a">Monodelphis domestica</text>
+<text x="196" y="572" font-size="10.5" fill="#8a9099">Gray short-tailed opossum</text>
+<text x="352" y="572" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="572" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="572" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="572" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="572" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="572" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="572" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="572" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="572" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="572" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="572" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="572" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="572" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="568.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="572" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="589" font-size="12" font-style="italic" fill="#1a1a1a">Sminthopsis crassicaudata</text>
+<text x="196" y="589" font-size="10.5" fill="#8a9099">Fat-tailed dunnart</text>
+<text x="352" y="589" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="589" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="589" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="589" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="589" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="589" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="589" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="589" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="589" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">S</text>
+<text x="598.0" y="589" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="589" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="589" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="589" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">-1</text>
+<circle cx="779.0" cy="585.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="589" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="606" font-size="12" font-style="italic" fill="#1a1a1a">Sarcophilus harrisii</text>
+<text x="196" y="606" font-size="10.5" fill="#8a9099">Tasmanian devil</text>
+<text x="352" y="606" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="606" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="606" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="606" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="478.0" y="606" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="606" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="606" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="606" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="606" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">S</text>
+<text x="598.0" y="606" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="606" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="606" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="606" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">-1</text>
+<circle cx="779.0" cy="602.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="606" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="623" font-size="12" font-style="italic" fill="#1a1a1a">Vombatus ursinus</text>
+<text x="196" y="623" font-size="10.5" fill="#8a9099">Common wombat</text>
+<text x="352" y="623" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="623" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="623" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="623" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="623" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="623" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="526.0" y="623" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="623" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="623" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="623" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="623" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="623" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="623" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="619.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="623" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="640" font-size="12" font-style="italic" fill="#1a1a1a">Heterocephalus glaber</text>
+<text x="196" y="640" font-size="10.5" fill="#8a9099">Naked mole-rat</text>
+<text x="352" y="640" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="640" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="640" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="640" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="640" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="640" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="640" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="640" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="640" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="640" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="640" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="650" y="640" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="640" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="636.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="640" font-size="10.5" fill="#8a9099">absent</text>
+<rect x="20" y="645" width="876" height="17" fill="#e3e4e6"/>
+<text x="24" y="657" font-size="12" font-style="italic" fill="#1a1a1a">Cricetulus griseus</text>
+<text x="196" y="657" font-size="10.5" fill="#8a9099">Chinese hamster</text>
+<text x="352" y="657" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="657" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">L</text>
+<text x="430.0" y="657" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="454.0" y="657" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">V</text>
+<text x="478.0" y="657" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="0.33">D</text>
+<text x="502.0" y="657" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">Q</text>
+<text x="526.0" y="657" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="0.33">K</text>
+<text x="550.0" y="657" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="0.33">E</text>
+<text x="574.0" y="657" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="0.33">R</text>
+<text x="598.0" y="657" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">T</text>
+<text x="622.0" y="657" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="650" y="657" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="657" font-family="monospace" font-size="12.5" text-anchor="end" fill="#8a9099" font-weight="400">(+0)</text>
+<path d="M 738.6 648.3000000000001 L 747.4 657.1 M 738.6 657.1 L 747.4 648.3000000000001" fill="none" stroke="#b26b00" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="779.0" cy="653.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="657" font-size="10.5" fill="#8a9099">absent</text>
+<rect x="20" y="662" width="876" height="17" fill="#e3e4e6"/>
+<text x="24" y="674" font-size="12" font-style="italic" fill="#1a1a1a">Mesocricetus auratus</text>
+<text x="196" y="674" font-size="10.5" fill="#8a9099">Golden hamster</text>
+<text x="352" y="674" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="674" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">I</text>
+<text x="430.0" y="674" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="454.0" y="674" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">V</text>
+<text x="478.0" y="674" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="0.33">D</text>
+<text x="502.0" y="674" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">Q</text>
+<text x="526.0" y="674" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="0.33">K</text>
+<text x="550.0" y="674" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="0.33">E</text>
+<text x="574.0" y="674" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="0.33">R</text>
+<text x="598.0" y="674" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">T</text>
+<text x="622.0" y="674" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="650" y="674" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="674" font-family="monospace" font-size="12.5" text-anchor="end" fill="#8a9099" font-weight="400">(+0)</text>
+<path d="M 738.6 665.3000000000001 L 747.4 674.1 M 738.6 674.1 L 747.4 665.3000000000001" fill="none" stroke="#b26b00" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="779.0" cy="670.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="674" font-size="10.5" fill="#8a9099">absent</text>
+<rect x="20" y="679" width="876" height="17" fill="#e3e4e6"/>
+<text x="24" y="691" font-size="12" font-style="italic" fill="#1a1a1a">Peromyscus leucopus</text>
+<text x="196" y="691" font-size="10.5" fill="#8a9099">White-footed mouse</text>
+<text x="352" y="691" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="691" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">I</text>
+<text x="430.0" y="691" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="454.0" y="691" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">V</text>
+<text x="478.0" y="691" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="0.33">D</text>
+<text x="502.0" y="691" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">Q</text>
+<text x="526.0" y="691" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="0.33">K</text>
+<text x="550.0" y="691" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="0.33">E</text>
+<text x="574.0" y="691" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="0.33">R</text>
+<text x="598.0" y="691" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">T</text>
+<text x="622.0" y="691" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="650" y="691" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="691" font-family="monospace" font-size="12.5" text-anchor="end" fill="#8a9099" font-weight="400">(+0)</text>
+<path d="M 738.6 682.3000000000001 L 747.4 691.1 M 738.6 691.1 L 747.4 682.3000000000001" fill="none" stroke="#b26b00" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="779.0" cy="687.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="691" font-size="10.5" fill="#8a9099">absent</text>
+<rect x="20" y="696" width="876" height="17" fill="#e3e4e6"/>
+<text x="24" y="708" font-size="12" font-style="italic" fill="#1a1a1a">Rattus norvegicus</text>
+<text x="196" y="708" font-size="10.5" fill="#8a9099">Brown rat</text>
+<text x="352" y="708" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="708" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">I</text>
+<text x="430.0" y="708" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="454.0" y="708" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">V</text>
+<text x="478.0" y="708" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="0.33">D</text>
+<text x="502.0" y="708" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">Q</text>
+<text x="526.0" y="708" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="0.33">K</text>
+<text x="550.0" y="708" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="0.33">K</text>
+<text x="574.0" y="708" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">G</text>
+<text x="598.0" y="708" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">H</text>
+<text x="622.0" y="708" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="650" y="708" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="708" font-family="monospace" font-size="12.5" text-anchor="end" fill="#8a9099" font-weight="400">(+1)</text>
+<path d="M 738.6 699.3000000000001 L 747.4 708.1 M 738.6 708.1 L 747.4 699.3000000000001" fill="none" stroke="#b26b00" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="779.0" cy="704.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="708" font-size="10.5" fill="#8a9099">absent</text>
+<rect x="20" y="713" width="876" height="17" fill="#e3e4e6"/>
+<text x="24" y="725" font-size="12" font-style="italic" fill="#1a1a1a">Mus musculus</text>
+<text x="196" y="725" font-size="10.5" fill="#8a9099">House mouse</text>
+<text x="352" y="725" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="725" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">I</text>
+<text x="430.0" y="725" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="454.0" y="725" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">V</text>
+<text x="478.0" y="725" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="0.33">D</text>
+<text x="502.0" y="725" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="0.33">R</text>
+<text x="526.0" y="725" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="0.33">K</text>
+<text x="550.0" y="725" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="0.33">E</text>
+<text x="574.0" y="725" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="0.33">R</text>
+<text x="598.0" y="725" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">T</text>
+<text x="622.0" y="725" font-family="monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff" stroke="#5f6368" stroke-width="0.8" paint-order="stroke">F</text>
+<text x="650" y="725" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="725" font-family="monospace" font-size="12.5" text-anchor="end" fill="#8a9099" font-weight="400">(+1)</text>
+<path d="M 738.6 716.3000000000001 L 747.4 725.1 M 738.6 725.1 L 747.4 716.3000000000001" fill="none" stroke="#b26b00" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="779.0" cy="721.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="725" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="742" font-size="12" font-style="italic" fill="#1a1a1a">Homo sapiens</text>
+<text x="196" y="742" font-size="10.5" fill="#8a9099">Human</text>
+<text x="352" y="742" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="742" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="742" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="742" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="742" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="742" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="742" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="742" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="742" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="742" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="742" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="650" y="742" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="742" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="738.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="742" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="759" font-size="12" font-style="italic" fill="#1a1a1a">Pongo abelii</text>
+<text x="196" y="759" font-size="10.5" fill="#8a9099">Sumatran orangutan</text>
+<text x="352" y="759" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="759" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="759" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="759" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="759" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="759" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="759" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="759" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="759" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="759" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="759" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="650" y="759" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="759" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="755.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="759" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="776" font-size="12" font-style="italic" fill="#1a1a1a">Macaca fascicularis</text>
+<text x="196" y="776" font-size="10.5" fill="#8a9099">Crab-eating macaque</text>
+<text x="352" y="776" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="776" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="776" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="776" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="776" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="776" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="776" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="776" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="776" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="776" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="776" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="650" y="776" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="776" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="772.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="776" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="793" font-size="12" font-style="italic" fill="#1a1a1a">Loxodonta africana</text>
+<text x="196" y="793" font-size="10.5" fill="#8a9099">African elephant</text>
+<text x="352" y="793" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="793" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="793" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="793" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="793" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="793" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="793" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="793" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="793" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="793" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="793" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="793" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="793" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="789.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="793" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="810" font-size="12" font-style="italic" fill="#1a1a1a">Choloepus didactylus</text>
+<text x="196" y="810" font-size="10.5" fill="#8a9099">Two-toed sloth</text>
+<text x="352" y="810" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="810" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="810" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="810" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="810" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="810" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="810" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="810" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="810" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="810" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="810" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="650" y="810" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="810" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="806.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="810" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="827" font-size="12" font-style="italic" fill="#1a1a1a">Dasypus novemcinctus</text>
+<text x="196" y="827" font-size="10.5" fill="#8a9099">Nine-banded armadillo</text>
+<text x="352" y="827" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="827" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="430.0" y="827" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="827" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="827" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="827" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="827" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="827" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="827" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="827" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="827" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="827" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="827" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="823.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="827" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="844" font-size="12" font-style="italic" fill="#1a1a1a">Myotis brandtii</text>
+<text x="196" y="844" font-size="10.5" fill="#8a9099">Brandt&#x27;s bat</text>
+<text x="352" y="844" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="844" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="844" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="844" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="844" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="844" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">P</text>
+<text x="526.0" y="844" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="844" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="844" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="844" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="844" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="844" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="844" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="840.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="844" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="861" font-size="12" font-style="italic" fill="#1a1a1a">Phoca vitulina</text>
+<text x="196" y="861" font-size="10.5" fill="#8a9099">Harbour seal</text>
+<text x="352" y="861" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="861" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="861" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="861" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="861" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="861" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="861" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="861" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="861" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="861" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="861" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="861" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="861" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="857.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="861" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="880" font-size="10.5" font-weight="700" fill="#b26b00" letter-spacing="0.4">Cetartiodactyla</text>
+<text x="24" y="895" font-size="12" font-style="italic" fill="#1a1a1a">Sus scrofa</text>
+<text x="196" y="895" font-size="10.5" fill="#8a9099">Pig</text>
+<text x="352" y="895" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="895" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="895" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="895" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="895" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="502.0" y="895" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="895" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="895" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="895" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="895" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="895" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="895" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="895" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="891.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="895" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="912" font-size="12" font-style="italic" fill="#1a1a1a">Bos taurus</text>
+<text x="196" y="912" font-size="10.5" fill="#8a9099">Cattle</text>
+<text x="352" y="912" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="912" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="912" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="912" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="912" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="912" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="912" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="912" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="912" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="912" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="912" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="912" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="912" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="908.0" r="4.6" fill="#ffffff" stroke="#8a9099" stroke-width="1.4"/>
+<text x="790" y="912" font-size="10.5" fill="#8a9099">absent</text>
+<text x="24" y="929" font-size="12" font-style="italic" fill="#1a1a1a">Hippopotamus amphibius</text>
+<text x="196" y="929" font-size="10.5" fill="#8a9099">Hippopotamus</text>
+<text x="352" y="929" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="929" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="929" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="929" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="929" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="929" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="929" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="929" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="929" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="929" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="929" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="929" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="929" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="925.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 920.4 A 4.6 4.6 0 0 0 779.0 929.6 Z" fill="#b26b00"/>
+<text x="790" y="929" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="946" font-size="12" font-style="italic" fill="#1a1a1a">Eubalaena glacialis</text>
+<text x="196" y="946" font-size="10.5" fill="#8a9099">N. Atlantic right whale</text>
+<text x="352" y="946" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="946" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="946" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="946" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="946" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="946" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="946" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="946" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="946" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="946" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="946" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="946" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="946" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="942.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 937.4 A 4.6 4.6 0 0 0 779.0 946.6 Z" fill="#b26b00"/>
+<text x="790" y="946" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="963" font-size="12" font-style="italic" fill="#1a1a1a">Balaenoptera musculus</text>
+<text x="196" y="963" font-size="10.5" fill="#8a9099">Blue whale</text>
+<text x="352" y="963" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="963" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="963" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="963" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="963" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="963" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="963" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="963" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="963" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="963" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="963" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="963" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="963" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="959.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 954.4 A 4.6 4.6 0 0 0 779.0 963.6 Z" fill="#b26b00"/>
+<text x="790" y="963" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="980" font-size="12" font-style="italic" fill="#1a1a1a">Balaenoptera ricei</text>
+<text x="196" y="980" font-size="10.5" fill="#8a9099">Rice&#x27;s whale</text>
+<text x="352" y="980" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="980" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="980" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="980" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="980" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="980" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="980" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="980" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="980" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="980" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="980" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="980" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="980" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="976.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 971.4 A 4.6 4.6 0 0 0 779.0 980.6 Z" fill="#b26b00"/>
+<text x="790" y="980" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="997" font-size="12" font-style="italic" fill="#1a1a1a">Physeter macrocephalus</text>
+<text x="196" y="997" font-size="10.5" fill="#8a9099">Sperm whale</text>
+<text x="352" y="997" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="997" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="997" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="997" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="997" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="997" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="997" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="997" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="997" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="997" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="997" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="997" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="997" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="993.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 988.4 A 4.6 4.6 0 0 0 779.0 997.6 Z" fill="#b26b00"/>
+<text x="790" y="997" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="1014" font-size="12" font-style="italic" fill="#1a1a1a">Kogia breviceps</text>
+<text x="196" y="1014" font-size="10.5" fill="#8a9099">Pygmy sperm whale</text>
+<text x="352" y="1014" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1014" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="1014" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1014" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1014" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1014" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="1014" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1014" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1014" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="1014" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1014" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1014" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1014" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="1010.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 1005.4 A 4.6 4.6 0 0 0 779.0 1014.6 Z" fill="#b26b00"/>
+<text x="790" y="1014" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="1031" font-size="12" font-style="italic" fill="#1a1a1a">Phocoena sinus</text>
+<text x="196" y="1031" font-size="10.5" fill="#8a9099">Vaquita</text>
+<text x="352" y="1031" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1031" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="1031" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1031" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1031" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1031" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="1031" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1031" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1031" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="1031" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1031" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1031" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1031" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="1027.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 1022.4 A 4.6 4.6 0 0 0 779.0 1031.6 Z" fill="#b26b00"/>
+<text x="790" y="1031" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="1048" font-size="12" font-style="italic" fill="#1a1a1a">Peponocephala electra</text>
+<text x="196" y="1048" font-size="10.5" fill="#8a9099">Melon-headed whale</text>
+<text x="352" y="1048" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1048" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="1048" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1048" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1048" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1048" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="1048" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1048" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1048" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="1048" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1048" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1048" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1048" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+1</text>
+<circle cx="779.0" cy="1044.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 1039.4 A 4.6 4.6 0 0 0 779.0 1048.6 Z" fill="#b26b00"/>
+<text x="790" y="1048" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="1065" font-size="12" font-style="italic" fill="#1a1a1a">Lagenorhynchus albirostris</text>
+<text x="196" y="1065" font-size="10.5" fill="#8a9099">White-beaked dolphin</text>
+<text x="352" y="1065" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1065" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="1065" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1065" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1065" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1065" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="1065" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1065" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1065" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="1065" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1065" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1065" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1065" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+1</text>
+<circle cx="779.0" cy="1061.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 1056.4 A 4.6 4.6 0 0 0 779.0 1065.6 Z" fill="#b26b00"/>
+<text x="790" y="1065" font-size="10.5" fill="#8a9099">untested</text>
+<rect x="20" y="1070" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="1082" font-size="12" font-style="italic" fill="#1a1a1a">Sotalia guianensis</text>
+<text x="196" y="1082" font-size="10.5" fill="#8a9099">Guiana dolphin</text>
+<text x="352" y="1082" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1082" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="1082" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1082" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1082" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1082" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="1082" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1082" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1082" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="1082" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1082" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1082" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1082" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+1</text>
+<circle cx="779.0" cy="1078.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="1082" font-size="10.5" fill="#8a9099">reported</text>
+<rect x="20" y="1087" width="876" height="17" fill="#fff6e0" opacity="0.55"/>
+<text x="24" y="1099" font-size="12" font-style="italic" fill="#1a1a1a">Tursiops truncatus</text>
+<text x="196" y="1099" font-size="10.5" fill="#8a9099">Bottlenose dolphin</text>
+<text x="352" y="1099" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1099" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="1099" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1099" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1099" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1099" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="1099" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1099" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1099" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="1099" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1099" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1099" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1099" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+1</text>
+<circle cx="779.0" cy="1095.0" r="4.6" fill="#0b3ea8"/>
+<text x="790" y="1099" font-size="10.5" fill="#8a9099">reported</text>
+<text x="24" y="1116" font-size="12" font-style="italic" fill="#1a1a1a">Pseudorca crassidens</text>
+<text x="196" y="1116" font-size="10.5" fill="#8a9099">False killer whale</text>
+<text x="352" y="1116" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1116" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="430.0" y="1116" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1116" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1116" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1116" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="526.0" y="1116" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1116" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1116" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#0b3ea8" opacity="1.0">R</text>
+<text x="598.0" y="1116" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1116" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1116" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1116" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="700">+1</text>
+<circle cx="779.0" cy="1112.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 1107.4 A 4.6 4.6 0 0 0 779.0 1116.6 Z" fill="#b26b00"/>
+<text x="790" y="1116" font-size="10.5" fill="#8a9099">untested</text>
+<text x="24" y="1133" font-size="12" font-style="italic" fill="#1a1a1a">Mesoplodon densirostris</text>
+<text x="196" y="1133" font-size="10.5" fill="#8a9099">Blainville&#x27;s beaked whale</text>
+<text x="352" y="1133" font-family="monospace" font-size="13" fill="#8a9099">…KP·</text>
+<text x="406.0" y="1133" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">I</text>
+<text x="430.0" y="1133" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">F</text>
+<text x="454.0" y="1133" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">V</text>
+<text x="478.0" y="1133" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#d05a9e" opacity="1.0">D</text>
+<text x="502.0" y="1133" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">Q</text>
+<text x="526.0" y="1133" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="550.0" y="1133" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#a3106a" opacity="1.0">E</text>
+<text x="574.0" y="1133" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle" fill="#4a86e8" opacity="1.0">K</text>
+<text x="598.0" y="1133" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">T</text>
+<text x="622.0" y="1133" font-family="monospace" font-size="14" font-weight="500" text-anchor="middle" fill="#1a1a1a">L</text>
+<text x="650" y="1133" font-family="monospace" font-size="13" fill="#8a9099">·[GH]…</text>
+<text x="732" y="1133" font-family="monospace" font-size="12.5" text-anchor="end" fill="#1a1a1a" font-weight="400">+0</text>
+<circle cx="779.0" cy="1129.0" r="4.6" fill="#ffffff" stroke="#b26b00" stroke-width="1.4"/><path d="M 779.0 1124.4 A 4.6 4.6 0 0 0 779.0 1133.6 Z" fill="#b26b00"/>
+<text x="790" y="1133" font-size="10.5" fill="#8a9099">untested</text>
+<line x1="24" y1="182" x2="892" y2="182" stroke="#e3e6ea"/>
+<line x1="24" y1="1139" x2="892" y2="1139" stroke="#e3e6ea"/>
+<text x="24.0" y="1168" font-size="11" fill="#1a1a1a">Shaded columns = the conserved core: positions 3·6·8 (Val / basic / basic). No position is invariant across all 52 taxa.</text>
+<text x="24.0" y="1185" font-size="11" fill="#1a1a1a">Position 3 = Val in 51/52; positions 6 and 8 basic in 52/52 and 49/52 (splice-intact taxa only: 46/46, 44/46).</text>
+<text x="24.0" y="1202" font-size="11" fill="#1a1a1a">The core is intact in all 13 of 13 taxa with a reported electroreceptive organ; the 3 taxa that break it all lack the organ.</text>
+<text x="24.0" y="1219" font-size="11" fill="#1a1a1a">Splice-disabled (pseudo-cassette) taxa: 5/52, all within Muroidea — a single loss of the splice acceptor.</text>
+<text x="24.0" y="1236" font-size="11" xml:space="preserve" fill="#1a1a1a">The cell </text>
+<path d="M 72.37 1228.41 L 65.57 1232.7 L 72.37 1236.99" fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74.37" y="1236" font-size="11" fill="#1a1a1a">electroreception present, net ≤ 0</text>
+<path d="M 232.04 1228.41 L 238.84 1232.7 L 232.04 1236.99" fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240.84" y="1236" font-size="11" xml:space="preserve" fill="#1a1a1a"> is empty: 13 of 13 present taxa carry net &gt; 0;</text>
+<text x="24.0" y="1253" font-size="11" fill="#1a1a1a">27 of 52 taxa sit at net ≤ 0 and none of them is classified present.</text>
+<text x="24.0" y="1270" font-size="11" fill="#8a9099">Net charge is a summary statistic, not a functional measurement; sequence presence in a genome is not proof of transcript incorporation.</text>
+</svg>

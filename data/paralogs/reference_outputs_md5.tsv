@@ -1,0 +1,6 @@
+file	md5_original_output	produced_by_original	note
+paralog_cassette.tsv	76b4ea78013e225b9c37c0e49aafc454	steps/paralog_cassette.py (re-run on a copy; whole genomes + RefSeq GFF3)	the delivered results/paralog_cassette.tsv is a hand-extended 9-column version of this output (see docs/paralogs.md)
+paralog_db_resolved_Danio_rerio.tsv	3b2f714f16d415bde5b9181477e54c5b	steps/resolve_db_from_gff.py Danio_rerio	identical to the delivered file
+paralog_db_resolved_Oncorhynchus_mykiss.tsv	e733a73143109e481a1f5f3493be1a5b	steps/resolve_db_from_gff.py Oncorhynchus_mykiss	identical to the delivered file
+paralog_db_resolved_Oryzias_latipes.tsv	bac1e8dcb9edf3b6a50a0baf96f3913e	steps/resolve_db_from_gff.py Oryzias_latipes	identical to the delivered file
+paralog_cassette_fetched.tsv	42079f034567d1686809f8da87018d9b	steps/scan_region.py	identical to the delivered file

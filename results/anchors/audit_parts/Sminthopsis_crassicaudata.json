@@ -1,0 +1,38 @@
+{
+ "label": "Sminthopsis_crassicaudata",
+ "source": "R2_package_20260904",
+ "gff": "Sminthopsis_crassicaudata.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_048593235.1_ASM4859323v1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_133617.1",
+   "strand": "-",
+   "interval_nt": 13872,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_133621.1",
+   "strand": "+",
+   "interval_nt": 32557,
+   "exonC_aa8": "GYFSDPWN",
+   "type": "G",
+   "id_to_G": 7,
+   "id_to_H": 5
+  },
+  {
+   "contig": "NC_133623.1",
+   "strand": "+",
+   "interval_nt": 321,
+   "exonC_aa8": "NYFYDAWN",
+   "type": "tie",
+   "id_to_G": 6,
+   "id_to_H": 6
+  }
+ ],
+ "status": "ok"
+}

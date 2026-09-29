@@ -1,0 +1,6 @@
+species	locus	contig	start	state	cassette_aa	net	inter_nt
+Danio_rerio	locus1	CM124817.1	39740458	cassette+	ICVQKKDRML	+2	5714
+Danio_rerio	locus2	CM124814.1	61106899	cassette-			2852
+Danio_rerio	locus3	CM124810.2	21014353	cassette-			1574
+Danio_rerio	locus4	CM124814.1	24913291	cassette-			131
+Danio_rerio	locus5	CM124814.1	52230563	cassette-			130

@@ -1,0 +1,47 @@
+order	species	clade	insert	pos1	pos2	pos3	pos4	pos5	pos6	pos7	pos8	pos9	pos10	basic	acidic	net	er	splice	er_evidence
+1	Leucoraja erinacea	Elasmobranchii	VCVKKKERWL	V	C	V	K	K	K	E	R	W	L	4	1	+3	present	ok	organ
+2	Scyliorhinus retifer	Elasmobranchii	VCVPKKERWL	V	C	V	P	K	K	E	R	W	L	3	1	+2	present	ok	organ
+3	Acipenser ruthenus	Actinopterygii (Acipenseridae)	LCVEKRKRML	L	C	V	E	K	R	K	R	M	L	4	1	+3	present	ok	organ
+4	Polyodon spathula	Actinopterygii (Polyodontidae)	LCVEKKKRVL	L	C	V	E	K	K	K	R	V	L	4	1	+3	present	ok	organ
+5	Paramormyrops kingsleyae	Teleostei (Mormyridae)	LFVPKKERTL	L	F	V	P	K	K	E	R	T	L	3	1	+2	present	ok	organ
+6	Danio rerio	Teleostei (Cypriniformes)	ICVQKKDRML	I	C	V	Q	K	K	D	R	M	L	3	1	+2	absent	ok	
+7	Ictalurus punctatus	Teleostei (Siluriformes)	LFVPKKERVL	L	F	V	P	K	K	E	R	V	L	3	1	+2	present	ok	organ
+8	Electrophorus electricus	Teleostei (Gymnotiformes)	LFVKKKDRKL	L	F	V	K	K	K	D	R	K	L	5	1	+4	present	ok	organ
+9	Oncorhynchus mykiss	Teleostei	LCVEKKDRDP	L	C	V	E	K	K	D	R	D	P	3	3	+0	absent	ok	
+10	Oryzias latipes	Teleostei (Beloniformes)	LCVPKKDRML	L	C	V	P	K	K	D	R	M	L	3	1	+2	absent	ok	
+11	Latimeria chalumnae	Sarcopterygii (Actinistia)	VCVEKKERWL	V	C	V	E	K	K	E	R	W	L	3	2	+1	present	ok	organ
+12	Ambystoma mexicanum	Amphibia (Urodela)	LCVKKKDRWL	L	C	V	K	K	K	D	R	W	L	4	1	+3	present	ok	organ
+13	Anolis carolinensis	Squamata	ICVPKKKRYL	I	C	V	P	K	K	K	R	Y	L	4	0	+4	absent	ok	
+14	Columba livia	Aves	IFVRKKERWL	I	F	V	R	K	K	E	R	W	L	4	1	+3	absent	ok	
+15	Gallus gallus	Aves	IFVRKKERWL	I	F	V	R	K	K	E	R	W	L	4	1	+3	absent	ok	
+16	Ornithorhynchus anatinus	Monotremata	IFVDKKERTF	I	F	V	D	K	K	E	R	T	F	3	2	+1	present	ok	threshold
+17	Tachyglossus aculeatus	Monotremata	IFVNKKERTF	I	F	V	N	K	K	E	R	T	F	3	1	+2	present	ok	physiology
+18	Heterocephalus glaber	Rodentia (Hystricomorpha)	IFVDQKERTF	I	F	V	D	Q	K	E	R	T	F	2	2	0	absent	ok	
+19	Cricetulus griseus	Rodentia (Muroidea)	LFVDQKERTF	L	F	V	D	Q	K	E	R	T	F	2	2	0	absent	broken	
+20	Mesocricetus auratus	Rodentia (Muroidea)	IFVDQKERTF	I	F	V	D	Q	K	E	R	T	F	2	2	0	absent	broken	
+21	Peromyscus leucopus	Rodentia (Muroidea)	IFVDQKERTF	I	F	V	D	Q	K	E	R	T	F	2	2	0	absent	broken	
+22	Rattus norvegicus	Rodentia (Muroidea)	IFVDQKKGHF	I	F	V	D	Q	K	K	G	H	F	2	1	+1	absent	broken	
+23	Mus musculus	Rodentia	IFVDRKERTF	I	F	V	D	R	K	E	R	T	F	3	2	+1	absent	broken	
+24	Homo sapiens	Primates	IFVDQKERTF	I	F	V	D	Q	K	E	R	T	F	2	2	+0	absent	ok	
+25	Pongo abelii	Primates	IFVDQKERTF	I	F	V	D	Q	K	E	R	T	F	2	2	+0	absent	ok	
+26	Macaca fascicularis	Primates	IFVDQKERTF	I	F	V	D	Q	K	E	R	T	F	2	2	+0	absent	ok	
+27	Loxodonta africana	Proboscidea (Afrotheria)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	absent	ok	
+28	Choloepus didactylus	Xenarthra (Pilosa)	IFVDQKERTF	I	F	V	D	Q	K	E	R	T	F	2	2	+0	absent	ok	
+29	Dasypus novemcinctus	Xenarthra (Cingulata)	VFVDQKERTL	V	F	V	D	Q	K	E	R	T	L	2	2	+0	absent	ok	
+30	Myotis brandtii	Chiroptera	LFVDPKERTL	L	F	V	D	P	K	E	R	T	L	2	2	+0	absent	ok	
+31	Phoca vitulina	Carnivora	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	absent	ok	
+32	Sus scrofa	Cetartiodactyla (Suidae)	IFVEQKERTL	I	F	V	E	Q	K	E	R	T	L	2	2	+0	absent	ok	
+33	Bos taurus	Cetartiodactyla (Bovidae)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	absent	ok	
+34	Hippopotamus amphibius	Hippopotamidae (sister to Cetacea)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	untested	ok	
+35	Eubalaena glacialis	Mysticeti (Balaenidae)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	untested	ok	
+36	Balaenoptera musculus	Mysticeti (Balaenopteridae)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	untested	ok	
+37	Balaenoptera ricei	Mysticeti (Balaenopteridae)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	untested	ok	
+38	Physeter macrocephalus	Odontoceti (Physeteridae)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	untested	ok	
+39	Kogia breviceps	Odontoceti (Kogiidae)	IFVDQKERTL	I	F	V	D	Q	K	E	R	T	L	2	2	+0	untested	ok	
+40	Phocoena sinus	Odontoceti (Phocoenidae)	LFVDQKERTL	L	F	V	D	Q	K	E	R	T	L	2	2	+0	untested	ok	
+41	Peponocephala electra	Odontoceti (Delphinidae)	LFVDKKERTL	L	F	V	D	K	K	E	R	T	L	3	2	+1	untested	ok	
+42	Lagenorhynchus albirostris	Odontoceti (Delphinidae)	LFVDKKERTL	L	F	V	D	K	K	E	R	T	L	3	2	+1	untested	ok	
+43	Sotalia guianensis	Odontoceti (Delphinidae)	LFVDKKERTL	L	F	V	D	K	K	E	R	T	L	3	2	+1	present	ok	threshold
+44	Tursiops truncatus	Odontoceti (Delphinidae)	LFVDKKERTL	L	F	V	D	K	K	E	R	T	L	3	2	+1	present (validated)	ok	threshold
+45	Pseudorca crassidens	Odontoceti (Delphinidae)	LFVDKKERTL	L	F	V	D	K	K	E	R	T	L	3	2	+1	untested	ok	
+46	Mesoplodon densirostris	Odontoceti (Ziphiidae)	IFVDQKEKTL	I	F	V	D	Q	K	E	K	T	L	2	2	0	untested	ok	

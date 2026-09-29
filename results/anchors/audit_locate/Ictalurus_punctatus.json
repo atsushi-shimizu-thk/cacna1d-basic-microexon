@@ -1,0 +1,12 @@
+{
+ "label": "Ictalurus_punctatus",
+ "interval_nt": 2333,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFTDAWN",
+ "cassette_aa": "LFVPKKERVL",
+ "cassette_dna": "CTGTTTGTTCCGAAGAAGGAAAGAGTACTT",
+ "cassette_offset": 138,
+ "dist_from_exonA_end": 138,
+ "dist_to_interval_end": 2165,
+ "inner_anchor_like": []
+}

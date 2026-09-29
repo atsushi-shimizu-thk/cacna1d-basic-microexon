@@ -1,0 +1,47 @@
+{
+ "label": "Latimeria_chalumnae",
+ "source": "R2_package_20260904",
+ "gff": "Latimeria_chalumnae.gff",
+ "n_mrna": 4,
+ "n_loci": 4,
+ "genome": "GCF_037176945.1_fLatCha1.pri_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_088152.1",
+   "strand": "+",
+   "interval_nt": 11077,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_088145.1",
+   "strand": "+",
+   "interval_nt": 45073,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_088143.1",
+   "strand": "+",
+   "interval_nt": 629,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_088162.1",
+   "strand": "+",
+   "interval_nt": 2055,
+   "exonC_aa8": "GYFSDPWN",
+   "type": "G",
+   "id_to_G": 7,
+   "id_to_H": 5
+  }
+ ],
+ "status": "ok"
+}

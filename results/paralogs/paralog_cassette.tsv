@@ -1,0 +1,5 @@
+species	paralog	state	cassette_aa	net_dna
+Electrophorus electricus	cacna1da	cassette+	LFVKKKDRKL	+4 / CTCTTTGTTAAGAAGAAGGACAGAAAGCTT
+Electrophorus electricus	cacna1db	cassette-		
+Ictalurus punctatus	cacna1da	cassette+	LFVPKKERVL	+2 / CTGTTTGTTCCGAAGAAGGAAAGAGTACTT
+Ictalurus punctatus	cacna1db	cassette-		

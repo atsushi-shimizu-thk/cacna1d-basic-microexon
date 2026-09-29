@@ -1,0 +1,56 @@
+{
+ "label": "Paramormyrops_kingsleyae",
+ "source": "R2_package_20260904",
+ "gff": "Paramormyrops_kingsleyae.gff",
+ "n_mrna": 5,
+ "n_loci": 5,
+ "genome": "GCF_048594095.1_PKINGS_0.4_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_132802.1",
+   "strand": "-",
+   "interval_nt": 4342,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_132799.1",
+   "strand": "-",
+   "interval_nt": 4500,
+   "exonC_aa8": "HYFVDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_132802.1",
+   "strand": "+",
+   "interval_nt": 204,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_132804.1",
+   "strand": "+",
+   "interval_nt": 1371,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_132804.1",
+   "strand": "-",
+   "interval_nt": 160,
+   "exonC_aa8": "HYFMDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

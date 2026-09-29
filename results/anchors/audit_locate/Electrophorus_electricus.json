@@ -1,0 +1,12 @@
+{
+ "label": "Electrophorus_electricus",
+ "interval_nt": 1413,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFTDAWN",
+ "cassette_aa": "LFVKKKDRKL",
+ "cassette_dna": "CTCTTTGTTAAGAAGAAGGACAGAAAGCTT",
+ "cassette_offset": 276,
+ "dist_from_exonA_end": 276,
+ "dist_to_interval_end": 1107,
+ "inner_anchor_like": []
+}

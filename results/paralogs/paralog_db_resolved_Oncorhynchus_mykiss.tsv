@@ -1,0 +1,7 @@
+species	locus	contig	start	state	cassette_aa	net	inter_nt
+Oncorhynchus_mykiss	locus1	NC_048580.1	55419842	cassette-			863
+Oncorhynchus_mykiss	locus2	NC_048573.1	40312601	cassette-			1336
+Oncorhynchus_mykiss	locus3	NC_048571.1	71685567	cassette+	LCVEKKDRDP	+0	1642
+Oncorhynchus_mykiss	locus4	NC_048581.1	49563886	cassette-			1685
+Oncorhynchus_mykiss	locus5	NC_048585.1	1261424	cassette-			10227
+Oncorhynchus_mykiss	locus6	NC_048573.1	75950934	cassette-			229

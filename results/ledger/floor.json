@@ -1,0 +1,32 @@
+{
+ "ledger": "data/ledger/ledger52.tsv",
+ "n": 52,
+ "A_min_attainable": -2,
+ "q_P_net_lt_0": 0.026617,
+ "C_P_all_ge_0": 0.245898,
+ "q_4dp": 0.0266,
+ "C_3dp": 0.246,
+ "observed_min": -1,
+ "taxa_below_0": [
+  "Sminthopsis crassicaudata",
+  "Sarcophilus harrisii"
+ ],
+ "n_taxa_below_0": 2,
+ "gate_A_criterion": "floor treated as a claim only if A < -1",
+ "gate_A_met": true,
+ "gate_C_criterion": "C > 0.05: indistinguishable from chance",
+ "gate_C_indistinguishable_from_chance": true,
+ "prediction_1_no_taxon_below_0": "falsified",
+ "independent_draw_net_distribution": {
+  "-2": 0.000389,
+  "-1": 0.026228,
+  "0": 0.347879,
+  "1": 0.38708,
+  "2": 0.150995,
+  "3": 0.073012,
+  "4": 0.010941,
+  "5": 0.003411,
+  "6": 6.4e-05
+ },
+ "registration_values_note": "registration-time values (38 taxa) are cited in docs/ledger.md; not computed here"
+}

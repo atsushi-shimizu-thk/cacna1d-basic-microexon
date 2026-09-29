@@ -1,0 +1,38 @@
+{
+ "label": "Sarcophilus_harrisii",
+ "source": "R2_package_20260904",
+ "gff": "Sarcophilus_harrisii.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_902635505.1_mSarHar1.11_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_045426.1",
+   "strand": "+",
+   "interval_nt": 15403,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_045430.1",
+   "strand": "+",
+   "interval_nt": 29444,
+   "exonC_aa8": "GYFSDPWN",
+   "type": "G",
+   "id_to_G": 7,
+   "id_to_H": 5
+  },
+  {
+   "contig": "NC_045432.1",
+   "strand": "-",
+   "interval_nt": 318,
+   "exonC_aa8": "NYFCDAWN",
+   "type": "tie",
+   "id_to_G": 6,
+   "id_to_H": 6
+  }
+ ],
+ "status": "ok"
+}

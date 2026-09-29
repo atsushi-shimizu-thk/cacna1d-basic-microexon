@@ -1,0 +1,11 @@
+species	state	kind	cassette	net	pos5
+Xenopus laevis	present	new	ICVAKKERWL	+2	K
+Xenopus tropicalis	present	new	ICVAKKERWL	+2	K
+Sminthopsis crassicaudata	present	new	IFVDQKESTL	-1	Q
+Vombatus ursinus	present	new	IFVDPKERTL	+0	P
+Sarcophilus harrisii	present	new	IFLDQKESTL	-1	Q
+Monodelphis domestica	present	new	IFVDQKERTL	+0	Q
+Danio rerio	present	control	ICVQKKDRML	+2	K
+Ictalurus punctatus	present	control	LFVPKKERVL	+2	K
+Ornithorhynchus anatinus	present	control	IFVDKKERTF	+1	K
+Bos taurus	present	control	IFVDQKERTL	+0	Q

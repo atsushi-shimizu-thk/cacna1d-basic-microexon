@@ -1,0 +1,185 @@
+{
+ "Chondrichthyes": {
+  "taxa": 2,
+  "present": 2,
+  "absent": 0,
+  "untested": 0,
+  "clades": [
+   "Elasmobranchii"
+  ],
+  "present_taxa": [
+   "Leucoraja erinacea",
+   "Scyliorhinus retifer"
+  ],
+  "matches_table1": true
+ },
+ "Chondrostei (Acipenseriformes)": {
+  "taxa": 2,
+  "present": 2,
+  "absent": 0,
+  "untested": 0,
+  "clades": [
+   "Actinopterygii (Acipenseridae)",
+   "Actinopterygii (Polyodontidae)"
+  ],
+  "present_taxa": [
+   "Acipenser ruthenus",
+   "Polyodon spathula"
+  ],
+  "matches_table1": true
+ },
+ "Teleostei": {
+  "taxa": 6,
+  "present": 3,
+  "absent": 3,
+  "untested": 0,
+  "clades": [
+   "Teleostei",
+   "Teleostei (Beloniformes)",
+   "Teleostei (Cypriniformes)",
+   "Teleostei (Gymnotiformes)",
+   "Teleostei (Mormyridae)",
+   "Teleostei (Siluriformes)"
+  ],
+  "present_taxa": [
+   "Paramormyrops kingsleyae",
+   "Ictalurus punctatus",
+   "Electrophorus electricus"
+  ],
+  "matches_table1": true
+ },
+ "Actinistia (coelacanth)": {
+  "taxa": 1,
+  "present": 1,
+  "absent": 0,
+  "untested": 0,
+  "clades": [
+   "Sarcopterygii (Actinistia)"
+  ],
+  "present_taxa": [
+   "Latimeria chalumnae"
+  ],
+  "matches_table1": true
+ },
+ "Urodela": {
+  "taxa": 1,
+  "present": 1,
+  "absent": 0,
+  "untested": 0,
+  "clades": [
+   "Amphibia (Urodela)"
+  ],
+  "present_taxa": [
+   "Ambystoma mexicanum"
+  ],
+  "matches_table1": true
+ },
+ "Anura": {
+  "taxa": 2,
+  "present": 0,
+  "absent": 2,
+  "untested": 0,
+  "clades": [
+   "Amphibia (Anura)"
+  ],
+  "present_taxa": [],
+  "matches_table1": true
+ },
+ "Squamata, Aves": {
+  "taxa": 3,
+  "present": 0,
+  "absent": 3,
+  "untested": 0,
+  "clades": [
+   "Aves",
+   "Squamata"
+  ],
+  "present_taxa": [],
+  "matches_table1": true
+ },
+ "Monotremata": {
+  "taxa": 2,
+  "present": 2,
+  "absent": 0,
+  "untested": 0,
+  "clades": [
+   "Monotremata"
+  ],
+  "present_taxa": [
+   "Ornithorhynchus anatinus",
+   "Tachyglossus aculeatus"
+  ],
+  "matches_table1": true
+ },
+ "Marsupialia": {
+  "taxa": 4,
+  "present": 0,
+  "absent": 4,
+  "untested": 0,
+  "clades": [
+   "Marsupialia (Dasyuromorphia)",
+   "Marsupialia (Didelphimorphia)",
+   "Marsupialia (Diprotodontia)"
+  ],
+  "present_taxa": [],
+  "matches_table1": true
+ },
+ "Placentalia (excl. Cetartiodactyla)": {
+  "taxa": 14,
+  "present": 0,
+  "absent": 14,
+  "untested": 0,
+  "clades": [
+   "Carnivora",
+   "Chiroptera",
+   "Primates",
+   "Proboscidea (Afrotheria)",
+   "Rodentia",
+   "Rodentia (Hystricomorpha)",
+   "Rodentia (Muroidea)",
+   "Xenarthra (Cingulata)",
+   "Xenarthra (Pilosa)"
+  ],
+  "present_taxa": [],
+  "matches_table1": true
+ },
+ "Cetartiodactyla": {
+  "taxa": 15,
+  "present": 2,
+  "absent": 2,
+  "untested": 11,
+  "clades": [
+   "Cetartiodactyla (Bovidae)",
+   "Cetartiodactyla (Suidae)",
+   "Hippopotamidae (sister to Cetacea)",
+   "Mysticeti (Balaenidae)",
+   "Mysticeti (Balaenopteridae)",
+   "Odontoceti (Delphinidae)",
+   "Odontoceti (Kogiidae)",
+   "Odontoceti (Phocoenidae)",
+   "Odontoceti (Physeteridae)",
+   "Odontoceti (Ziphiidae)"
+  ],
+  "present_taxa": [
+   "Sotalia guianensis",
+   "Tursiops truncatus"
+  ],
+  "matches_table1": true
+ },
+ "total": {
+  "taxa": 52,
+  "present": 13,
+  "absent": 28,
+  "untested": 11,
+  "matches_table1": true
+ },
+ "section_2_1": {
+  "teleost_orders_distinct_clade_labels": 6,
+  "teleost_orders_with_organ": 3,
+  "rodent_hystricomorph": 1,
+  "muroidea_acceptor_broken": 5,
+  "absent_amniote": 23,
+  "absent_teleost": 3,
+  "absent_anura": 2
+ }
+}

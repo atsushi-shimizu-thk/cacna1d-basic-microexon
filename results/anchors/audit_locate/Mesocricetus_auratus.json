@@ -1,0 +1,12 @@
+{
+ "label": "Mesocricetus_auratus",
+ "interval_nt": 14198,
+ "anchor_type": "H",
+ "anchor_aa8": "HYFCDAWN",
+ "cassette_aa": "",
+ "cassette_dna": "GATGTTGTAGGTAGCAAGAGAAGTCTTCTA",
+ "cassette_offset": 10176,
+ "dist_from_exonA_end": 10176,
+ "dist_to_interval_end": 3992,
+ "inner_anchor_like": []
+}

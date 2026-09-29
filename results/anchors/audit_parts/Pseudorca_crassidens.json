@@ -1,0 +1,38 @@
+{
+ "label": "Pseudorca_crassidens",
+ "source": "R2_package_20260904",
+ "gff": "Pseudorca_crassidens.gff",
+ "n_mrna": 3,
+ "n_loci": 3,
+ "genome": "GCF_039906515.1_mPseCra1.hap1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_090305.1",
+   "strand": "+",
+   "interval_nt": 8449,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "NC_090306.1",
+   "strand": "-",
+   "interval_nt": 13653,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_090317.1",
+   "strand": "+",
+   "interval_nt": 229,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  }
+ ],
+ "status": "ok"
+}

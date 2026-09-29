@@ -1,0 +1,56 @@
+{
+ "label": "Electrophorus_electricus",
+ "source": "R2_package_20260904",
+ "gff": "Electrophorus_electricus.gff",
+ "n_mrna": 5,
+ "n_loci": 5,
+ "genome": "GCF_041902795.1_ASM4190279v1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "NC_137516.1",
+   "strand": "+",
+   "interval_nt": 1174,
+   "exonC_aa8": "HYFADAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_137500.1",
+   "strand": "-",
+   "interval_nt": 3656,
+   "exonC_aa8": "HYFVDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_137521.1",
+   "strand": "-",
+   "interval_nt": 132,
+   "exonC_aa8": "HYFMDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  },
+  {
+   "contig": "NC_137518.1",
+   "strand": "-",
+   "interval_nt": 1413,
+   "exonC_aa8": "HYFTDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 8
+  },
+  {
+   "contig": "NC_137516.1",
+   "strand": "+",
+   "interval_nt": 272,
+   "exonC_aa8": "HYFIDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,4 @@
+##gff-version 3
+# gene lines with gene=cacna1da or gene=cacna1db from GCF_001660625.3_Coco_2.0_genomic.gff.gz (file order kept)
+NC_030420.2	Gnomon	gene	9597609	9745510	.	+	.	ID=gene-cacna1db;Dbxref=GeneID:108265454;Name=cacna1db;description=calcium channel%2C voltage-dependent%2C L type%2C alpha 1D subunit%2C b;gbkey=Gene;gene=cacna1db;gene_biotype=protein_coding
+NC_030436.2	Gnomon	gene	19861207	19946128	.	-	.	ID=gene-cacna1da;Dbxref=GeneID:108281043;Name=cacna1da;description=calcium channel%2C voltage-dependent%2C L type%2C alpha 1D subunit%2C a;gbkey=Gene;gene=cacna1da;gene_biotype=protein_coding

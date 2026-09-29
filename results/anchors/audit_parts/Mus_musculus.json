@@ -1,0 +1,29 @@
+{
+ "label": "Mus_musculus",
+ "source": "R2_package_20260904",
+ "gff": "Mus_musculus.gff",
+ "n_mrna": 2,
+ "n_loci": 2,
+ "genome": "GCA_964188535.1_C57BL_6J_T2T_v1_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "OZ077255.1",
+   "strand": "-",
+   "interval_nt": 5413,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  },
+  {
+   "contig": "OZ077247.1",
+   "strand": "-",
+   "interval_nt": 14135,
+   "exonC_aa8": "HYFCDAWN",
+   "type": "H",
+   "id_to_G": 6,
+   "id_to_H": 7
+  }
+ ],
+ "status": "ok"
+}

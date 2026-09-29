@@ -1,0 +1,20 @@
+{
+ "label": "Heterocephalus_glaber",
+ "source": "R2_package_20260904",
+ "gff": "Heterocephalus_glaber.gff",
+ "n_mrna": 1,
+ "n_loci": 1,
+ "genome": "GCA_944319725.1_Naked_mole-rat_paternal_genomic.fna.gz",
+ "loci": [
+  {
+   "contig": "OX090949.1",
+   "strand": "+",
+   "interval_nt": 11541,
+   "exonC_aa8": "GYFSDAWN",
+   "type": "G",
+   "id_to_G": 8,
+   "id_to_H": 6
+  }
+ ],
+ "status": "ok"
+}
