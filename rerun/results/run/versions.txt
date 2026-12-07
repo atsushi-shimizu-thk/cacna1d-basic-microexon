@@ -1,0 +1,8 @@
+hyphy	HYPHY 2.5.101(MP) for Darwin on arm64 ARM Neon SIMD zlib (v1.3.2)
+R	R version 4.4.3 (2025-02-28)
+phytools	2.5.2
+ape	5.8.1
+python	3.12.16
+numpy/scipy	2.5.5 1.18.1
+datasets	datasets version: 18.41.1
+uname	Darwin 25.6.0 arm64

@@ -1,0 +1,3 @@
+R	R version 4.4.3 (2025-02-28)
+phytools	2.5.2
+ape	5.8.1

@@ -1,0 +1,13 @@
+variant	model	logL_first	n_best_first	n_starts_first	refit	logL_A	n_best_A	used
+unknown	M0	-37.464122	6	11	FALSE		NA	first
+unknown	M2	-33.617975	7	12	FALSE		NA	first
+unknown	M1	-31.265523	11	13	FALSE		NA	first
+unknown	M0h	-31.474725	5	12	FALSE		NA	first
+all_absent	M0	-42.080191	6	11	FALSE		NA	first
+all_absent	M2	-35.480571	2	12	FALSE		NA	first
+all_absent	M1	-35.462656	4	13	FALSE		NA	first
+all_absent	M0h	-34.126720	5	12	FALSE		NA	first
+all_present	M0	-39.634054	11	11	FALSE		NA	first
+all_present	M2	-40.818963	1	12	TRUE	-40.818963	10	A
+all_present	M1	-37.007712	5	13	FALSE		NA	first
+all_present	M0h	-38.478137	1	12	TRUE	-36.947285	4	A

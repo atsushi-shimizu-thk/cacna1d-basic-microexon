@@ -1,0 +1,1 @@
+hyphy_version	HYPHY 2.5.101(MP) for Darwin on arm64 ARM Neon SIMD zlib (v1.3.2)

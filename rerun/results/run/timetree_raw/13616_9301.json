@@ -1,0 +1,487 @@
+{
+    "taxon_a": "gray short-tailed opossum",
+    "taxon_b": "fat-tailed dunnart",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 691,
+            "pubmed_id": null,
+            "ref_id": "Clemens1989a",
+            "author": "Clemens",
+            "title": "Biogeography and Phylogeny of the Metatheria",
+            "year": 1989,
+            "time": 128,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 698,
+            "pubmed_id": null,
+            "ref_id": "Hope1990a",
+            "author": "Hope",
+            "title": "Globin Macromolecular Sequences in Marsupials and Monotremes",
+            "year": 1990,
+            "time": 116,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 705,
+            "pubmed_id": 9037043,
+            "ref_id": null,
+            "author": "Janke",
+            "title": "The complete mitochondrial genome of the wallaroo (Macropus robustus) and the phylogenetic relationship among Monotremata, Marsupialia, and Eutheria.",
+            "year": 1997,
+            "time": 75.5,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 196,
+            "pubmed_id": 10747076,
+            "ref_id": null,
+            "author": "Huelsenbeck",
+            "title": "A compound poisson process for relaxing the molecular clock.",
+            "year": 2000,
+            "time": 97.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 155,
+            "pubmed_id": 11163972,
+            "ref_id": null,
+            "author": "Cao",
+            "title": "Interordinal relationships and timescale of eutherian evolution as inferred from mitochondrial genome data.",
+            "year": 2000,
+            "time": 106.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 132,
+            "pubmed_id": 11675611,
+            "ref_id": null,
+            "author": "Nikaido",
+            "title": "Maximum likelihood analysis of the complete mitochondrial genomes of eutherians and a reevaluation of the phylogeny of bats and insectivores.",
+            "year": 2001,
+            "time": 110.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 139,
+            "pubmed_id": 12438776,
+            "ref_id": null,
+            "author": "Arnason",
+            "title": "Mitogenomic analyses of eutherian relationships.",
+            "year": 2002,
+            "time": 65,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 395,
+            "pubmed_id": 11734900,
+            "ref_id": null,
+            "author": "Janke",
+            "title": "Phylogenetic analysis of 18S rRNA and the mitochondrial genomes of the wombat, Vombatus ursinus, and the spiny anteater, Tachyglossus aculeatus: increased support for the Marsupionta hypothesis.",
+            "year": 2002,
+            "time": 72,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 174,
+            "pubmed_id": 14532706,
+            "ref_id": null,
+            "author": "Hasegawa",
+            "title": "Time scale of eutherian evolution estimated without assuming a constant rate of molecular evolution.",
+            "year": 2003,
+            "time": 99.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 828,
+            "pubmed_id": 16751257,
+            "ref_id": null,
+            "author": "Kullberg",
+            "title": "Housekeeping genes for phylogenetic analysis of eutherian relationships.",
+            "year": 2006,
+            "time": 103,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 653,
+            "pubmed_id": 17654361,
+            "ref_id": null,
+            "author": "Hugall",
+            "title": "Calibration choice, rate smoothing, and the pattern of tetrapod diversification according to the long nuclear gene RAG-1.",
+            "year": 2007,
+            "time": 66,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1642,
+            "pubmed_id": 19249373,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "A phylogeny of Diprotodontia (Marsupialia) based on sequences for five nuclear genes.",
+            "year": 2009,
+            "time": 72.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 78.27,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 897,
+            "pubmed_id": 19805098,
+            "ref_id": null,
+            "author": "Phillips",
+            "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+            "year": 2009,
+            "time": 68,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4467,
+            "pubmed_id": 18824224,
+            "ref_id": null,
+            "author": "Matsui",
+            "title": "Molecular phylogeny and evolution of prosimians based on complete sequences of mitochondrial DNAs.",
+            "year": 2009,
+            "time": 103.56,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1911,
+            "pubmed_id": 20153409,
+            "ref_id": null,
+            "author": "Nilsson",
+            "title": "The impact of fossil calibrations, codon positions and relaxed clocks on the divergence time estimates of the native Australian rodents (Conilurini).",
+            "year": 2010,
+            "time": 63.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1247,
+            "pubmed_id": 20525629,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+            "year": 2010,
+            "time": 81.2,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 80.21,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2178,
+            "pubmed_id": 22100729,
+            "ref_id": null,
+            "author": "Westerman",
+            "title": "Phylogenetic relationships of living and recently extinct bandicoots based on nuclear and mitochondrial DNA sequences.",
+            "year": 2012,
+            "time": 74.62,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2973,
+            "pubmed_id": 22896648,
+            "ref_id": null,
+            "author": "Soria-Carrasco",
+            "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+            "year": 2012,
+            "time": 60.63,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3275,
+            "pubmed_id": 23637943,
+            "ref_id": null,
+            "author": "Davies",
+            "title": "The evolution of bat vestibular systems in the face of potential antagonistic selection pressures for flight and echolocation.",
+            "year": 2013,
+            "time": 12.65,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3422,
+            "pubmed_id": 24881050,
+            "ref_id": null,
+            "author": "Mitchell",
+            "title": "Molecular phylogeny, biogeography, and habitat preference evolution of marsupials.",
+            "year": 2014,
+            "time": 82.24,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4620,
+            "pubmed_id": null,
+            "ref_id": "Giarla2014a",
+            "author": "Giarla",
+            "title": "The role of physical geography and habitat type in shaping the biogeographical history of a recent radiation of Neotropical marsupials (Thylamys: Didelphidae)",
+            "year": 2014,
+            "time": 38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3576,
+            "pubmed_id": 25809909,
+            "ref_id": null,
+            "author": "Giarla",
+            "title": "The impact of Quaternary climate oscillations on divergence times and historical population sizes in Thylamys opossums from the Andes.",
+            "year": 2015,
+            "time": 38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4281,
+            "pubmed_id": null,
+            "ref_id": "Westerman2016a",
+            "author": "Westerman",
+            "title": "Phylogenetic relationships of dasyuromorphian marsupials revisited",
+            "year": 2016,
+            "time": 67.39,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 81.76,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 69.27,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5693,
+            "pubmed_id": null,
+            "ref_id": "Phillips2022a",
+            "author": "Phillips",
+            "title": "Identifying Complex DNA Contamination in Pig-Footed Bandicoots Helps to Clarify an Anomalous Ecological Transition",
+            "year": 2022,
+            "time": 59.25,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4450,
+            "pubmed_id": null,
+            "ref_id": "Laurin2018a",
+            "author": "Laurin",
+            "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+            "year": 2022,
+            "time": 49,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 48.08,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5359,
+            "pubmed_id": 38945974,
+            "ref_id": null,
+            "author": "Hogg",
+            "title": "Extant and extinct bilby genomes combined with Indigenous knowledge improve conservation of a unique Australian marsupial",
+            "year": 2024,
+            "time": 70.54,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 48.13,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 13616,
+    "taxon_b_id": 9301,
+    "scientific_name_a": "Monodelphis domestica",
+    "scientific_name_b": "Sminthopsis crassicaudata",
+    "common_name_a": "gray short-tailed opossum",
+    "common_name_b": "fat-tailed dunnart",
+    "sum_simple_mol_time": 73.80681892418411,
+    "sum_median_time": 72.5,
+    "ncbi_crown": {
+        "scientific_name": "Metatheria",
+        "taxon_id": 9263,
+        "precomputed_age": 66.18084997454636,
+        "adjusted_age": 70.24086,
+        "precomputed_ci_low": 56.03514261225823,
+        "precomputed_ci_high": 76.3265573368345,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 51.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 53.68,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3576,
+                "pubmed_id": 25809909,
+                "ref_id": null,
+                "author": "Giarla",
+                "title": "The impact of Quaternary climate oscillations on divergence times and historical population sizes in Thylamys opossums from the Andes.",
+                "year": 2015,
+                "time": 39.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4620,
+                "pubmed_id": null,
+                "ref_id": "Giarla2014a",
+                "author": "Giarla",
+                "title": "The role of physical geography and habitat type in shaping the biogeographical history of a recent radiation of Neotropical marsupials (Thylamys: Didelphidae)",
+                "year": 2014,
+                "time": 39.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3422,
+                "pubmed_id": 24881050,
+                "ref_id": null,
+                "author": "Mitchell",
+                "title": "Molecular phylogeny, biogeography, and habitat preference evolution of marsupials.",
+                "year": 2014,
+                "time": 86.82,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 70.04,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 89.86,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 75.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2440,
+                "pubmed_id": 19392714,
+                "ref_id": null,
+                "author": "Fritz",
+                "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+                "year": 2009,
+                "time": 73.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 649,
+                "pubmed_id": 17392779,
+                "ref_id": null,
+                "author": "Bininda-Emonds",
+                "title": "The delayed rise of present-day mammals.",
+                "year": 2007,
+                "time": 73.8,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 644,
+                "pubmed_id": 16683862,
+                "ref_id": null,
+                "author": "Drummond",
+                "title": "Relaxed phylogenetics and dating with confidence.",
+                "year": 2006,
+                "time": 78,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 35,
+                "pubmed_id": 15475160,
+                "ref_id": null,
+                "author": "Nilsson",
+                "title": "Marsupial relationships and a timeline for marsupial radiation in South Gondwana.",
+                "year": 2004,
+                "time": 59,
+                "tree_count": 6
+            },
+            {
+                "citation_num": 71,
+                "pubmed_id": 15008398,
+                "ref_id": null,
+                "author": "Nilsson",
+                "title": "Radiation of extant marsupials after the K\/T boundary: evidence from complete mitochondrial genomes.",
+                "year": 2003,
+                "time": 62,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 32,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=13616&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9301&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{80.2146,72.5,74.6227,82.24,37.99671,67.389,37.99671,48.084,66,116,68,81.2029,78.2736,60.62866,12.6544,49,70.54228,48.12741,59.24581,110.4,65,106.9,99.5,97.7,72,128,75,76,63.6,103.555,81.7558,103,69.2692}",
+        "precomputed_age": 73.80681892418411,
+        "precomputed_ci_low": 65.63357613338863,
+        "precomputed_ci_high": 81.9800617149796,
+        "adjusted_age": 70.24086
+    },
+    "version": 20260820
+}

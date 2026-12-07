@@ -1,0 +1,337 @@
+{
+    "taxon_a": "fat-tailed dunnart",
+    "taxon_b": "Tasmanian devil",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 35,
+            "pubmed_id": 15475160,
+            "ref_id": null,
+            "author": "Nilsson",
+            "title": "Marsupial relationships and a timeline for marsupial radiation in South Gondwana.",
+            "year": 2004,
+            "time": 20,
+            "tree_count": 6
+        },
+        {
+            "citation_num": 644,
+            "pubmed_id": 16683862,
+            "ref_id": null,
+            "author": "Drummond",
+            "title": "Relaxed phylogenetics and dating with confidence.",
+            "year": 2006,
+            "time": 24,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1642,
+            "pubmed_id": 19249373,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "A phylogeny of Diprotodontia (Marsupialia) based on sequences for five nuclear genes.",
+            "year": 2009,
+            "time": 16.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2440,
+            "pubmed_id": 19392714,
+            "ref_id": null,
+            "author": "Fritz",
+            "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+            "year": 2009,
+            "time": 25.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2420,
+            "pubmed_id": 22628470,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+            "year": 2012,
+            "time": 35.39,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2973,
+            "pubmed_id": 22896648,
+            "ref_id": null,
+            "author": "Soria-Carrasco",
+            "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+            "year": 2012,
+            "time": 52.71,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2178,
+            "pubmed_id": 22100729,
+            "ref_id": null,
+            "author": "Westerman",
+            "title": "Phylogenetic relationships of living and recently extinct bandicoots based on nuclear and mitochondrial DNA sequences.",
+            "year": 2012,
+            "time": 24.32,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3275,
+            "pubmed_id": 23637943,
+            "ref_id": null,
+            "author": "Davies",
+            "title": "The evolution of bat vestibular systems in the face of potential antagonistic selection pressures for flight and echolocation.",
+            "year": 2013,
+            "time": 19.97,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3422,
+            "pubmed_id": 24881050,
+            "ref_id": null,
+            "author": "Mitchell",
+            "title": "Molecular phylogeny, biogeography, and habitat preference evolution of marsupials.",
+            "year": 2014,
+            "time": 24.88,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4620,
+            "pubmed_id": null,
+            "ref_id": "Giarla2014a",
+            "author": "Giarla",
+            "title": "The role of physical geography and habitat type in shaping the biogeographical history of a recent radiation of Neotropical marsupials (Thylamys: Didelphidae)",
+            "year": 2014,
+            "time": 12.87,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3576,
+            "pubmed_id": 25809909,
+            "ref_id": null,
+            "author": "Giarla",
+            "title": "The impact of Quaternary climate oscillations on divergence times and historical population sizes in Thylamys opossums from the Andes.",
+            "year": 2015,
+            "time": 12.87,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4281,
+            "pubmed_id": null,
+            "ref_id": "Westerman2016a",
+            "author": "Westerman",
+            "title": "Phylogenetic relationships of dasyuromorphian marsupials revisited",
+            "year": 2016,
+            "time": 28.51,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5693,
+            "pubmed_id": null,
+            "ref_id": "Phillips2022a",
+            "author": "Phillips",
+            "title": "Identifying Complex DNA Contamination in Pig-Footed Bandicoots Helps to Clarify an Anomalous Ecological Transition",
+            "year": 2022,
+            "time": 18.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 22.99,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 24.63,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 9301,
+    "taxon_b_id": 9305,
+    "scientific_name_a": "Sminthopsis crassicaudata",
+    "scientific_name_b": "Sarcophilus harrisii",
+    "common_name_a": "fat-tailed dunnart",
+    "common_name_b": "Tasmanian devil",
+    "sum_simple_mol_time": 22.718080000015103,
+    "sum_median_time": 24,
+    "ncbi_crown": {
+        "scientific_name": "Dasyuridae",
+        "taxon_id": 9277,
+        "precomputed_age": 22.718080000015103,
+        "adjusted_age": 22.71808,
+        "precomputed_ci_low": 19.242617988075263,
+        "precomputed_ci_high": 26.193542011954943,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 24.63,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5693,
+                "pubmed_id": null,
+                "ref_id": "Phillips2022a",
+                "author": "Phillips",
+                "title": "Identifying Complex DNA Contamination in Pig-Footed Bandicoots Helps to Clarify an Anomalous Ecological Transition",
+                "year": 2022,
+                "time": 18.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 22.99,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4281,
+                "pubmed_id": null,
+                "ref_id": "Westerman2016a",
+                "author": "Westerman",
+                "title": "Phylogenetic relationships of dasyuromorphian marsupials revisited",
+                "year": 2016,
+                "time": 28.51,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3576,
+                "pubmed_id": 25809909,
+                "ref_id": null,
+                "author": "Giarla",
+                "title": "The impact of Quaternary climate oscillations on divergence times and historical population sizes in Thylamys opossums from the Andes.",
+                "year": 2015,
+                "time": 12.87,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3422,
+                "pubmed_id": 24881050,
+                "ref_id": null,
+                "author": "Mitchell",
+                "title": "Molecular phylogeny, biogeography, and habitat preference evolution of marsupials.",
+                "year": 2014,
+                "time": 24.88,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4620,
+                "pubmed_id": null,
+                "ref_id": "Giarla2014a",
+                "author": "Giarla",
+                "title": "The role of physical geography and habitat type in shaping the biogeographical history of a recent radiation of Neotropical marsupials (Thylamys: Didelphidae)",
+                "year": 2014,
+                "time": 12.87,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3275,
+                "pubmed_id": 23637943,
+                "ref_id": null,
+                "author": "Davies",
+                "title": "The evolution of bat vestibular systems in the face of potential antagonistic selection pressures for flight and echolocation.",
+                "year": 2013,
+                "time": 19.97,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 35.39,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2973,
+                "pubmed_id": 22896648,
+                "ref_id": null,
+                "author": "Soria-Carrasco",
+                "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+                "year": 2012,
+                "time": 52.71,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2178,
+                "pubmed_id": 22100729,
+                "ref_id": null,
+                "author": "Westerman",
+                "title": "Phylogenetic relationships of living and recently extinct bandicoots based on nuclear and mitochondrial DNA sequences.",
+                "year": 2012,
+                "time": 24.32,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1642,
+                "pubmed_id": 19249373,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "A phylogeny of Diprotodontia (Marsupialia) based on sequences for five nuclear genes.",
+                "year": 2009,
+                "time": 16.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2440,
+                "pubmed_id": 19392714,
+                "ref_id": null,
+                "author": "Fritz",
+                "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+                "year": 2009,
+                "time": 25.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 644,
+                "pubmed_id": 16683862,
+                "ref_id": null,
+                "author": "Drummond",
+                "title": "Relaxed phylogenetics and dating with confidence.",
+                "year": 2006,
+                "time": 24,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 35,
+                "pubmed_id": 15475160,
+                "ref_id": null,
+                "author": "Nilsson",
+                "title": "Marsupial relationships and a timeline for marsupial radiation in South Gondwana.",
+                "year": 2004,
+                "time": 20,
+                "tree_count": 6
+            }
+        ]
+    },
+    "all_total": 15,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9301&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9305&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{16.9,24.3179,25.4,24.88,28.51356,22.99,24.6295,24,35.3946,52.71071,18.30136,12.87087,12.87087,20,19.96656}",
+        "precomputed_age": 22.718080000015103,
+        "precomputed_ci_low": 19.242617988075263,
+        "precomputed_ci_high": 26.193542011954943,
+        "adjusted_age": 22.71808
+    },
+    "version": 20260820
+}

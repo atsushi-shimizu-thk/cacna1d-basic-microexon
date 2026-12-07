@@ -1,0 +1,17 @@
+path	md5	bytes
+figures_v2/run.sh	c6edeae03d72f56a29cb26b89bc8412c	1882
+figures_v2/svg/Fig1.svg	b236f7e88126177d76d20277f3db60f2	112394
+figures_v2/svg/FigS1.svg	af70be41b3ea4db32d0df82fe6832c9e	5273
+figures_v2/svg/FigS2.svg	45d6bcdd3a47a3df90422abe72b14f1c	105538
+figures_v2/svg/FigS3.svg	e7fcd5be9c428ba9c89291736047abd1	16487
+figures_v2/svg/FigS4.svg	6f8dfbe35b9562f4ababb48641f1ad4b	34434
+figures_v2/scripts/check_text_fit.py	70cf989757bb2d2b19b011dc3fe0c2fe	1626
+figures_v2/scripts/fig_common.py	bc67e7cdc9e6466f2b2cfc387ba3ba97	6929
+figures_v2/scripts/fig_metrics.py	821668d556b16d80d633e278903663f2	5642
+figures_v2/scripts/make_fig1_v1.py	384eb6176269f6b8141e5c67d26931d2	10163
+figures_v2/scripts/make_figS1_v1.py	8d784c5a9116dc8be76dc564ccee1910	6029
+figures_v2/scripts/make_figS2_v1.py	fb95526e492039417d9d91ed41c45e32	6181
+figures_v2/scripts/make_figS3_v1.py	5d2a8dd0a3f2023934d68fe96a7dec2c	5492
+figures_v2/scripts/make_figS4_v1.py	40b492d7101dfbbbb0feb95913b97f7b	7025
+figures_v2/scripts/names_v1.py	834773c438b511be247bae61eb49f997	3463
+figures_v2/scripts/seqtools.py	951dbb702273f2db802e39ad9aa3ee08	723

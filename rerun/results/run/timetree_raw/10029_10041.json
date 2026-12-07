@@ -1,0 +1,477 @@
+{
+    "taxon_a": "Chinese hamster",
+    "taxon_b": "white-footed mouse",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 117,
+            "pubmed_id": 15371245,
+            "ref_id": null,
+            "author": "Steppan",
+            "title": "Phylogeny and divergence-date estimates of rapid radiations in muroid rodents based on multiple nuclear genes.",
+            "year": 2004,
+            "time": 19.17,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 1626,
+            "pubmed_id": 19899636,
+            "ref_id": null,
+            "author": "Abramson",
+            "title": "[Supraspecies relationships in the subfamily (Rodentia, Cricetidae, Arvicolinae): unexpexted result of nuclear genes analysis].",
+            "year": 2009,
+            "time": 18.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3085,
+            "pubmed_id": 22697210,
+            "ref_id": null,
+            "author": "Fabre",
+            "title": "A glimpse on the pattern of rodent diversification: a phylogenetic approach.",
+            "year": 2012,
+            "time": 26,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3275,
+            "pubmed_id": 23637943,
+            "ref_id": null,
+            "author": "Davies",
+            "title": "The evolution of bat vestibular systems in the face of potential antagonistic selection pressures for flight and echolocation.",
+            "year": 2013,
+            "time": 12.83,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3303,
+            "pubmed_id": 23925508,
+            "ref_id": null,
+            "author": "Schenk",
+            "title": "Ecological opportunity and incumbency in the diversification of repeated continental colonizations by muroid rodents.",
+            "year": 2013,
+            "time": 17.71,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3771,
+            "pubmed_id": null,
+            "ref_id": "Alhajeri2015a",
+            "author": "Alhajeri",
+            "title": "Molecular systematics of gerbils and deomyines (Rodentia: Gerbillinae, Deomyinae) and a test of desert adaptation in the tympanic bulla",
+            "year": 2015,
+            "time": 13.47,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4536,
+            "pubmed_id": 26388303,
+            "ref_id": null,
+            "author": "Padhi",
+            "title": "A testis-specific gene within a widely expressed gene: Contrasting evolutionary patterns of two differentially expressed mammalian proteins encoded by a single gene, CAMK4.",
+            "year": 2015,
+            "time": 37.57,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4220,
+            "pubmed_id": 26524259,
+            "ref_id": null,
+            "author": "Hawkins",
+            "title": "Phylogeny, biogeography and systematic revision of plain long-nosed squirrels (genus Dremomys, Nannosciurinae).",
+            "year": 2016,
+            "time": 18.77,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4860,
+            "pubmed_id": 31064307,
+            "ref_id": null,
+            "author": "Swanson",
+            "title": "A phylogenomic rodent tree reveals the repeated evolution of masseter architectures",
+            "year": 2019,
+            "time": 30.62,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5293,
+            "pubmed_id": 38223757,
+            "ref_id": null,
+            "author": "Withnell",
+            "title": "A new perspective on the taxonomy and systematics of Arvicolinae (Gray, 1821) and a new time-calibrated phylogeny for the clade",
+            "year": 2024,
+            "time": 12.2,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 10029,
+    "taxon_b_id": 10041,
+    "scientific_name_a": "Cricetulus griseus",
+    "scientific_name_b": "Peromyscus leucopus",
+    "common_name_a": "Chinese hamster",
+    "common_name_b": "white-footed mouse",
+    "sum_simple_mol_time": 18.751940326082057,
+    "sum_median_time": 18.7,
+    "ncbi_crown": {
+        "scientific_name": "Cricetidae",
+        "taxon_id": 337677,
+        "precomputed_age": 26.93589145709412,
+        "adjusted_age": 26.2172,
+        "precomputed_ci_low": 24.147838773515417,
+        "precomputed_ci_high": 29.72394414067282,
+        "hit_records": [
+            {
+                "citation_num": 5426,
+                "pubmed_id": 39542407,
+                "ref_id": null,
+                "author": "Casta\u00f1eda-Rico",
+                "title": "Unveiling hidden diversity: Phylogenomics of neotomine rodents and taxonomic implications for the genus Peromyscus",
+                "year": 2025,
+                "time": 18.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5486,
+                "pubmed_id": 39903560,
+                "ref_id": null,
+                "author": "Thomas",
+                "title": "The Genomic Landscape, Causes, and Consequences of Extensive Phylogenomic Discordance in Murine Rodents",
+                "year": 2025,
+                "time": 22.45,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 44.81,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4450,
+                "pubmed_id": null,
+                "ref_id": "Laurin2018a",
+                "author": "Laurin",
+                "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+                "year": 2022,
+                "time": 17,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4860,
+                "pubmed_id": 31064307,
+                "ref_id": null,
+                "author": "Swanson",
+                "title": "A phylogenomic rodent tree reveals the repeated evolution of masseter architectures",
+                "year": 2019,
+                "time": 35.86,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4447,
+                "pubmed_id": null,
+                "ref_id": "Goncalves2018a",
+                "author": "Gon\u00e7alves",
+                "title": "Unraveling Deep Branches of the Sigmodontinae Tree (Rodentia: Cricetidae) in Eastern South America",
+                "year": 2018,
+                "time": 21.41,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4299,
+                "pubmed_id": 27061935,
+                "ref_id": null,
+                "author": "Lv",
+                "title": "Climatic niche conservatism and ecological opportunity in the explosive radiation of arvicoline rodents (Arvicolinae, Cricetidae).",
+                "year": 2016,
+                "time": 19.2,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4220,
+                "pubmed_id": 26524259,
+                "ref_id": null,
+                "author": "Hawkins",
+                "title": "Phylogeny, biogeography and systematic revision of plain long-nosed squirrels (genus Dremomys, Nannosciurinae).",
+                "year": 2016,
+                "time": 24.22,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4536,
+                "pubmed_id": 26388303,
+                "ref_id": null,
+                "author": "Padhi",
+                "title": "A testis-specific gene within a widely expressed gene: Contrasting evolutionary patterns of two differentially expressed mammalian proteins encoded by a single gene, CAMK4.",
+                "year": 2015,
+                "time": 44.06,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3592,
+                "pubmed_id": 25921530,
+                "ref_id": null,
+                "author": "Tapaltsyan",
+                "title": "Continuously growing rodent molars result from a predictable quantitative evolutionary change over 50 million years.",
+                "year": 2015,
+                "time": 30.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3895,
+                "pubmed_id": null,
+                "ref_id": "Pisano2015a",
+                "author": "Pisano",
+                "title": "Out of Himalaya: The impact of past Asian environmental changes on the evolutionary and biogeographical history of Dipodoidea (Rodentia)",
+                "year": 2015,
+                "time": 47.21,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3771,
+                "pubmed_id": null,
+                "ref_id": "Alhajeri2015a",
+                "author": "Alhajeri",
+                "title": "Molecular systematics of gerbils and deomyines (Rodentia: Gerbillinae, Deomyinae) and a test of desert adaptation in the tympanic bulla",
+                "year": 2015,
+                "time": 18.95,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3391,
+                "pubmed_id": 24583291,
+                "ref_id": null,
+                "author": "Pozzi",
+                "title": "Primate phylogenetic relationships and divergence dates inferred from complete mitochondrial genomes.",
+                "year": 2014,
+                "time": 28.15,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4050,
+                "pubmed_id": null,
+                "ref_id": "Yin2014a",
+                "author": "Yin",
+                "title": "The divergence of small mammals in Xinjiang, China, as revealed by phylogentic analyses of COI and Cytb",
+                "year": 2014,
+                "time": 28.32,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3303,
+                "pubmed_id": 23925508,
+                "ref_id": null,
+                "author": "Schenk",
+                "title": "Ecological opportunity and incumbency in the diversification of repeated continental colonizations by muroid rodents.",
+                "year": 2013,
+                "time": 22.96,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4049,
+                "pubmed_id": null,
+                "ref_id": "Vilela2013a",
+                "author": "Vilela",
+                "title": "Sigmodontine rodents diversified in South America prior to the complete rise of the Panamanian Isthmus",
+                "year": 2013,
+                "time": 26.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3085,
+                "pubmed_id": 22697210,
+                "ref_id": null,
+                "author": "Fabre",
+                "title": "A glimpse on the pattern of rodent diversification: a phylogenetic approach.",
+                "year": 2012,
+                "time": 26.46,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 26.99,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2437,
+                "pubmed_id": null,
+                "ref_id": "Zhang2012a",
+                "author": "Zhang",
+                "title": "Tracing the Origin and Diversification of Dipodoidea (Order: Rodentia): Evidence from Fossil Record and Molecular Phylogeny",
+                "year": 2012,
+                "time": 28.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2973,
+                "pubmed_id": 22896648,
+                "ref_id": null,
+                "author": "Soria-Carrasco",
+                "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+                "year": 2012,
+                "time": 49.72,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3055,
+                "pubmed_id": 23071573,
+                "ref_id": null,
+                "author": "Wu",
+                "title": "Molecular and paleontological evidence for a post-Cretaceous origin of rodents.",
+                "year": 2012,
+                "time": 23.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1536,
+                "pubmed_id": 21307956,
+                "ref_id": null,
+                "author": "Horn",
+                "title": "Mitochondrial genomes reveal slow rates of molecular evolution and the timing of speciation in beavers (Castor), one of the largest rodent species.",
+                "year": 2011,
+                "time": 26.09,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 21.81,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1911,
+                "pubmed_id": 20153409,
+                "ref_id": null,
+                "author": "Nilsson",
+                "title": "The impact of fossil calibrations, codon positions and relaxed clocks on the divergence time estimates of the native Australian rodents (Conilurini).",
+                "year": 2010,
+                "time": 24.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1218,
+                "pubmed_id": 21126350,
+                "ref_id": null,
+                "author": "Robins",
+                "title": "Evolutionary relationships and divergence times among the native rats of Australia.",
+                "year": 2010,
+                "time": 24.06,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1292,
+                "pubmed_id": 20838784,
+                "ref_id": null,
+                "author": "Babb",
+                "title": "AVPR1A sequence variation in monogamous owl monkeys (Aotus azarai) and its implications for the evolution of platyrrhine social behavior.",
+                "year": 2010,
+                "time": 37.41,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1640,
+                "pubmed_id": 18231851,
+                "ref_id": null,
+                "author": "Suzuki",
+                "title": "A biogeographic view of Apodemus in Asia and Europe inferred from nuclear and mitochondrial gene sequences.",
+                "year": 2008,
+                "time": 11.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1646,
+                "pubmed_id": 19036132,
+                "ref_id": null,
+                "author": "Montgelard",
+                "title": "Suprafamilial relationships among Rodentia and the phylogenetic effect of removing fast-evolving nucleotides in mitochondrial, exon and intron fragments.",
+                "year": 2008,
+                "time": 32.97,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2224,
+                "pubmed_id": 17440620,
+                "ref_id": null,
+                "author": "Kitazoe",
+                "title": "Robust time estimation reconciles views of the antiquity of placental mammals.",
+                "year": 2007,
+                "time": 25.35,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 828,
+                "pubmed_id": 16751257,
+                "ref_id": null,
+                "author": "Kullberg",
+                "title": "Housekeeping genes for phylogenetic analysis of eutherian relationships.",
+                "year": 2006,
+                "time": 58,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 117,
+                "pubmed_id": 15371245,
+                "ref_id": null,
+                "author": "Steppan",
+                "title": "Phylogeny and divergence-date estimates of rapid radiations in muroid rodents based on multiple nuclear genes.",
+                "year": 2004,
+                "time": 24.07,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 10,
+                "pubmed_id": 12644400,
+                "ref_id": null,
+                "author": "Adkins",
+                "title": "Higher-level systematics of rodents and divergence time estimates based on two congruent nuclear genes.",
+                "year": 2003,
+                "time": 45.1,
+                "tree_count": 8
+            },
+            {
+                "citation_num": 159,
+                "pubmed_id": 11319262,
+                "ref_id": null,
+                "author": "Adkins",
+                "title": "Molecular phylogeny and divergence time estimates for major rodent groups: evidence from multiple genes.",
+                "year": 2001,
+                "time": 33.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 766,
+                "pubmed_id": 1487823,
+                "ref_id": null,
+                "author": "O'hUigin",
+                "title": "The molecular clock ticks regularly in muroid rodents and hamsters.",
+                "year": 1992,
+                "time": 39,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 10,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=10029&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=10041&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{26.00431,17.70736,19.6,18.7,19.2,13.46762,18.77223,30.62484,18.6,12.20221,12.8318,37.56794}",
+        "precomputed_age": 18.751940326082057,
+        "precomputed_ci_low": 14.42622221116688,
+        "precomputed_ci_high": 23.077658440997233,
+        "adjusted_age": 19.44472
+    },
+    "version": 20260820
+}

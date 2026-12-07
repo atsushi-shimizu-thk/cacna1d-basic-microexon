@@ -1,0 +1,777 @@
+{
+    "taxon_a": "green anole",
+    "taxon_b": "platypus",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 160,
+            "pubmed_id": 16049193,
+            "ref_id": null,
+            "author": "Blair",
+            "title": "Molecular phylogeny and divergence times of deuterostome animals.",
+            "year": 2005,
+            "time": 326,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 76,
+            "pubmed_id": 16774978,
+            "ref_id": null,
+            "author": "Pereira",
+            "title": "A mitogenomic timescale for birds detects variable phylogenetic rates of molecular evolution and refutes the standard molecular clock.",
+            "year": 2006,
+            "time": 323.6,
+            "tree_count": 19
+        },
+        {
+            "citation_num": 744,
+            "pubmed_id": 18077422,
+            "ref_id": null,
+            "author": "Vieites",
+            "title": "Rapid diversification and dispersal during periods of global warming by plethodontid salamanders.",
+            "year": 2007,
+            "time": 328,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2086,
+            "pubmed_id": 17118581,
+            "ref_id": null,
+            "author": "Kumazawa",
+            "title": "Mitochondrial genomes from major lizard families suggest their phylogenetic relationships and ancient radiations.",
+            "year": 2007,
+            "time": 315.39,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4465,
+            "pubmed_id": 17997052,
+            "ref_id": null,
+            "author": "Igawa",
+            "title": "Complete mitochondrial genomes of three neobatrachian anurans: a case study of divergence time estimation using different data and calibration settings.",
+            "year": 2008,
+            "time": 312,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1624,
+            "pubmed_id": 18670139,
+            "ref_id": null,
+            "author": "Amer",
+            "title": "Timing of a mtDNA gene rearrangement and intercontinental dispersal of varanid lizards.",
+            "year": 2008,
+            "time": 318,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1245,
+            "pubmed_id": 18598742,
+            "ref_id": null,
+            "author": "Okajima",
+            "title": "Mitogenomic perspectives into iguanid phylogeny and biogeography: Gondwanan vicariance for the origin of Madagascan oplurines.",
+            "year": 2009,
+            "time": 321.37,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 897,
+            "pubmed_id": 19805098,
+            "ref_id": null,
+            "author": "Phillips",
+            "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+            "year": 2009,
+            "time": 316,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 324.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 320.33,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2100,
+            "pubmed_id": 20551041,
+            "ref_id": null,
+            "author": "Inoue",
+            "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+            "year": 2010,
+            "time": 314,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1942,
+            "pubmed_id": null,
+            "ref_id": "Berbee2010a",
+            "author": "Berbee",
+            "title": "Dating the molecular clock in fungi  how close are we?",
+            "year": 2010,
+            "time": 308.47,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1938,
+            "pubmed_id": 21156082,
+            "ref_id": null,
+            "author": "Subramanian",
+            "title": "Next generation sequencing and analysis of a conserved transcriptome of New Zealand's kiwi.",
+            "year": 2010,
+            "time": 310,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1247,
+            "pubmed_id": 20525629,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+            "year": 2010,
+            "time": 317.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1159,
+            "pubmed_id": 20399871,
+            "ref_id": null,
+            "author": "San Mauro",
+            "title": "A multilocus timescale for the origin of extant amphibians.",
+            "year": 2010,
+            "time": 322.37,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1588,
+            "pubmed_id": 20045326,
+            "ref_id": null,
+            "author": "Roelants",
+            "title": "Identical skin toxins by convergent molecular adaptation in frogs.",
+            "year": 2010,
+            "time": 320.69,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1246,
+            "pubmed_id": 20465814,
+            "ref_id": null,
+            "author": "Okajima",
+            "title": "Mitochondrial genomes of acrodont lizards: timing of gene rearrangements and phylogenetic and biogeographic implications.",
+            "year": 2010,
+            "time": 328.39,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2228,
+            "pubmed_id": 21810989,
+            "ref_id": null,
+            "author": "Parfrey",
+            "title": "Estimating the timing of early eukaryotic diversification with multigene molecular clocks.",
+            "year": 2011,
+            "time": 334.72,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 315.87,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1410,
+            "pubmed_id": 21680872,
+            "ref_id": null,
+            "author": "Shen",
+            "title": "Multiple genome alignments facilitate development of NPCL markers: a case study of tetrapod phylogeny focusing on the position of turtles.",
+            "year": 2011,
+            "time": 317.38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2412,
+            "pubmed_id": 22720083,
+            "ref_id": null,
+            "author": "Shen",
+            "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+            "year": 2012,
+            "time": 318.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2414,
+            "pubmed_id": 22431616,
+            "ref_id": null,
+            "author": "Crottini",
+            "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+            "year": 2012,
+            "time": 329.11,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4628,
+            "pubmed_id": null,
+            "ref_id": "Liu2012a",
+            "author": "Liu",
+            "title": "Bioinformatics Analysis of Melanocortin-1 Receptor Gene for Silver Fox and Other Species",
+            "year": 2012,
+            "time": 174.08,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3274,
+            "pubmed_id": 23624526,
+            "ref_id": null,
+            "author": "Wang",
+            "title": "The draft genomes of soft-shell turtle and green sea turtle yield insights into the development and evolution of the turtle-specific body plan.",
+            "year": 2013,
+            "time": 315.79,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3264,
+            "pubmed_id": 26603774,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Uncertainty in the Timing of Origin of Animals and the Limits of Precision in Molecular Timescales.",
+            "year": 2015,
+            "time": 324.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4586,
+            "pubmed_id": 28673970,
+            "ref_id": null,
+            "author": "Feng",
+            "title": "Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary.",
+            "year": 2017,
+            "time": 319.32,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 312.23,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 323.05,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4741,
+            "pubmed_id": 32359157,
+            "ref_id": null,
+            "author": "Hime",
+            "title": "Phylogenomics Reveals Ancient Gene Tree Discordance in the Amphibian Tree of Life",
+            "year": 2020,
+            "time": 318.54,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4450,
+            "pubmed_id": null,
+            "ref_id": "Laurin2018a",
+            "author": "Laurin",
+            "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+            "year": 2022,
+            "time": 319,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5292,
+            "pubmed_id": 38205241,
+            "ref_id": null,
+            "author": "Wang",
+            "title": "Insights into the adaptive evolution of chromosome and essential traits through chromosome-level genome assembly of Gekko japonicus",
+            "year": 2023,
+            "time": 322.69,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5454,
+            "pubmed_id": 39702418,
+            "ref_id": null,
+            "author": "Zheng",
+            "title": "Multi-omics analysis reveals the evolution, function, and regulatory mechanisms of SPF pheromones in Anurans",
+            "year": 2024,
+            "time": 203.53,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5452,
+            "pubmed_id": 39681150,
+            "ref_id": null,
+            "author": "Stewart",
+            "title": "A time-calibrated salamander phylogeny including 765 species and 503 genes",
+            "year": 2024,
+            "time": 318.01,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5332,
+            "pubmed_id": 38621828,
+            "ref_id": null,
+            "author": "Plessy",
+            "title": "Extreme genome scrambling in marine planktonic Oikopleura dioica cryptic species",
+            "year": 2024,
+            "time": 311.74,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5422,
+            "pubmed_id": 39530343,
+            "ref_id": null,
+            "author": "Zhu",
+            "title": "Convergent Degenerated Regulatory Elements Associated with Limb Loss in Limbless Amphibians and Reptiles",
+            "year": 2024,
+            "time": 319.09,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5368,
+            "pubmed_id": 39031594,
+            "ref_id": null,
+            "author": "Gable",
+            "title": "Differential Conservation and Loss of Chicken Repeat 1 (CR1) Retrotransposons in Squamates Reveal Lineage-Specific Genome Dynamics Across Reptiles",
+            "year": 2024,
+            "time": 322.97,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 312,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 28377,
+    "taxon_b_id": 9258,
+    "scientific_name_a": "Anolis carolinensis",
+    "scientific_name_b": "Ornithorhynchus anatinus",
+    "common_name_a": "green anole",
+    "common_name_b": "platypus",
+    "sum_simple_mol_time": 318.8248776320549,
+    "sum_median_time": 318.538,
+    "ncbi_crown": {
+        "scientific_name": "Amniota",
+        "taxon_id": 32524,
+        "precomputed_age": 318.8248776320549,
+        "adjusted_age": 318.82488,
+        "precomputed_ci_low": 316.68717845111286,
+        "precomputed_ci_high": 320.96257681299693,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 312,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5454,
+                "pubmed_id": 39702418,
+                "ref_id": null,
+                "author": "Zheng",
+                "title": "Multi-omics analysis reveals the evolution, function, and regulatory mechanisms of SPF pheromones in Anurans",
+                "year": 2024,
+                "time": 203.53,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5452,
+                "pubmed_id": 39681150,
+                "ref_id": null,
+                "author": "Stewart",
+                "title": "A time-calibrated salamander phylogeny including 765 species and 503 genes",
+                "year": 2024,
+                "time": 318.01,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5332,
+                "pubmed_id": 38621828,
+                "ref_id": null,
+                "author": "Plessy",
+                "title": "Extreme genome scrambling in marine planktonic Oikopleura dioica cryptic species",
+                "year": 2024,
+                "time": 311.74,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5422,
+                "pubmed_id": 39530343,
+                "ref_id": null,
+                "author": "Zhu",
+                "title": "Convergent Degenerated Regulatory Elements Associated with Limb Loss in Limbless Amphibians and Reptiles",
+                "year": 2024,
+                "time": 319.09,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5368,
+                "pubmed_id": 39031594,
+                "ref_id": null,
+                "author": "Gable",
+                "title": "Differential Conservation and Loss of Chicken Repeat 1 (CR1) Retrotransposons in Squamates Reveal Lineage-Specific Genome Dynamics Across Reptiles",
+                "year": 2024,
+                "time": 322.97,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5292,
+                "pubmed_id": 38205241,
+                "ref_id": null,
+                "author": "Wang",
+                "title": "Insights into the adaptive evolution of chromosome and essential traits through chromosome-level genome assembly of Gekko japonicus",
+                "year": 2023,
+                "time": 322.69,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4450,
+                "pubmed_id": null,
+                "ref_id": "Laurin2018a",
+                "author": "Laurin",
+                "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+                "year": 2022,
+                "time": 319,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4741,
+                "pubmed_id": 32359157,
+                "ref_id": null,
+                "author": "Hime",
+                "title": "Phylogenomics Reveals Ancient Gene Tree Discordance in the Amphibian Tree of Life",
+                "year": 2020,
+                "time": 318.54,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 312.23,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 323.05,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4586,
+                "pubmed_id": 28673970,
+                "ref_id": null,
+                "author": "Feng",
+                "title": "Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary.",
+                "year": 2017,
+                "time": 319.32,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3264,
+                "pubmed_id": 26603774,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Uncertainty in the Timing of Origin of Animals and the Limits of Precision in Molecular Timescales.",
+                "year": 2015,
+                "time": 324.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3274,
+                "pubmed_id": 23624526,
+                "ref_id": null,
+                "author": "Wang",
+                "title": "The draft genomes of soft-shell turtle and green sea turtle yield insights into the development and evolution of the turtle-specific body plan.",
+                "year": 2013,
+                "time": 315.79,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2412,
+                "pubmed_id": 22720083,
+                "ref_id": null,
+                "author": "Shen",
+                "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+                "year": 2012,
+                "time": 318.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2414,
+                "pubmed_id": 22431616,
+                "ref_id": null,
+                "author": "Crottini",
+                "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+                "year": 2012,
+                "time": 329.11,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4628,
+                "pubmed_id": null,
+                "ref_id": "Liu2012a",
+                "author": "Liu",
+                "title": "Bioinformatics Analysis of Melanocortin-1 Receptor Gene for Silver Fox and Other Species",
+                "year": 2012,
+                "time": 174.08,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2228,
+                "pubmed_id": 21810989,
+                "ref_id": null,
+                "author": "Parfrey",
+                "title": "Estimating the timing of early eukaryotic diversification with multigene molecular clocks.",
+                "year": 2011,
+                "time": 334.72,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 315.87,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1410,
+                "pubmed_id": 21680872,
+                "ref_id": null,
+                "author": "Shen",
+                "title": "Multiple genome alignments facilitate development of NPCL markers: a case study of tetrapod phylogeny focusing on the position of turtles.",
+                "year": 2011,
+                "time": 317.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2100,
+                "pubmed_id": 20551041,
+                "ref_id": null,
+                "author": "Inoue",
+                "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+                "year": 2010,
+                "time": 314,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1942,
+                "pubmed_id": null,
+                "ref_id": "Berbee2010a",
+                "author": "Berbee",
+                "title": "Dating the molecular clock in fungi  how close are we?",
+                "year": 2010,
+                "time": 308.47,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1938,
+                "pubmed_id": 21156082,
+                "ref_id": null,
+                "author": "Subramanian",
+                "title": "Next generation sequencing and analysis of a conserved transcriptome of New Zealand's kiwi.",
+                "year": 2010,
+                "time": 310,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1247,
+                "pubmed_id": 20525629,
+                "ref_id": null,
+                "author": "Pyron",
+                "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+                "year": 2010,
+                "time": 317.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1159,
+                "pubmed_id": 20399871,
+                "ref_id": null,
+                "author": "San Mauro",
+                "title": "A multilocus timescale for the origin of extant amphibians.",
+                "year": 2010,
+                "time": 322.37,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1588,
+                "pubmed_id": 20045326,
+                "ref_id": null,
+                "author": "Roelants",
+                "title": "Identical skin toxins by convergent molecular adaptation in frogs.",
+                "year": 2010,
+                "time": 320.69,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1246,
+                "pubmed_id": 20465814,
+                "ref_id": null,
+                "author": "Okajima",
+                "title": "Mitochondrial genomes of acrodont lizards: timing of gene rearrangements and phylogenetic and biogeographic implications.",
+                "year": 2010,
+                "time": 328.39,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1245,
+                "pubmed_id": 18598742,
+                "ref_id": null,
+                "author": "Okajima",
+                "title": "Mitogenomic perspectives into iguanid phylogeny and biogeography: Gondwanan vicariance for the origin of Madagascan oplurines.",
+                "year": 2009,
+                "time": 321.37,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 897,
+                "pubmed_id": 19805098,
+                "ref_id": null,
+                "author": "Phillips",
+                "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+                "year": 2009,
+                "time": 316,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 324.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 320.33,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4465,
+                "pubmed_id": 17997052,
+                "ref_id": null,
+                "author": "Igawa",
+                "title": "Complete mitochondrial genomes of three neobatrachian anurans: a case study of divergence time estimation using different data and calibration settings.",
+                "year": 2008,
+                "time": 312,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1624,
+                "pubmed_id": 18670139,
+                "ref_id": null,
+                "author": "Amer",
+                "title": "Timing of a mtDNA gene rearrangement and intercontinental dispersal of varanid lizards.",
+                "year": 2008,
+                "time": 318,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 744,
+                "pubmed_id": 18077422,
+                "ref_id": null,
+                "author": "Vieites",
+                "title": "Rapid diversification and dispersal during periods of global warming by plethodontid salamanders.",
+                "year": 2007,
+                "time": 328,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2086,
+                "pubmed_id": 17118581,
+                "ref_id": null,
+                "author": "Kumazawa",
+                "title": "Mitochondrial genomes from major lizard families suggest their phylogenetic relationships and ancient radiations.",
+                "year": 2007,
+                "time": 315.39,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 76,
+                "pubmed_id": 16774978,
+                "ref_id": null,
+                "author": "Pereira",
+                "title": "A mitogenomic timescale for birds detects variable phylogenetic rates of molecular evolution and refutes the standard molecular clock.",
+                "year": 2006,
+                "time": 323.6,
+                "tree_count": 19
+            },
+            {
+                "citation_num": 160,
+                "pubmed_id": 16049193,
+                "ref_id": null,
+                "author": "Blair",
+                "title": "Molecular phylogeny and divergence times of deuterostome animals.",
+                "year": 2005,
+                "time": 326,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 37,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=28377&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9258&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{323.6,328,322.37,315.87,324.5,316,312,319,317.9048,320.3349,312.2325,323.045,317.379,320.6897,318.9,329.1084,174.08,315.7856,321.373,328.392,318,315.38949,312,310,308.47,314,334.719,324.7,319.3203,318.538,322.69369,311.73605,318,318,332.9,319.09,318.00745,203.53,326}",
+        "precomputed_age": 318.8248776320549,
+        "precomputed_ci_low": 316.68717845111286,
+        "precomputed_ci_high": 320.96257681299693,
+        "adjusted_age": 318.82488
+    },
+    "version": 20260820
+}

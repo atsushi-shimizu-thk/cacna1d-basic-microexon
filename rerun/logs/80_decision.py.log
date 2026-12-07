@@ -1,0 +1,22 @@
+  coding A main model on the time tree: ER (AICc ER=28.297 ARD=29.392)
+  Teleostei     A set={K}      ML(time)=K     P=1.0000 ML(unit)=K     P=1.0000 -> agree
+  Sarcopterygii A set={K}      ML(time)=K     P=1.0000 ML(unit)=K     P=1.0000 -> agree
+  Tetrapoda     A set={K}      ML(time)=K     P=0.9999 ML(unit)=K     P=1.0000 -> agree
+  Amniota       A set={K}      ML(time)=K     P=0.9987 ML(unit)=K     P=0.9995 -> agree
+  Mammalia      A set={K}      ML(time)=K     P=0.7739 ML(unit)=K     P=0.9791 -> agree
+  Theria        A set={notK}   ML(time)=notK  P=0.9327 ML(unit)=notK  P=0.9791 -> agree
+  Marsupialia   A set={notK}   ML(time)=notK  P=0.9997 ML(unit)=notK  P=0.9996 -> agree
+  Placentalia   A set={notK}   ML(time)=notK  P=1.0000 ML(unit)=notK  P=0.9995 -> agree
+  Cetacea       A set={notK}   ML(time)=notK  P=1.0000 ML(unit)=notK  P=1.0000 -> agree
+  Delphinidae   A set={K}      ML(time)=K     P=0.9999 ML(unit)=K     P=0.9795 -> agree
+  Teleostei     B set={+2}     ML(time)=+2    P=0.9507 ML(unit)=+2    P=0.9741 -> agree
+  Sarcopterygii B set={+2}     ML(time)=+2    P=0.7897 ML(unit)=+2    P=0.8346 -> agree
+  Tetrapoda     B set={+2}     ML(time)=+2    P=0.7607 ML(unit)=+2    P=0.8625 -> agree
+  Amniota       B set={+2}     ML(time)=+2    P=0.7243 ML(unit)=+2    P=0.8001 -> agree
+  Mammalia      B set={+1,+2}  ML(time)=+1    P=0.6247 ML(unit)=+1    P=0.6160 -> ambiguous
+  Theria        B set={0}      ML(time)=0     P=0.7493 ML(unit)=0     P=0.8563 -> agree
+  Marsupialia   B set={0}      ML(time)=0     P=0.9537 ML(unit)=0     P=0.9733 -> agree
+  Placentalia   B set={0}      ML(time)=0     P=0.9992 ML(unit)=0     P=0.9806 -> agree
+  Cetacea       B set={0}      ML(time)=0     P=1.0000 ML(unit)=0     P=0.9965 -> agree
+  Delphinidae   B set={+1}     ML(time)=+1    P=0.9997 ML(unit)=+1    P=0.9055 -> agree
+GUARD_SUMMARY stage=80_decision run=20 skip=0 fail=0 na=0 total=20 agree=19 ambiguous=1 disagree=0 no_time_tree=0 mainA=ER

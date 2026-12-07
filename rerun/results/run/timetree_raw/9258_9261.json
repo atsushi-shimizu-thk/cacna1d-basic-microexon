@@ -1,0 +1,417 @@
+{
+    "taxon_a": "platypus",
+    "taxon_b": "Australian echidna",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 691,
+            "pubmed_id": null,
+            "ref_id": "Clemens1989a",
+            "author": "Clemens",
+            "title": "Biogeography and Phylogeny of the Metatheria",
+            "year": 1989,
+            "time": 54,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 698,
+            "pubmed_id": null,
+            "ref_id": "Hope1990a",
+            "author": "Hope",
+            "title": "Globin Macromolecular Sequences in Marsupials and Monotremes",
+            "year": 1990,
+            "time": 51,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 630,
+            "pubmed_id": 8269934,
+            "ref_id": null,
+            "author": "Retief",
+            "title": "Evolution of the monotremes. The sequences of the protamine P1 genes of platypus and echidna.",
+            "year": 1993,
+            "time": 22,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 696,
+            "pubmed_id": null,
+            "ref_id": "Gemmell1994a",
+            "author": "Gemmell",
+            "title": "Phylogenetic Relationships Within the Class Mammalia: A Study Using Mitochondrial 12S RNA Sequences",
+            "year": 1994,
+            "time": 27.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 631,
+            "pubmed_id": 9732458,
+            "ref_id": null,
+            "author": "Cao",
+            "title": "Conflict among individual mitochondrial proteins in resolving the phylogeny of eutherian orders.",
+            "year": 1998,
+            "time": 32.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 395,
+            "pubmed_id": 11734900,
+            "ref_id": null,
+            "author": "Janke",
+            "title": "Phylogenetic analysis of 18S rRNA and the mitochondrial genomes of the wombat, Vombatus ursinus, and the spiny anteater, Tachyglossus aculeatus: increased support for the Marsupionta hypothesis.",
+            "year": 2002,
+            "time": 34,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 634,
+            "pubmed_id": 14667846,
+            "ref_id": null,
+            "author": "Belov",
+            "title": "Immunoglobulin genetics of Ornithorhynchus anatinus (platypus) and Tachyglossus aculeatus (short-beaked echidna).",
+            "year": 2003,
+            "time": 21,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 653,
+            "pubmed_id": 17654361,
+            "ref_id": null,
+            "author": "Hugall",
+            "title": "Calibration choice, rate smoothing, and the pattern of tetrapod diversification according to the long nuclear gene RAG-1.",
+            "year": 2007,
+            "time": 37,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 649,
+            "pubmed_id": 17392779,
+            "ref_id": null,
+            "author": "Bininda-Emonds",
+            "title": "The delayed rise of present-day mammals.",
+            "year": 2007,
+            "time": 63.6,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 662,
+            "pubmed_id": 18216270,
+            "ref_id": null,
+            "author": "Rowe",
+            "title": "The oldest platypus and its bearing on divergence timing of the platypus and echidna clades.",
+            "year": 2008,
+            "time": 77.37,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 45.42,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2440,
+            "pubmed_id": 19392714,
+            "ref_id": null,
+            "author": "Fritz",
+            "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+            "year": 2009,
+            "time": 63.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 49.1,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 897,
+            "pubmed_id": 19805098,
+            "ref_id": null,
+            "author": "Phillips",
+            "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+            "year": 2009,
+            "time": 32,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1247,
+            "pubmed_id": 20525629,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+            "year": 2010,
+            "time": 52.21,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 46.73,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2420,
+            "pubmed_id": 22628470,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+            "year": 2012,
+            "time": 56.42,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 66.54,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 13.53,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 9258,
+    "taxon_b_id": 9261,
+    "scientific_name_a": "Ornithorhynchus anatinus",
+    "scientific_name_b": "Tachyglossus aculeatus",
+    "common_name_a": "platypus",
+    "common_name_b": "Australian echidna",
+    "sum_simple_mol_time": 47.07980090000228,
+    "sum_median_time": 49.1,
+    "ncbi_crown": {
+        "scientific_name": "Monotremata",
+        "taxon_id": 9255,
+        "precomputed_age": 47.07980090000228,
+        "adjusted_age": 47.0798,
+        "precomputed_ci_low": 38.414801408683246,
+        "precomputed_ci_high": 55.74480039132132,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 13.53,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 66.54,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 56.42,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 46.73,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1247,
+                "pubmed_id": 20525629,
+                "ref_id": null,
+                "author": "Pyron",
+                "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+                "year": 2010,
+                "time": 52.21,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 45.42,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2440,
+                "pubmed_id": 19392714,
+                "ref_id": null,
+                "author": "Fritz",
+                "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+                "year": 2009,
+                "time": 63.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 49.1,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 897,
+                "pubmed_id": 19805098,
+                "ref_id": null,
+                "author": "Phillips",
+                "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+                "year": 2009,
+                "time": 32,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 662,
+                "pubmed_id": 18216270,
+                "ref_id": null,
+                "author": "Rowe",
+                "title": "The oldest platypus and its bearing on divergence timing of the platypus and echidna clades.",
+                "year": 2008,
+                "time": 77.37,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 653,
+                "pubmed_id": 17654361,
+                "ref_id": null,
+                "author": "Hugall",
+                "title": "Calibration choice, rate smoothing, and the pattern of tetrapod diversification according to the long nuclear gene RAG-1.",
+                "year": 2007,
+                "time": 37,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 649,
+                "pubmed_id": 17392779,
+                "ref_id": null,
+                "author": "Bininda-Emonds",
+                "title": "The delayed rise of present-day mammals.",
+                "year": 2007,
+                "time": 63.6,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 634,
+                "pubmed_id": 14667846,
+                "ref_id": null,
+                "author": "Belov",
+                "title": "Immunoglobulin genetics of Ornithorhynchus anatinus (platypus) and Tachyglossus aculeatus (short-beaked echidna).",
+                "year": 2003,
+                "time": 21,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 395,
+                "pubmed_id": 11734900,
+                "ref_id": null,
+                "author": "Janke",
+                "title": "Phylogenetic analysis of 18S rRNA and the mitochondrial genomes of the wombat, Vombatus ursinus, and the spiny anteater, Tachyglossus aculeatus: increased support for the Marsupionta hypothesis.",
+                "year": 2002,
+                "time": 34,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 631,
+                "pubmed_id": 9732458,
+                "ref_id": null,
+                "author": "Cao",
+                "title": "Conflict among individual mitochondrial proteins in resolving the phylogeny of eutherian orders.",
+                "year": 1998,
+                "time": 32.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 696,
+                "pubmed_id": null,
+                "ref_id": "Gemmell1994a",
+                "author": "Gemmell",
+                "title": "Phylogenetic Relationships Within the Class Mammalia: A Study Using Mitochondrial 12S RNA Sequences",
+                "year": 1994,
+                "time": 27.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 630,
+                "pubmed_id": 8269934,
+                "ref_id": null,
+                "author": "Retief",
+                "title": "Evolution of the monotremes. The sequences of the protamine P1 genes of platypus and echidna.",
+                "year": 1993,
+                "time": 22,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 698,
+                "pubmed_id": null,
+                "ref_id": "Hope1990a",
+                "author": "Hope",
+                "title": "Globin Macromolecular Sequences in Marsupials and Monotremes",
+                "year": 1990,
+                "time": 51,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 691,
+                "pubmed_id": null,
+                "ref_id": "Clemens1989a",
+                "author": "Clemens",
+                "title": "Biogeography and Phylogeny of the Metatheria",
+                "year": 1989,
+                "time": 54,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 19,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9258&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9261&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{63.6,49.1,32,52.2126,46.7284,45.4181,56.4235,63.6,66.54,13.53279,34,22,32.5,21,37,63.7,79.5,88.9,54,27.5,51}",
+        "precomputed_age": 47.07980090000228,
+        "precomputed_ci_low": 38.414801408683246,
+        "precomputed_ci_high": 55.74480039132132,
+        "adjusted_age": 47.0798
+    },
+    "version": 20260820
+}

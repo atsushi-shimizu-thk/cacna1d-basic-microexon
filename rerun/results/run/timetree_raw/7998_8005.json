@@ -1,0 +1,437 @@
+{
+    "taxon_a": "channel catfish",
+    "taxon_b": "electric eel",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 334,
+            "pubmed_id": 16476526,
+            "ref_id": null,
+            "author": "Peng",
+            "title": "Mitochondrial molecular clocks and the origin of the major Otocephalan clades (Pisces: Teleostei): A new insight.",
+            "year": 2006,
+            "time": 197,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2157,
+            "pubmed_id": 19664233,
+            "ref_id": null,
+            "author": "Santini",
+            "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+            "year": 2009,
+            "time": 108.14,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 107.14,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1516,
+            "pubmed_id": 21104148,
+            "ref_id": null,
+            "author": "Wang",
+            "title": "The complete mitochondrial genome of the Chinese longsnout catfish Leiocassis longirostris (Siluriformes: Bagridae) and a time-calibrated phylogeny of ostariophysan fishes.",
+            "year": 2011,
+            "time": 100.35,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1421,
+            "pubmed_id": 21693066,
+            "ref_id": null,
+            "author": "Nakatani",
+            "title": "Evolutionary history of Otophysi (Teleostei), a major clade of the modern freshwater fishes: Pangaean origin and Mesozoic radiation.",
+            "year": 2011,
+            "time": 225.66,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1368,
+            "pubmed_id": null,
+            "ref_id": "Saitoh2011a",
+            "author": "Saitoh",
+            "title": "Evidence from mitochondrial genomics supports the lower Mesozoic of South Asia as the time and place of basal divergence of cypriniform fishes (Actinopterygii: Ostariophysi)",
+            "year": 2011,
+            "time": 185.36,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3141,
+            "pubmed_id": 22869754,
+            "ref_id": null,
+            "author": "Near",
+            "title": "Resolution of ray-finned fish phylogeny and timing of diversification.",
+            "year": 2012,
+            "time": 121.41,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4057,
+            "pubmed_id": 23739623,
+            "ref_id": null,
+            "author": "Rabosky",
+            "title": "Rates of speciation and morphological evolution are correlated across the largest vertebrate radiation.",
+            "year": 2013,
+            "time": 111.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3206,
+            "pubmed_id": 23653398,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "The tree of life and a new classification of bony fishes.",
+            "year": 2013,
+            "time": 148.17,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3135,
+            "pubmed_id": 23888847,
+            "ref_id": "Chen2013a",
+            "author": "Chen",
+            "title": "Evolutionary origin and early biogeography of otophysan fished (ostariophysi: teleostei)",
+            "year": 2013,
+            "time": 136.12,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3451,
+            "pubmed_id": 25103329,
+            "ref_id": null,
+            "author": "Dornburg",
+            "title": "Phylogenetic informativeness reconciles ray-finned fish molecular divergence times.",
+            "year": 2014,
+            "time": 87.96,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3574,
+            "pubmed_id": 25808114,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+            "year": 2015,
+            "time": 150,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4453,
+            "pubmed_id": 29973726,
+            "ref_id": "Rabosky2018a",
+            "author": "Rabosky",
+            "title": "An inverse latitudinal gradient in speciation rate for marine fishes",
+            "year": 2018,
+            "time": 124.41,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4425,
+            "pubmed_id": 29760103,
+            "ref_id": null,
+            "author": "Hughes",
+            "title": "Comprehensive phylogeny of ray-finned fishes (Actinopterygii) based on transcriptomic and genomic data.",
+            "year": 2018,
+            "time": 121.38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5086,
+            "pubmed_id": 34097063,
+            "ref_id": null,
+            "author": "Melo",
+            "title": "Accelerated Diversification Explains the Exceptional Species Richness of Tropical Characoid Fishes",
+            "year": 2021,
+            "time": 179.08,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4833,
+            "pubmed_id": 36595684,
+            "ref_id": null,
+            "author": "Cassemiro",
+            "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+            "year": 2023,
+            "time": 121.38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5312,
+            "pubmed_id": 38433969,
+            "ref_id": null,
+            "author": "Liu",
+            "title": "A chromosome-level genome of electric catfish (Malapterurus electricus) provided new insights into order Siluriformes evolution",
+            "year": 2023,
+            "time": 116.47,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5462,
+            "pubmed_id": 39711580,
+            "ref_id": null,
+            "author": "Tagliacollo",
+            "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+            "year": 2024,
+            "time": 121.38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5380,
+            "pubmed_id": 39136558,
+            "ref_id": null,
+            "author": "Wang",
+            "title": "Genomic Anatomy of Homozygous XX Females and YY Males Reveals Early Evolutionary Trajectory of Sex-determining Gene and Sex Chromosomes in Silurus Fishes",
+            "year": 2024,
+            "time": 119.34,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 108.14,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 7998,
+    "taxon_b_id": 8005,
+    "scientific_name_a": "Ictalurus punctatus",
+    "scientific_name_b": "Electrophorus electricus",
+    "common_name_a": "channel catfish",
+    "common_name_b": "electric eel",
+    "sum_simple_mol_time": 126.53096772845886,
+    "sum_median_time": 121.38243,
+    "ncbi_crown": {
+        "scientific_name": "Characiphysae",
+        "taxon_id": 186628,
+        "precomputed_age": 126.53096772845886,
+        "adjusted_age": 126.53097,
+        "precomputed_ci_low": 115.53596868342046,
+        "precomputed_ci_high": 137.52596677349726,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 108.14,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5462,
+                "pubmed_id": 39711580,
+                "ref_id": null,
+                "author": "Tagliacollo",
+                "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+                "year": 2024,
+                "time": 121.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5380,
+                "pubmed_id": 39136558,
+                "ref_id": null,
+                "author": "Wang",
+                "title": "Genomic Anatomy of Homozygous XX Females and YY Males Reveals Early Evolutionary Trajectory of Sex-determining Gene and Sex Chromosomes in Silurus Fishes",
+                "year": 2024,
+                "time": 119.34,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4833,
+                "pubmed_id": 36595684,
+                "ref_id": null,
+                "author": "Cassemiro",
+                "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+                "year": 2023,
+                "time": 121.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5312,
+                "pubmed_id": 38433969,
+                "ref_id": null,
+                "author": "Liu",
+                "title": "A chromosome-level genome of electric catfish (Malapterurus electricus) provided new insights into order Siluriformes evolution",
+                "year": 2023,
+                "time": 116.47,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5086,
+                "pubmed_id": 34097063,
+                "ref_id": null,
+                "author": "Melo",
+                "title": "Accelerated Diversification Explains the Exceptional Species Richness of Tropical Characoid Fishes",
+                "year": 2021,
+                "time": 179.08,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4453,
+                "pubmed_id": 29973726,
+                "ref_id": "Rabosky2018a",
+                "author": "Rabosky",
+                "title": "An inverse latitudinal gradient in speciation rate for marine fishes",
+                "year": 2018,
+                "time": 124.41,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4425,
+                "pubmed_id": 29760103,
+                "ref_id": null,
+                "author": "Hughes",
+                "title": "Comprehensive phylogeny of ray-finned fishes (Actinopterygii) based on transcriptomic and genomic data.",
+                "year": 2018,
+                "time": 121.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3574,
+                "pubmed_id": 25808114,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+                "year": 2015,
+                "time": 150,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3451,
+                "pubmed_id": 25103329,
+                "ref_id": null,
+                "author": "Dornburg",
+                "title": "Phylogenetic informativeness reconciles ray-finned fish molecular divergence times.",
+                "year": 2014,
+                "time": 87.96,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4057,
+                "pubmed_id": 23739623,
+                "ref_id": null,
+                "author": "Rabosky",
+                "title": "Rates of speciation and morphological evolution are correlated across the largest vertebrate radiation.",
+                "year": 2013,
+                "time": 111.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3206,
+                "pubmed_id": 23653398,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "The tree of life and a new classification of bony fishes.",
+                "year": 2013,
+                "time": 148.17,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3135,
+                "pubmed_id": 23888847,
+                "ref_id": "Chen2013a",
+                "author": "Chen",
+                "title": "Evolutionary origin and early biogeography of otophysan fished (ostariophysi: teleostei)",
+                "year": 2013,
+                "time": 136.12,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3141,
+                "pubmed_id": 22869754,
+                "ref_id": null,
+                "author": "Near",
+                "title": "Resolution of ray-finned fish phylogeny and timing of diversification.",
+                "year": 2012,
+                "time": 121.41,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1516,
+                "pubmed_id": 21104148,
+                "ref_id": null,
+                "author": "Wang",
+                "title": "The complete mitochondrial genome of the Chinese longsnout catfish Leiocassis longirostris (Siluriformes: Bagridae) and a time-calibrated phylogeny of ostariophysan fishes.",
+                "year": 2011,
+                "time": 100.35,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1421,
+                "pubmed_id": 21693066,
+                "ref_id": null,
+                "author": "Nakatani",
+                "title": "Evolutionary history of Otophysi (Teleostei), a major clade of the modern freshwater fishes: Pangaean origin and Mesozoic radiation.",
+                "year": 2011,
+                "time": 225.66,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1368,
+                "pubmed_id": null,
+                "ref_id": "Saitoh2011a",
+                "author": "Saitoh",
+                "title": "Evidence from mitochondrial genomics supports the lower Mesozoic of South Asia as the time and place of basal divergence of cypriniform fishes (Actinopterygii: Ostariophysi)",
+                "year": 2011,
+                "time": 185.36,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2157,
+                "pubmed_id": 19664233,
+                "ref_id": null,
+                "author": "Santini",
+                "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+                "year": 2009,
+                "time": 108.14,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 107.14,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 334,
+                "pubmed_id": 16476526,
+                "ref_id": null,
+                "author": "Peng",
+                "title": "Mitochondrial molecular clocks and the origin of the major Otocephalan clades (Pisces: Teleostei): A new insight.",
+                "year": 2006,
+                "time": 197,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 20,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=7998&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=8005&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{197,185.36,225.657,108.14176,107.13831,136.12364,148.17,111.90168,124.40791,179.07632,108.14288,100.35,121.4117,87.96148,150,121.3825,121.38236,116.47482,119.34359,121.38236}",
+        "precomputed_age": 126.53096772845886,
+        "precomputed_ci_low": 115.53596868342046,
+        "precomputed_ci_high": 137.52596677349726,
+        "adjusted_age": 126.53097
+    },
+    "version": 20260820
+}

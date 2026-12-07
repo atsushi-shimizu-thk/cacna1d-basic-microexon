@@ -1,0 +1,3 @@
+ledger_species	substitute_species	order	reason
+Balaenoptera ricei	Balaenoptera edeni	1	TimeTree 5 has no data for B. ricei (answer of 2026-11-19: "No molecular data found for this query"). Pre-specified fallback (plan v1 section 4-2): a congener. B. ricei was described from the Gulf of Mexico Bryde-type whales; choice of congener by the author.
+Balaenoptera ricei	Balaenoptera borealis	2	used only if TimeTree has no data for B. edeni x B. musculus

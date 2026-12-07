@@ -1,0 +1,8 @@
+SELFTEST mk vs exhaustive enumeration: 48 cases, 0 mismatches
+  match    time_A_ER      logLik R=-13.108768 py=-13.108768 |d|=1.6e-07 ; max |dP| at 10 nodes=4.6e-11 (Teleostei/K)
+  match    time_A_ARD     logLik R=-12.573513 py=-12.573513 |d|=1.7e-08 ; max |dP| at 10 nodes=4.5e-11 (Placentalia/notK)
+  match    time_B_ORD     logLik R=-48.993812 py=-48.993812 |d|=3.4e-07 ; max |dP| at 10 nodes=5.0e-11 (Amniota/F)
+  match    unit_A_ER      logLik R=-10.453601 py=-10.453601 |d|=4.8e-07 ; max |dP| at 10 nodes=4.4e-11 (Theria/notK)
+  match    unit_A_ARD     logLik R=-10.442979 py=-10.442979 |d|=1.4e-07 ; max |dP| at 10 nodes=4.9e-11 (Delphinidae/notK)
+  match    unit_B_ORD     logLik R=-56.317922 py=-56.317922 |d|=3.4e-08 ; max |dP| at 10 nodes=4.7e-11 (Sarcopterygii/A)
+GUARD_SUMMARY stage=75_mk_crosscheck run=6 skip=0 fail=0 na=0 total=6 tolerance=0.0001

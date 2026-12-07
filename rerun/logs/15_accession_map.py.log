@@ -1,0 +1,7 @@
+  yes  Anolis carolinensis GCF_035594765.1 contains NC_085842.1 (211 sequence lines)
+  yes  Columba livia GCF_036013475.1 contains NC_088611.1 (869 sequence lines)
+  yes  Gallus gallus GCF_016699485.2 contains NC_052543.1 (214 sequence lines)
+  NO   Gallus gallus GCF_016699485.2 does not contain NC_052584.1 -> GCF_016700215.2
+  yes  Myotis brandtii GCF_000412655.1 contains NW_005362116.1 (169750 sequence lines)
+  yes  Phoca vitulina GCF_004348235.1 contains NW_022589716.1 (5541 sequence lines)
+GUARD_SUMMARY stage=15_accession_map run=0 skip=5 fail=0 na=0 total=5 records=6 not_in_listed_assembly=1

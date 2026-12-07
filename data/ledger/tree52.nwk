@@ -13,7 +13,7 @@
         ((Sminthopsis_crassicaudata,Sarcophilus_harrisii)Dasyuromorphia,
          Vombatus_ursinus)Australidelphia)Marsupialia,
        ((Loxodonta_africana,(Choloepus_didactylus,Dasypus_novemcinctus)Xenarthra)Atlantogenata,
-        (((Homo_sapiens,(Pongo_abelii,Macaca_fascicularis)Hominidae)Primates,
+        ((((Homo_sapiens,Pongo_abelii)Hominidae,Macaca_fascicularis)Catarrhini,
           (Heterocephalus_glaber,
            (((Cricetulus_griseus,Mesocricetus_auratus)Cricetinae,Peromyscus_leucopus)Cricetidae,
             (Rattus_norvegicus,Mus_musculus)Murinae)Muroidea)Rodentia)Euarchontoglires,

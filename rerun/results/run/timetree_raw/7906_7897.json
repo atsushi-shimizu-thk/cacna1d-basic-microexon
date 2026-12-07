@@ -1,0 +1,777 @@
+{
+    "taxon_a": "sterlet",
+    "taxon_b": "coelacanth",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 113,
+            "pubmed_id": 15494441,
+            "ref_id": null,
+            "author": "Douzery",
+            "title": "The timing of eukaryotic evolution: does a relaxed molecular clock reconcile proteins and fossils?",
+            "year": 2004,
+            "time": 368,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 94,
+            "pubmed_id": 15762985,
+            "ref_id": null,
+            "author": "Blair",
+            "title": "Evolutionary sequence analysis of complete eukaryote genomes.",
+            "year": 2005,
+            "time": 459.25,
+            "tree_count": 4
+        },
+        {
+            "citation_num": 160,
+            "pubmed_id": 16049193,
+            "ref_id": null,
+            "author": "Blair",
+            "title": "Molecular phylogeny and divergence times of deuterostome animals.",
+            "year": 2005,
+            "time": 476,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 642,
+            "pubmed_id": 15777665,
+            "ref_id": null,
+            "author": "Inoue",
+            "title": "The mitochondrial genome of Indonesian coelacanth Latimeria menadoensis (Sarcopterygii: Coelacanthiformes) and divergence time estimation between the two coelacanths.",
+            "year": 2005,
+            "time": 438,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1294,
+            "pubmed_id": 18651942,
+            "ref_id": null,
+            "author": "Azuma",
+            "title": "Mitogenomic evaluation of the historical biogeography of cichlids toward reliable dating of teleostean divergences.",
+            "year": 2008,
+            "time": 429,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2157,
+            "pubmed_id": 19664233,
+            "ref_id": null,
+            "author": "Santini",
+            "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+            "year": 2009,
+            "time": 423.25,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 454.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 427.85,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2319,
+            "pubmed_id": 19444960,
+            "ref_id": null,
+            "author": "Inoue",
+            "title": "The historical biogeography of the freshwater knifefishes using mitogenomic approaches: a mesozoic origin of the Asian notopterids (Actinopterygii: Osteoglossomorpha).",
+            "year": 2009,
+            "time": 440,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1237,
+            "pubmed_id": 19586967,
+            "ref_id": null,
+            "author": "Setiamarga",
+            "title": "Divergence time of the two regional medaka populations in Japan as a new time scale for comparative genomics of vertebrates.",
+            "year": 2009,
+            "time": 460.84,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1935,
+            "pubmed_id": null,
+            "ref_id": "Sudarto2010a",
+            "author": "Sudarto",
+            "title": "Mitochondrial genomic divergence in coelacanths (Latimeria): slow rate of evolution or recent speciation?",
+            "year": 2010,
+            "time": 422,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1588,
+            "pubmed_id": 20045326,
+            "ref_id": null,
+            "author": "Roelants",
+            "title": "Identical skin toxins by convergent molecular adaptation in frogs.",
+            "year": 2010,
+            "time": 432.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1247,
+            "pubmed_id": 20525629,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+            "year": 2010,
+            "time": 467.17,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2100,
+            "pubmed_id": 20551041,
+            "ref_id": null,
+            "author": "Inoue",
+            "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+            "year": 2010,
+            "time": 419,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1942,
+            "pubmed_id": null,
+            "ref_id": "Berbee2010a",
+            "author": "Berbee",
+            "title": "Dating the molecular clock in fungi  how close are we?",
+            "year": 2010,
+            "time": 347.78,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 420.37,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1421,
+            "pubmed_id": 21693066,
+            "ref_id": null,
+            "author": "Nakatani",
+            "title": "Evolutionary history of Otophysi (Teleostei), a major clade of the modern freshwater fishes: Pangaean origin and Mesozoic radiation.",
+            "year": 2011,
+            "time": 444.17,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1368,
+            "pubmed_id": null,
+            "ref_id": "Saitoh2011a",
+            "author": "Saitoh",
+            "title": "Evidence from mitochondrial genomics supports the lower Mesozoic of South Asia as the time and place of basal divergence of cypriniform fishes (Actinopterygii: Ostariophysi)",
+            "year": 2011,
+            "time": 435.56,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2412,
+            "pubmed_id": 22720083,
+            "ref_id": null,
+            "author": "Shen",
+            "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+            "year": 2012,
+            "time": 420,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1519,
+            "pubmed_id": 21849321,
+            "ref_id": null,
+            "author": "Johnson",
+            "title": "A 'living fossil' eel (Anguilliformes: Protanguillidae, fam. nov.) from an undersea cave in Palau.",
+            "year": 2012,
+            "time": 424.47,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2414,
+            "pubmed_id": 22431616,
+            "ref_id": null,
+            "author": "Crottini",
+            "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+            "year": 2012,
+            "time": 469.44,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2809,
+            "pubmed_id": 22558409,
+            "ref_id": null,
+            "author": "Chen",
+            "title": "Basal jawed vertebrate phylogenomics using transcriptomic data from Solexa sequencing.",
+            "year": 2012,
+            "time": 424.24,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4628,
+            "pubmed_id": null,
+            "ref_id": "Liu2012a",
+            "author": "Liu",
+            "title": "Bioinformatics Analysis of Melanocortin-1 Receptor Gene for Silver Fox and Other Species",
+            "year": 2012,
+            "time": 250.01,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3206,
+            "pubmed_id": 23653398,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "The tree of life and a new classification of bony fishes.",
+            "year": 2013,
+            "time": 426.76,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2823,
+            "pubmed_id": 12396585,
+            "ref_id": null,
+            "author": "Aris-Brosou",
+            "title": "Effects of models of rate evolution on estimation of divergence dates with special reference to the metazoan 18S ribosomal RNA phylogeny.",
+            "year": 2013,
+            "time": 435,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3447,
+            "pubmed_id": 25077480,
+            "ref_id": null,
+            "author": "Wei",
+            "title": "A mitogenomic perspective on the phylogenetic position of the Hapalogenys genus (Acanthopterygii: Perciformes) and the evolutionary origin of Perciformes.",
+            "year": 2014,
+            "time": 443.01,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3264,
+            "pubmed_id": 26603774,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Uncertainty in the Timing of Origin of Animals and the Limits of Precision in Molecular Timescales.",
+            "year": 2015,
+            "time": 432.35,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3574,
+            "pubmed_id": 25808114,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+            "year": 2015,
+            "time": 424.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 418.32,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4425,
+            "pubmed_id": 29760103,
+            "ref_id": null,
+            "author": "Hughes",
+            "title": "Comprehensive phylogeny of ray-finned fishes (Actinopterygii) based on transcriptomic and genomic data.",
+            "year": 2018,
+            "time": 440.18,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 390.43,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5675,
+            "pubmed_id": null,
+            "ref_id": "Medeiros2021b",
+            "author": "Medeiros",
+            "title": "Centenary shipwrecks reveal the limits of artificial habitats in protecting regional reef fish diversity",
+            "year": 2021,
+            "time": 424.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4880,
+            "pubmed_id": 33887481,
+            "ref_id": null,
+            "author": "Tims",
+            "title": "A fossil-calibrated time-tree of all Australian freshwater fishes",
+            "year": 2021,
+            "time": 420.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4833,
+            "pubmed_id": 36595684,
+            "ref_id": null,
+            "author": "Cassemiro",
+            "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+            "year": 2023,
+            "time": 440.18,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5462,
+            "pubmed_id": 39711580,
+            "ref_id": null,
+            "author": "Tagliacollo",
+            "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+            "year": 2024,
+            "time": 440.18,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5332,
+            "pubmed_id": 38621828,
+            "ref_id": null,
+            "author": "Plessy",
+            "title": "Extreme genome scrambling in marine planktonic Oikopleura dioica cryptic species",
+            "year": 2024,
+            "time": 487.03,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 435,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 7906,
+    "taxon_b_id": 7897,
+    "scientific_name_a": "Acipenser ruthenus",
+    "scientific_name_b": "Latimeria chalumnae",
+    "common_name_a": "sterlet",
+    "common_name_b": "coelacanth",
+    "sum_simple_mol_time": 435.12562641043445,
+    "sum_median_time": 433.84794999999997,
+    "ncbi_crown": {
+        "scientific_name": "Euteleostomi",
+        "taxon_id": 117571,
+        "precomputed_age": 435.12562641043445,
+        "adjusted_age": 435.12563,
+        "precomputed_ci_low": 428.1353989674493,
+        "precomputed_ci_high": 442.1158538534196,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 435,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5462,
+                "pubmed_id": 39711580,
+                "ref_id": null,
+                "author": "Tagliacollo",
+                "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+                "year": 2024,
+                "time": 440.18,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5332,
+                "pubmed_id": 38621828,
+                "ref_id": null,
+                "author": "Plessy",
+                "title": "Extreme genome scrambling in marine planktonic Oikopleura dioica cryptic species",
+                "year": 2024,
+                "time": 487.03,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4833,
+                "pubmed_id": 36595684,
+                "ref_id": null,
+                "author": "Cassemiro",
+                "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+                "year": 2023,
+                "time": 440.18,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5675,
+                "pubmed_id": null,
+                "ref_id": "Medeiros2021b",
+                "author": "Medeiros",
+                "title": "Centenary shipwrecks reveal the limits of artificial habitats in protecting regional reef fish diversity",
+                "year": 2021,
+                "time": 424.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4880,
+                "pubmed_id": 33887481,
+                "ref_id": null,
+                "author": "Tims",
+                "title": "A fossil-calibrated time-tree of all Australian freshwater fishes",
+                "year": 2021,
+                "time": 420.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 418.32,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4425,
+                "pubmed_id": 29760103,
+                "ref_id": null,
+                "author": "Hughes",
+                "title": "Comprehensive phylogeny of ray-finned fishes (Actinopterygii) based on transcriptomic and genomic data.",
+                "year": 2018,
+                "time": 440.18,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 390.43,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3264,
+                "pubmed_id": 26603774,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Uncertainty in the Timing of Origin of Animals and the Limits of Precision in Molecular Timescales.",
+                "year": 2015,
+                "time": 432.35,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3574,
+                "pubmed_id": 25808114,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+                "year": 2015,
+                "time": 424.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3447,
+                "pubmed_id": 25077480,
+                "ref_id": null,
+                "author": "Wei",
+                "title": "A mitogenomic perspective on the phylogenetic position of the Hapalogenys genus (Acanthopterygii: Perciformes) and the evolutionary origin of Perciformes.",
+                "year": 2014,
+                "time": 443.01,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3206,
+                "pubmed_id": 23653398,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "The tree of life and a new classification of bony fishes.",
+                "year": 2013,
+                "time": 426.76,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2823,
+                "pubmed_id": 12396585,
+                "ref_id": null,
+                "author": "Aris-Brosou",
+                "title": "Effects of models of rate evolution on estimation of divergence dates with special reference to the metazoan 18S ribosomal RNA phylogeny.",
+                "year": 2013,
+                "time": 435,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2412,
+                "pubmed_id": 22720083,
+                "ref_id": null,
+                "author": "Shen",
+                "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+                "year": 2012,
+                "time": 420,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1519,
+                "pubmed_id": 21849321,
+                "ref_id": null,
+                "author": "Johnson",
+                "title": "A 'living fossil' eel (Anguilliformes: Protanguillidae, fam. nov.) from an undersea cave in Palau.",
+                "year": 2012,
+                "time": 424.47,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2414,
+                "pubmed_id": 22431616,
+                "ref_id": null,
+                "author": "Crottini",
+                "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+                "year": 2012,
+                "time": 469.44,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2809,
+                "pubmed_id": 22558409,
+                "ref_id": null,
+                "author": "Chen",
+                "title": "Basal jawed vertebrate phylogenomics using transcriptomic data from Solexa sequencing.",
+                "year": 2012,
+                "time": 424.24,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4628,
+                "pubmed_id": null,
+                "ref_id": "Liu2012a",
+                "author": "Liu",
+                "title": "Bioinformatics Analysis of Melanocortin-1 Receptor Gene for Silver Fox and Other Species",
+                "year": 2012,
+                "time": 250.01,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 420.37,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1421,
+                "pubmed_id": 21693066,
+                "ref_id": null,
+                "author": "Nakatani",
+                "title": "Evolutionary history of Otophysi (Teleostei), a major clade of the modern freshwater fishes: Pangaean origin and Mesozoic radiation.",
+                "year": 2011,
+                "time": 444.17,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1368,
+                "pubmed_id": null,
+                "ref_id": "Saitoh2011a",
+                "author": "Saitoh",
+                "title": "Evidence from mitochondrial genomics supports the lower Mesozoic of South Asia as the time and place of basal divergence of cypriniform fishes (Actinopterygii: Ostariophysi)",
+                "year": 2011,
+                "time": 435.56,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1935,
+                "pubmed_id": null,
+                "ref_id": "Sudarto2010a",
+                "author": "Sudarto",
+                "title": "Mitochondrial genomic divergence in coelacanths (Latimeria): slow rate of evolution or recent speciation?",
+                "year": 2010,
+                "time": 422,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1588,
+                "pubmed_id": 20045326,
+                "ref_id": null,
+                "author": "Roelants",
+                "title": "Identical skin toxins by convergent molecular adaptation in frogs.",
+                "year": 2010,
+                "time": 432.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1247,
+                "pubmed_id": 20525629,
+                "ref_id": null,
+                "author": "Pyron",
+                "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+                "year": 2010,
+                "time": 467.17,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2100,
+                "pubmed_id": 20551041,
+                "ref_id": null,
+                "author": "Inoue",
+                "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+                "year": 2010,
+                "time": 419,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1942,
+                "pubmed_id": null,
+                "ref_id": "Berbee2010a",
+                "author": "Berbee",
+                "title": "Dating the molecular clock in fungi  how close are we?",
+                "year": 2010,
+                "time": 347.78,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2157,
+                "pubmed_id": 19664233,
+                "ref_id": null,
+                "author": "Santini",
+                "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+                "year": 2009,
+                "time": 423.25,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 454.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 427.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2319,
+                "pubmed_id": 19444960,
+                "ref_id": null,
+                "author": "Inoue",
+                "title": "The historical biogeography of the freshwater knifefishes using mitogenomic approaches: a mesozoic origin of the Asian notopterids (Actinopterygii: Osteoglossomorpha).",
+                "year": 2009,
+                "time": 440,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1237,
+                "pubmed_id": 19586967,
+                "ref_id": null,
+                "author": "Setiamarga",
+                "title": "Divergence time of the two regional medaka populations in Japan as a new time scale for comparative genomics of vertebrates.",
+                "year": 2009,
+                "time": 460.84,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1294,
+                "pubmed_id": 18651942,
+                "ref_id": null,
+                "author": "Azuma",
+                "title": "Mitogenomic evaluation of the historical biogeography of cichlids toward reliable dating of teleostean divergences.",
+                "year": 2008,
+                "time": 429,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 94,
+                "pubmed_id": 15762985,
+                "ref_id": null,
+                "author": "Blair",
+                "title": "Evolutionary sequence analysis of complete eukaryote genomes.",
+                "year": 2005,
+                "time": 459.25,
+                "tree_count": 4
+            },
+            {
+                "citation_num": 160,
+                "pubmed_id": 16049193,
+                "ref_id": null,
+                "author": "Blair",
+                "title": "Molecular phylogeny and divergence times of deuterostome animals.",
+                "year": 2005,
+                "time": 476,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 642,
+                "pubmed_id": 15777665,
+                "ref_id": null,
+                "author": "Inoue",
+                "title": "The mitochondrial genome of Indonesian coelacanth Latimeria menadoensis (Sarcopterygii: Coelacanthiformes) and divergence time estimation between the two coelacanths.",
+                "year": 2005,
+                "time": 438,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 113,
+                "pubmed_id": 15494441,
+                "ref_id": null,
+                "author": "Douzery",
+                "title": "The timing of eukaryotic evolution: does a relaxed molecular clock reconcile proteins and fossils?",
+                "year": 2004,
+                "time": 368,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 37,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=7906&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=7897&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{368,476,454.6,444.171,424.8,426.76,435,440.1831,423.2502,427.845,440.18294,440.18294,435.563,420,420.70317,390.4297,438,460.844,429,440,422,419,443.01,420.3665,347.78,469.4445,432.35,418.323,250.01,487.03396,424.8,467.165,435,424.2399055,432.6959,458,460,460,459,424.468}",
+        "precomputed_age": 435.12562641043445,
+        "precomputed_ci_low": 428.1353989674493,
+        "precomputed_ci_high": 442.1158538534196,
+        "adjusted_age": 435.12563
+    },
+    "version": 20260820
+}

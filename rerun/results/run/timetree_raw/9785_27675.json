@@ -1,0 +1,437 @@
+{
+    "taxon_a": "African savanna elephant",
+    "taxon_b": "southern two-toed sloth",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 38,
+            "pubmed_id": 12878465,
+            "ref_id": null,
+            "author": "Douady",
+            "title": "Molecular estimation of eulipotyphlan divergence times and the evolution of \"Insectivora\".",
+            "year": 2003,
+            "time": 97,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 644,
+            "pubmed_id": 16683862,
+            "ref_id": null,
+            "author": "Drummond",
+            "title": "Relaxed phylogenetics and dating with confidence.",
+            "year": 2006,
+            "time": 84,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 828,
+            "pubmed_id": 16751257,
+            "ref_id": null,
+            "author": "Kullberg",
+            "title": "Housekeeping genes for phylogenetic analysis of eutherian relationships.",
+            "year": 2006,
+            "time": 80,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2337,
+            "pubmed_id": 17630282,
+            "ref_id": null,
+            "author": "Hallstr\u00f6m",
+            "title": "Phylogenomic data analyses provide evidence that Xenarthra and Afrotheria are sister groups.",
+            "year": 2007,
+            "time": 97.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 648,
+            "pubmed_id": 17322288,
+            "ref_id": null,
+            "author": "Murphy",
+            "title": "Using genomic data to unravel the root of the placental mammal phylogeny.",
+            "year": 2007,
+            "time": 103.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1629,
+            "pubmed_id": 18505555,
+            "ref_id": null,
+            "author": "Hallstr\u00f6m",
+            "title": "Resolution among major placental mammal interordinal relationships with genome data imply that speciation influenced their earliest radiations.",
+            "year": 2008,
+            "time": 97.85,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 96.64,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 103.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 97,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2420,
+            "pubmed_id": 22628470,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+            "year": 2012,
+            "time": 87.11,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2973,
+            "pubmed_id": 22896648,
+            "ref_id": null,
+            "author": "Soria-Carrasco",
+            "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+            "year": 2012,
+            "time": 95.55,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4335,
+            "pubmed_id": 27103169,
+            "ref_id": "Everson2016a",
+            "author": "Everson",
+            "title": "Multiple loci and complete taxonomic sampling resolve the phylogeny and biogeographic history of tenrecs (Mammalia: Tenrecidae) and reveal higher speciation rates in Madagascar\u2019s humid forests",
+            "year": 2016,
+            "time": 79.33,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5021,
+            "pubmed_id": 26906483,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "The phylogenetic affinities of the extinct glyptodonts",
+            "year": 2016,
+            "time": 105.03,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 78.78,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4450,
+            "pubmed_id": null,
+            "ref_id": "Laurin2018a",
+            "author": "Laurin",
+            "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+            "year": 2022,
+            "time": 83.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 80.05,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 9785,
+    "taxon_b_id": 27675,
+    "scientific_name_a": "Loxodonta africana",
+    "scientific_name_b": "Choloepus didactylus",
+    "common_name_a": "African savanna elephant",
+    "common_name_b": "southern two-toed sloth",
+    "sum_simple_mol_time": 90.59373042112512,
+    "sum_median_time": 95.5533,
+    "ncbi_crown": {
+        "scientific_name": "Eutheria",
+        "taxon_id": 9347,
+        "precomputed_age": 96.97232292468553,
+        "adjusted_age": 96.97232,
+        "precomputed_ci_low": 92.48266675326553,
+        "precomputed_ci_high": 101.46197909610552,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 84.78,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 80.29,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4450,
+                "pubmed_id": null,
+                "ref_id": "Laurin2018a",
+                "author": "Laurin",
+                "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+                "year": 2022,
+                "time": 86.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 121.86,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3010,
+                "pubmed_id": 23533597,
+                "ref_id": null,
+                "author": "Soares",
+                "title": "Evaluating purifying selection in the mitochondrial DNA of various mammalian species.",
+                "year": 2013,
+                "time": 94.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 89.15,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2412,
+                "pubmed_id": 22720083,
+                "ref_id": null,
+                "author": "Shen",
+                "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+                "year": 2012,
+                "time": 93.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2973,
+                "pubmed_id": 22896648,
+                "ref_id": null,
+                "author": "Soria-Carrasco",
+                "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+                "year": 2012,
+                "time": 98.71,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1410,
+                "pubmed_id": 21680872,
+                "ref_id": null,
+                "author": "Shen",
+                "title": "Multiple genome alignments facilitate development of NPCL markers: a case study of tetrapod phylogeny focusing on the position of turtles.",
+                "year": 2011,
+                "time": 81.42,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 99.31,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 897,
+                "pubmed_id": 19805098,
+                "ref_id": null,
+                "author": "Phillips",
+                "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+                "year": 2009,
+                "time": 95.2,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 104.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 104.94,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1629,
+                "pubmed_id": 18505555,
+                "ref_id": null,
+                "author": "Hallstr\u00f6m",
+                "title": "Resolution among major placental mammal interordinal relationships with genome data imply that speciation influenced their earliest radiations.",
+                "year": 2008,
+                "time": 99.93,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1621,
+                "pubmed_id": 18590805,
+                "ref_id": null,
+                "author": "Arnason",
+                "title": "Mitogenomic relationships of placental mammals and molecular estimates of their divergences.",
+                "year": 2008,
+                "time": 102,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2337,
+                "pubmed_id": 17630282,
+                "ref_id": null,
+                "author": "Hallstr\u00f6m",
+                "title": "Phylogenomic data analyses provide evidence that Xenarthra and Afrotheria are sister groups.",
+                "year": 2007,
+                "time": 98.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 648,
+                "pubmed_id": 17322288,
+                "ref_id": null,
+                "author": "Murphy",
+                "title": "Using genomic data to unravel the root of the placental mammal phylogeny.",
+                "year": 2007,
+                "time": 104.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 644,
+                "pubmed_id": 16683862,
+                "ref_id": null,
+                "author": "Drummond",
+                "title": "Relaxed phylogenetics and dating with confidence.",
+                "year": 2006,
+                "time": 91,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 50,
+                "pubmed_id": 15008417,
+                "ref_id": null,
+                "author": "Douzery",
+                "title": "Local molecular clocks in three nuclear genes: divergence times for rodents and other mammals and incompatibility among fossil calibrations.",
+                "year": 2003,
+                "time": 78.5,
+                "tree_count": 5
+            },
+            {
+                "citation_num": 38,
+                "pubmed_id": 12878465,
+                "ref_id": null,
+                "author": "Douady",
+                "title": "Molecular estimation of eulipotyphlan divergence times and the evolution of \"Insectivora\".",
+                "year": 2003,
+                "time": 102,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 172,
+                "pubmed_id": 12082125,
+                "ref_id": null,
+                "author": "Huchon",
+                "title": "Rodent phylogeny and a timescale for the evolution of Glires: evidence from an extensive taxon sampling using three nuclear genes.",
+                "year": 2002,
+                "time": 101.2,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 137,
+                "pubmed_id": 12078636,
+                "ref_id": null,
+                "author": "Waddell",
+                "title": "Assessing the Cretaceous superordinal divergence times within birds and placental mammals by using whole mitochondrial protein sequences and an extended statistical framework.",
+                "year": 1999,
+                "time": 169.1,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 148,
+                "pubmed_id": 9582070,
+                "ref_id": null,
+                "author": "Kumar",
+                "title": "A molecular timescale for vertebrate evolution.",
+                "year": 1998,
+                "time": 117,
+                "tree_count": 26
+            },
+            {
+                "citation_num": 213,
+                "pubmed_id": 9214749,
+                "ref_id": null,
+                "author": "Arnason",
+                "title": "Phylogenetic analyses of mitochondrial DNA suggest a sister group relationship between Xenarthra (Edentata) and Ferungulates.",
+                "year": 1997,
+                "time": 86,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 16,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9785&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=27675&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{97,84,103.3,80,97.002,97.85,96.6384,97.7,87.1073,103.3,95.5533,79.33325,83.7,105.02822,78.78,80.04936}",
+        "precomputed_age": 90.59373042112512,
+        "precomputed_ci_low": 85.61146753093195,
+        "precomputed_ci_high": 95.57599331131829,
+        "adjusted_age": 90.59373
+    },
+    "version": 20260820
+}

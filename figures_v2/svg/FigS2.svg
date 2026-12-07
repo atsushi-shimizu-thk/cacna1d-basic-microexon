@@ -1,0 +1,827 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="907" height="1096" viewBox="0 0 907 1096" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="8.0" y="24.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="43.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="62.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="81.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="100.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="138.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="157.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="214.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="233.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="347.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="366.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="594.5" width="895.0" height="19.0" fill="#e4e4e4"/>
+<rect x="8.0" y="613.5" width="895.0" height="19.0" fill="#e4e4e4"/>
+<rect x="8.0" y="632.5" width="895.0" height="19.0" fill="#e4e4e4"/>
+<rect x="8.0" y="651.5" width="895.0" height="19.0" fill="#e4e4e4"/>
+<rect x="8.0" y="670.5" width="895.0" height="19.0" fill="#e4e4e4"/>
+<rect x="8.0" y="974.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<rect x="8.0" y="993.5" width="895.0" height="19.0" fill="#fbf3dc"/>
+<text x="12" y="18.0" font-size="10.5" fill="#444">species</text>
+<text x="202" y="18.0" font-size="10.5" fill="#444">common name</text>
+<text x="405" y="18.0" font-size="10.5" fill="#444" text-anchor="middle">acceptor</text>
+<text x="451.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">1</text>
+<text x="491.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">2</text>
+<text x="531.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">3</text>
+<text x="571.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">4</text>
+<text x="611.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">5</text>
+<text x="651.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">6</text>
+<text x="691.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">7</text>
+<text x="731.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">8</text>
+<text x="771.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">9</text>
+<text x="811.0" y="18.0" font-size="10.5" fill="#666" text-anchor="middle">10</text>
+<text x="839" y="18.0" font-size="10.5" fill="#444" text-anchor="middle">donor</text>
+<text x="877" y="18.0" font-size="10.5" fill="#444" text-anchor="middle">net</text>
+<text x="12" y="38.1" font-size="11.5" font-style="italic" fill="#111">Leucoraja erinaceus</text>
+<text x="202" y="38.1" font-size="11.0" fill="#444">little skate</text>
+<text x="405" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="491.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="611.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAG</text>
+<text x="731.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="38.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="38.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<text x="12" y="57.1" font-size="11.5" font-style="italic" fill="#111">Scyliorhinus retifer</text>
+<text x="202" y="57.1" font-size="11.0" fill="#444">chain catshark</text>
+<text x="451.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTA</text>
+<text x="491.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCA</text>
+<text x="611.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="57.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="57.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="76.1" font-size="11.5" font-style="italic" fill="#111">Acipenser ruthenus</text>
+<text x="202" y="76.1" font-size="11.0" fill="#444">sterlet</text>
+<text x="405" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAG</text>
+<text x="611.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="691.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="731.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATG</text>
+<text x="811.0" y="76.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="76.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<text x="12" y="95.1" font-size="11.5" font-style="italic" fill="#111">Polyodon spathula</text>
+<text x="202" y="95.1" font-size="11.0" fill="#444">American paddlefish</text>
+<text x="405" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="611.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="731.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="811.0" y="95.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="95.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<text x="12" y="114.1" font-size="11.5" font-style="italic" fill="#111">Paramormyrops kingsleyae</text>
+<text x="202" y="114.1" font-size="11.0" fill="#444"></text>
+<text x="405" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCA</text>
+<text x="611.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="651.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">CGA</text>
+<text x="771.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="114.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="114.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="133.1" font-size="11.5" font-style="italic" fill="#111">Danio rerio</text>
+<text x="202" y="133.1" font-size="11.0" fill="#444">zebrafish</text>
+<text x="405" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTT</text>
+<text x="571.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAG</text>
+<text x="611.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="651.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="731.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATG</text>
+<text x="811.0" y="133.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="133.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="152.1" font-size="11.5" font-style="italic" fill="#111">Ictalurus punctatus</text>
+<text x="202" y="152.1" font-size="11.0" fill="#444">channel catfish</text>
+<text x="405" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTG</text>
+<text x="491.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTT</text>
+<text x="571.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCG</text>
+<text x="611.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="651.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTA</text>
+<text x="811.0" y="152.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="152.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="171.1" font-size="11.5" font-style="italic" fill="#111">Electrophorus electricus</text>
+<text x="202" y="171.1" font-size="11.0" fill="#444">electric eel</text>
+<text x="405" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTT</text>
+<text x="571.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="611.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="651.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="731.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="811.0" y="171.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="171.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+4</text>
+<text x="12" y="190.1" font-size="11.5" font-style="italic" fill="#111">Oncorhynchus mykiss</text>
+<text x="202" y="190.1" font-size="11.0" fill="#444">rainbow trout</text>
+<text x="405" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="491.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTT</text>
+<text x="571.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAG</text>
+<text x="611.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="651.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="731.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="811.0" y="190.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCA</text>
+<text x="877" y="190.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="209.1" font-size="11.5" font-style="italic" fill="#111">Oryzias latipes</text>
+<text x="202" y="209.1" font-size="11.0" fill="#444">Japanese medaka</text>
+<text x="405" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="491.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTT</text>
+<text x="571.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCG</text>
+<text x="611.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="651.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="731.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATG</text>
+<text x="811.0" y="209.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="209.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="228.1" font-size="11.5" font-style="italic" fill="#111">Latimeria chalumnae</text>
+<text x="202" y="228.1" font-size="11.0" fill="#444">West Indian Ocean coelacanth</text>
+<text x="405" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTT</text>
+<text x="491.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAG</text>
+<text x="611.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="228.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="228.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="247.1" font-size="11.5" font-style="italic" fill="#111">Ambystoma mexicanum</text>
+<text x="202" y="247.1" font-size="11.0" fill="#444">axolotl</text>
+<text x="405" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTG</text>
+<text x="491.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGC</text>
+<text x="531.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="611.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="731.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="247.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="247.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<text x="12" y="266.1" font-size="11.5" font-style="italic" fill="#111">Xenopus laevis</text>
+<text x="202" y="266.1" font-size="11.0" fill="#444">African clawed frog</text>
+<text x="405" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GCT</text>
+<text x="611.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">CGA</text>
+<text x="771.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="266.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="877" y="266.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="285.1" font-size="11.5" font-style="italic" fill="#111">Xenopus tropicalis</text>
+<text x="202" y="285.1" font-size="11.0" fill="#444">western clawed frog</text>
+<text x="405" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GCC</text>
+<text x="611.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">CGA</text>
+<text x="771.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="285.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="877" y="285.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="304.1" font-size="11.5" font-style="italic" fill="#111">Anolis carolinensis</text>
+<text x="202" y="304.1" font-size="11.0" fill="#444">green anole</text>
+<text x="405" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGT</text>
+<text x="531.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCA</text>
+<text x="611.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="731.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TAT</text>
+<text x="811.0" y="304.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="304.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+4</text>
+<text x="12" y="323.1" font-size="11.5" font-style="italic" fill="#111">Columba livia</text>
+<text x="202" y="323.1" font-size="11.0" fill="#444">rock pigeon</text>
+<text x="405" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTA</text>
+<text x="571.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="611.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="323.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="323.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<text x="12" y="342.1" font-size="11.5" font-style="italic" fill="#111">Gallus gallus</text>
+<text x="202" y="342.1" font-size="11.0" fill="#444">chicken</text>
+<text x="405" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTA</text>
+<text x="571.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="611.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TGG</text>
+<text x="811.0" y="342.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="342.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<text x="12" y="361.1" font-size="11.5" font-style="italic" fill="#111">Ornithorhynchus anatinus</text>
+<text x="202" y="361.1" font-size="11.0" fill="#444">platypus</text>
+<text x="405" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTC</text>
+<text x="571.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="361.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="361.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="380.1" font-size="11.5" font-style="italic" fill="#111">Tachyglossus aculeatus</text>
+<text x="202" y="380.1" font-size="11.0" fill="#444">short-beaked echidna</text>
+<text x="405" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTC</text>
+<text x="571.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">AAC</text>
+<text x="611.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="380.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="380.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<text x="12" y="399.1" font-size="11.5" font-style="italic" fill="#111">Monodelphis domestica</text>
+<text x="202" y="399.1" font-size="11.0" fill="#444">gray short-tailed opossum</text>
+<text x="405" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="399.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="399.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="418.1" font-size="11.5" font-style="italic" fill="#111">Sminthopsis crassicaudata</text>
+<text x="202" y="418.1" font-size="11.0" fill="#444">fat-tailed dunnart</text>
+<text x="405" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAT</text>
+<text x="611.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">AGC</text>
+<text x="771.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="418.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="418.1" font-size="11.5" text-anchor="middle" fill="#111">−1</text>
+<text x="12" y="437.1" font-size="11.5" font-style="italic" fill="#111">Sarcophilus harrisii</text>
+<text x="202" y="437.1" font-size="11.0" fill="#444">Tasmanian devil</text>
+<text x="405" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTG</text>
+<text x="571.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAT</text>
+<text x="611.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">AGC</text>
+<text x="771.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="437.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="437.1" font-size="11.5" text-anchor="middle" fill="#111">−1</text>
+<text x="12" y="456.1" font-size="11.5" font-style="italic" fill="#111">Vombatus ursinus</text>
+<text x="202" y="456.1" font-size="11.0" fill="#444">common wombat</text>
+<text x="405" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATT</text>
+<text x="491.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCA</text>
+<text x="651.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGA</text>
+<text x="771.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="456.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="456.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="475.1" font-size="11.5" font-style="italic" fill="#111">Loxodonta africana</text>
+<text x="202" y="475.1" font-size="11.0" fill="#444">African savanna elephant</text>
+<text x="405" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="475.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="475.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="494.1" font-size="11.5" font-style="italic" fill="#111">Choloepus didactylus</text>
+<text x="202" y="494.1" font-size="11.0" fill="#444">Linnaeus&#x27;s two-toed sloth</text>
+<text x="405" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="494.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="494.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="513.1" font-size="11.5" font-style="italic" fill="#111">Dasypus novemcinctus</text>
+<text x="202" y="513.1" font-size="11.0" fill="#444">nine-banded armadillo</text>
+<text x="405" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTC</text>
+<text x="491.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTA</text>
+<text x="571.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="513.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="513.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="532.1" font-size="11.5" font-style="italic" fill="#111">Homo sapiens</text>
+<text x="202" y="532.1" font-size="11.0" fill="#444">human</text>
+<text x="405" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="532.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="532.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="551.1" font-size="11.5" font-style="italic" fill="#111">Pongo abelii</text>
+<text x="202" y="551.1" font-size="11.0" fill="#444">Sumatran orangutan</text>
+<text x="405" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="551.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="551.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="570.1" font-size="11.5" font-style="italic" fill="#111">Macaca fascicularis</text>
+<text x="202" y="570.1" font-size="11.0" fill="#444">crab-eating macaque</text>
+<text x="405" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="570.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="570.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="589.1" font-size="11.5" font-style="italic" fill="#111">Heterocephalus glaber</text>
+<text x="202" y="589.1" font-size="11.0" fill="#444">naked mole-rat</text>
+<text x="405" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="589.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="589.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="608.1" font-size="11.5" font-style="italic" fill="#111">Cricetulus griseus</text>
+<text x="202" y="608.1" font-size="11.0" fill="#444">Chinese hamster</text>
+<text x="405" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#C0392B" font-weight="bold">gg</text>
+<text x="839" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="608.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="608.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="627.1" font-size="11.5" font-style="italic" fill="#111">Mesocricetus auratus</text>
+<text x="202" y="627.1" font-size="11.0" fill="#444">golden hamster</text>
+<text x="405" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#C0392B" font-weight="bold">gg</text>
+<text x="839" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="627.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="627.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="646.1" font-size="11.5" font-style="italic" fill="#111">Peromyscus leucopus</text>
+<text x="202" y="646.1" font-size="11.0" fill="#444">white-footed mouse</text>
+<text x="405" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#C0392B" font-weight="bold">gg</text>
+<text x="839" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="646.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="646.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="665.1" font-size="11.5" font-style="italic" fill="#111">Rattus norvegicus</text>
+<text x="202" y="665.1" font-size="11.0" fill="#444">brown rat</text>
+<text x="405" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#C0392B" font-weight="bold">gg</text>
+<text x="839" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="691.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="731.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GGA</text>
+<text x="771.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAT</text>
+<text x="811.0" y="665.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="665.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="684.1" font-size="11.5" font-style="italic" fill="#111">Mus musculus</text>
+<text x="202" y="684.1" font-size="11.0" fill="#444">house mouse</text>
+<text x="405" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#C0392B" font-weight="bold">gg</text>
+<text x="839" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#C0392B" font-weight="bold">tg</text>
+<text x="451.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">CGA</text>
+<text x="651.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="684.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="877" y="684.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="703.1" font-size="11.5" font-style="italic" fill="#111">Myotis brandtii</text>
+<text x="202" y="703.1" font-size="11.0" fill="#444">Brandt&#x27;s bat</text>
+<text x="405" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CCA</text>
+<text x="651.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="703.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTA</text>
+<text x="877" y="703.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="722.1" font-size="11.5" font-style="italic" fill="#111">Phoca vitulina</text>
+<text x="202" y="722.1" font-size="11.0" fill="#444">harbor seal</text>
+<text x="405" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="722.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="722.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="741.1" font-size="11.5" font-style="italic" fill="#111">Sus scrofa</text>
+<text x="202" y="741.1" font-size="11.0" fill="#444">pig</text>
+<text x="405" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAG</text>
+<text x="611.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACC</text>
+<text x="811.0" y="741.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="741.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="760.1" font-size="11.5" font-style="italic" fill="#111">Bos taurus</text>
+<text x="202" y="760.1" font-size="11.0" fill="#444">cattle</text>
+<text x="405" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="760.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="760.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="779.1" font-size="11.5" font-style="italic" fill="#111">Hippopotamus amphibius</text>
+<text x="202" y="779.1" font-size="11.0" fill="#444">common hippopotamus</text>
+<text x="405" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACA</text>
+<text x="811.0" y="779.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="779.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="798.1" font-size="11.5" font-style="italic" fill="#111">Eubalaena glacialis</text>
+<text x="202" y="798.1" font-size="11.0" fill="#444">North Atlantic right whale</text>
+<text x="405" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="798.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="798.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="817.1" font-size="11.5" font-style="italic" fill="#111">Balaenoptera musculus</text>
+<text x="202" y="817.1" font-size="11.0" fill="#444">blue whale</text>
+<text x="405" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="817.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="817.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="836.1" font-size="11.5" font-style="italic" fill="#111">Balaenoptera ricei</text>
+<text x="202" y="836.1" font-size="11.0" fill="#444">Rice&#x27;s whale</text>
+<text x="405" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="836.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="836.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="855.1" font-size="11.5" font-style="italic" fill="#111">Physeter macrocephalus</text>
+<text x="202" y="855.1" font-size="11.0" fill="#444">sperm whale</text>
+<text x="405" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="855.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="855.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="874.1" font-size="11.5" font-style="italic" fill="#111">Kogia breviceps</text>
+<text x="202" y="874.1" font-size="11.0" fill="#444">pygmy sperm whale</text>
+<text x="405" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="874.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="874.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="893.1" font-size="11.5" font-style="italic" fill="#111">Mesoplodon densirostris</text>
+<text x="202" y="893.1" font-size="11.0" fill="#444">Blainville&#x27;s beaked whale</text>
+<text x="405" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ATC</text>
+<text x="491.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAG</text>
+<text x="771.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="893.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="893.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="912.1" font-size="11.5" font-style="italic" fill="#111">Phocoena sinus</text>
+<text x="202" y="912.1" font-size="11.0" fill="#444">vaquita</text>
+<text x="405" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CAA</text>
+<text x="651.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="912.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="912.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<text x="12" y="931.1" font-size="11.5" font-style="italic" fill="#111">Lagenorhynchus albirostris</text>
+<text x="202" y="931.1" font-size="11.0" fill="#444">white-beaked dolphin</text>
+<text x="405" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="931.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="931.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="950.1" font-size="11.5" font-style="italic" fill="#111">Peponocephala electra</text>
+<text x="202" y="950.1" font-size="11.0" fill="#444">melon-headed whale</text>
+<text x="405" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="950.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="950.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="969.1" font-size="11.5" font-style="italic" fill="#111">Pseudorca crassidens</text>
+<text x="202" y="969.1" font-size="11.0" fill="#444">false killer whale</text>
+<text x="405" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="969.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="969.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="988.1" font-size="11.5" font-style="italic" fill="#111">Sotalia guianensis</text>
+<text x="202" y="988.1" font-size="11.0" fill="#444">Guiana dolphin</text>
+<text x="405" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="988.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="988.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="1007.1" font-size="11.5" font-style="italic" fill="#111">Tursiops truncatus</text>
+<text x="202" y="1007.1" font-size="11.0" fill="#444">common bottlenose dolphin</text>
+<text x="405" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">ag</text>
+<text x="839" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#8a9099">gt</text>
+<text x="451.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTC</text>
+<text x="491.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">TTT</text>
+<text x="531.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">GTG</text>
+<text x="571.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">GAC</text>
+<text x="611.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="651.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">AAA</text>
+<text x="691.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">GAA</text>
+<text x="731.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">AGG</text>
+<text x="771.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">ACG</text>
+<text x="811.0" y="1007.1" font-size="11.5" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">CTT</text>
+<text x="877" y="1007.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<text x="12" y="1042.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#0b3ea8">R</text>
+<text x="24" y="1042.0" font-size="10.5" fill="#333">Arg codon</text>
+<text x="104" y="1042.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#4a86e8">K</text>
+<text x="116" y="1042.0" font-size="10.5" fill="#333">Lys codon</text>
+<text x="196" y="1042.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#d05a9e">D</text>
+<text x="208" y="1042.0" font-size="10.5" fill="#333">Asp codon</text>
+<text x="288" y="1042.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#a3106a">E</text>
+<text x="300" y="1042.0" font-size="10.5" fill="#333">Glu codon</text>
+<text x="384" y="1042.0" font-size="10.5" fill="#333">other codons in black; net = (K + R) − (D + E) of the encoded decapeptide</text>
+<rect x="12" y="1053.0" width="14" height="11" fill="#fbf3dc"/>
+<text x="32" y="1062.0" font-size="10.5" fill="#333">electroreceptive organ reported</text>
+<rect x="242" y="1053.0" width="14" height="11" fill="#e4e4e4"/>
+<text x="262" y="1062.0" font-size="10.5" fill="#333">splice acceptor disrupted; dinucleotides that differ from ag / gt in red</text>
+</svg>

@@ -1,0 +1,297 @@
+{
+    "taxon_a": "African clawed frog",
+    "taxon_b": "tropical clawed frog",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 67,
+            "pubmed_id": 15324848,
+            "ref_id": null,
+            "author": "Evans",
+            "title": "A mitochondrial DNA phylogeny of African clawed frogs: phylogeography and implications for polyploid evolution.",
+            "year": 2004,
+            "time": 63.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 655,
+            "pubmed_id": 17874387,
+            "ref_id": null,
+            "author": "Wiens",
+            "title": "Global patterns of diversification and species richness in amphibians.",
+            "year": 2007,
+            "time": 45,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 4465,
+            "pubmed_id": 17997052,
+            "ref_id": null,
+            "author": "Igawa",
+            "title": "Complete mitochondrial genomes of three neobatrachian anurans: a case study of divergence time estimation using different data and calibration settings.",
+            "year": 2008,
+            "time": 146,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3028,
+            "pubmed_id": 23666244,
+            "ref_id": null,
+            "author": "Zhang",
+            "title": "Efficient sequencing of Anuran mtDNAs and a mitogenomic exploration of the phylogeny and evolution of frogs.",
+            "year": 2013,
+            "time": 94.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3969,
+            "pubmed_id": 24951557,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "Biogeographic analysis reveals ancient continental vicariance and recent oceanic dispersal in amphibians.",
+            "year": 2014,
+            "time": 52.74,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4259,
+            "pubmed_id": 26672747,
+            "ref_id": "Evans2015a",
+            "author": "Evans",
+            "title": "Genetics, Morphology, Advertisement Calls, and Historical Records Distinguish Six New Polyploid Species of African Clawed Frog (Xenopus, Pipidae) from West and Central Africa",
+            "year": 2015,
+            "time": 64.34,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2822,
+            "pubmed_id": 25739733,
+            "ref_id": "Hedges2015a",
+            "author": "Hedges",
+            "title": "Tree of Life Reveals Clock-Like Speciation and Diversification",
+            "year": 2015,
+            "time": 70.55,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 3987,
+            "pubmed_id": 26279165,
+            "ref_id": null,
+            "author": "Cannatella",
+            "title": "Xenopus in Space and Time: Fossils, Node Calibrations, Tip-Dating, and Paleobiogeography.",
+            "year": 2015,
+            "time": 31.71,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4586,
+            "pubmed_id": 28673970,
+            "ref_id": null,
+            "author": "Feng",
+            "title": "Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary.",
+            "year": 2017,
+            "time": 43.99,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 118.49,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4790,
+            "pubmed_id": 35192920,
+            "ref_id": null,
+            "author": "Fouquet",
+            "title": "Diversity, biogeography, and reproductive evolution in the genus\u00a0Pipa\u00a0(Amphibia: Anura: Pipidae)",
+            "year": 2022,
+            "time": 44.34,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5255,
+            "pubmed_id": 37633542,
+            "ref_id": null,
+            "author": "Portik",
+            "title": "Frog phylogeny: A time-calibrated, species-level tree based on hundreds of loci and 5,242 species",
+            "year": 2023,
+            "time": 43.88,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 172.31,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 8355,
+    "taxon_b_id": 8364,
+    "scientific_name_a": "Xenopus laevis",
+    "scientific_name_b": "Xenopus tropicalis",
+    "common_name_a": "African clawed frog",
+    "common_name_b": "tropical clawed frog",
+    "sum_simple_mol_time": 67.26868336284588,
+    "sum_median_time": 63.7,
+    "ncbi_crown": {
+        "scientific_name": "Xenopus",
+        "taxon_id": 8353,
+        "precomputed_age": 67.26868336284588,
+        "adjusted_age": 67.26868,
+        "precomputed_ci_low": 48.67951017000222,
+        "precomputed_ci_high": 85.85785655568954,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 172.31,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5255,
+                "pubmed_id": 37633542,
+                "ref_id": null,
+                "author": "Portik",
+                "title": "Frog phylogeny: A time-calibrated, species-level tree based on hundreds of loci and 5,242 species",
+                "year": 2023,
+                "time": 43.88,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4790,
+                "pubmed_id": 35192920,
+                "ref_id": null,
+                "author": "Fouquet",
+                "title": "Diversity, biogeography, and reproductive evolution in the genus\u00a0Pipa\u00a0(Amphibia: Anura: Pipidae)",
+                "year": 2022,
+                "time": 44.34,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 118.49,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4586,
+                "pubmed_id": 28673970,
+                "ref_id": null,
+                "author": "Feng",
+                "title": "Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary.",
+                "year": 2017,
+                "time": 43.99,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4259,
+                "pubmed_id": 26672747,
+                "ref_id": "Evans2015a",
+                "author": "Evans",
+                "title": "Genetics, Morphology, Advertisement Calls, and Historical Records Distinguish Six New Polyploid Species of African Clawed Frog (Xenopus, Pipidae) from West and Central Africa",
+                "year": 2015,
+                "time": 64.34,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2822,
+                "pubmed_id": 25739733,
+                "ref_id": "Hedges2015a",
+                "author": "Hedges",
+                "title": "Tree of Life Reveals Clock-Like Speciation and Diversification",
+                "year": 2015,
+                "time": 70.55,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 3987,
+                "pubmed_id": 26279165,
+                "ref_id": null,
+                "author": "Cannatella",
+                "title": "Xenopus in Space and Time: Fossils, Node Calibrations, Tip-Dating, and Paleobiogeography.",
+                "year": 2015,
+                "time": 31.71,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3969,
+                "pubmed_id": 24951557,
+                "ref_id": null,
+                "author": "Pyron",
+                "title": "Biogeographic analysis reveals ancient continental vicariance and recent oceanic dispersal in amphibians.",
+                "year": 2014,
+                "time": 52.74,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3028,
+                "pubmed_id": 23666244,
+                "ref_id": null,
+                "author": "Zhang",
+                "title": "Efficient sequencing of Anuran mtDNAs and a mitogenomic exploration of the phylogeny and evolution of frogs.",
+                "year": 2013,
+                "time": 94.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4465,
+                "pubmed_id": 17997052,
+                "ref_id": null,
+                "author": "Igawa",
+                "title": "Complete mitochondrial genomes of three neobatrachian anurans: a case study of divergence time estimation using different data and calibration settings.",
+                "year": 2008,
+                "time": 146,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 655,
+                "pubmed_id": 17874387,
+                "ref_id": null,
+                "author": "Wiens",
+                "title": "Global patterns of diversification and species richness in amphibians.",
+                "year": 2007,
+                "time": 45,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 67,
+                "pubmed_id": 15324848,
+                "ref_id": null,
+                "author": "Evans",
+                "title": "A mitochondrial DNA phylogeny of African clawed frogs: phylogeography and implications for polyploid evolution.",
+                "year": 2004,
+                "time": 63.7,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 13,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=8355&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=8364&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{63.7,45,70.5513,52.7398,43.88464,64.33963,43.9865,94.5,31.71,118.492,146,44.34307,172.30749}",
+        "precomputed_age": 67.26868336284588,
+        "precomputed_ci_low": 48.67951017000222,
+        "precomputed_ci_high": 85.85785655568954,
+        "adjusted_age": 67.26868
+    },
+    "version": 20260820
+}

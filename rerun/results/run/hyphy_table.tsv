@@ -1,0 +1,8 @@
+test	branch(es)	LRT	P (uncorrected; BUSTED/RELAX: P)	P (corrected, aBSREL)	Rate Distributions (omega, weight)	rate classes	Baseline MG94xREV omega ratio	K (RELAX)	sequences	codons	analysis version (JSON)
+aBSREL_FG	echidna_sb	0	1	1	omega=0.136547 (weight 1)	1	0.163173		15	2302	2.6
+aBSREL_FG	platypus	0	1	1	omega=0.141268 (weight 1)	1	0.16713		15	2302	2.6
+aBSREL_CONF	beaver	0	1	1	omega=0.0560539 (weight 1)	1	0.0660643		15	2302	2.6
+aBSREL_CONF	shrew	0	1	1	omega=0.0225653 (weight 1)	1	0.0259692		15	2302	2.6
+aBSREL_CONF	starnose_mole	0	1	1	omega=0.0414145 (weight 1)	1	0.0481145		15	2302	2.6
+BUSTED	echidna_sb+platypus	0	0.5						15	2302	4.7
+RELAX (run reported: RELAX_r08 = highest logL of the alternative model among 10 runs)	echidna_sb (test) vs all other branches (reference)	7.81267	0.00518812					0.473882	15	2302	4.7

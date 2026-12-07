@@ -1,0 +1,30 @@
+output: results/run/r7/2031aca5c01c
+R7 pagel: mode=run NSIM=1000 NMAP=100 NSTART=11 BOOT=2+warm cores=14 seed=20261122
+R=R version 4.4.3 (2025-02-28) corHMM=2.8 ape=5.8.1 phytools=2.5.2 nloptr=2.2.1 expm=1.0.0
+data: X=1 25 / X=0 27; ER present 13, absent 28, untested 11
+  unknown      M0   logL=-37.4641 k=4 n_best=6/11  starts: -37.464 -37.464 -37.515 -37.464 -37.515 -37.515 -37.464 -37.515 -37.464 -37.464 -37.515
+  unknown      M2   logL=-33.6180 k=7 n_best=7/12  starts: -35.037 -33.618 -33.618 -33.625 -33.618 -35.037 -35.037 -35.037 -34.011 -33.618 -33.620 -33.618
+  unknown      M1   logL=-31.2655 k=8 n_best=11/13  starts: -31.266 -31.266 -31.266 -31.266 -31.266 -31.266 -31.268 -31.907 -31.266 -31.266 -31.266 -31.266 -33.618
+  unknown      M0h  logL=-31.4747 k=9 n_best=5/12  starts: -31.475 -31.475 -37.464 -33.107 -33.107 -31.475 -33.107 -33.107 -31.475 -31.475 -33.107 -37.464
+  unknown      nesting: M1>=M0 TRUE  M1>=M2 TRUE  M0h>=M0 TRUE  -> ok
+  all_absent   M0   logL=-42.0802 k=4 n_best=6/11  starts: -42.207 -42.207 -42.207 -42.080 -42.080 -42.207 -42.080 -42.080 -42.080 -42.207 -42.080
+  all_absent   M2   logL=-35.4806 k=7 n_best=2/12  starts: -37.085 -35.481 -37.085 -37.085 -37.085 -37.085 -37.085 -37.085 -35.840 -37.085 -37.085 -35.481
+  all_absent   M1   logL=-35.4627 k=8 n_best=4/13  starts: -35.481 -37.085 -35.463 -35.463 -35.463 -35.463 -35.481 -37.085 -37.085 -37.085 -35.481 -35.481 -35.481
+  all_absent   M0h  logL=-34.1267 k=9 n_best=5/12  starts: -35.717 -42.080 -42.080 -35.717 -34.127 -34.127 -34.127 -34.127 -34.127 -35.717 -35.717 -42.080
+  all_absent   nesting: M1>=M0 TRUE  M1>=M2 TRUE  M0h>=M0 TRUE  -> ok
+  all_present  M0   logL=-39.6341 k=4 n_best=11/11  starts: -39.634 -39.634 -39.634 -39.634 -39.634 -39.634 -39.634 -39.634 -39.634 -39.634 -39.634
+  all_present  M2   logL=-40.8190 k=7 n_best=1/12  starts: -47.301 -41.175 -41.175 -40.819 -41.175 -41.175 -41.175 -41.175 -41.175 -41.175 -41.175 -47.301
+  all_present  M2   CHECK A (1 start at the max): refit 33 starts logL=-40.818963 n_best=10 -> use A
+  all_present  M1   logL=-37.0077 k=8 n_best=5/13  starts: -37.291 -37.291 -37.008 -37.008 -37.008 -37.291 -37.291 -37.008 -37.291 -37.291 -37.291 -37.291 -37.008
+  all_present  M0h  logL=-38.4781 k=9 n_best=1/12  starts: -38.965 -39.634 -39.632 -38.877 -39.634 -39.632 -38.877 -38.877 -38.880 -38.478 -38.965 -39.634
+  all_present  M0h  CHECK A (1 start at the max): refit 33 starts logL=-36.947285 n_best=4 -> use A
+  all_present  nesting: M1>=M0 TRUE  M1>=M2 TRUE  M0h>=M0 TRUE  -> ok
+real-data and sensitivity fits: 30.6 s
+bootstrap null (best independent model by AICc) = M0  [AICc M0 83.779 / M0h 85.235]
+bootstrap: 1000 sims, used 1000 (of these one-state = LR 0: 44), dropped for nesting NG after rerun 0, reruns 0; 1611.3 s
+check B: replicates 1..50, refitted 46 (fittable), LR_M1 or LR_M2 rose by > 0.1 in 1 (fail at >= 3) -> P stands; 279.5 s
+observed LR M1 vs M0 = 12.3972  P = 0.0020 (without the 44 one-state replicates 0.0021) ;  M2 vs M0 = 7.6923  P = 0.0160 (0.0167)
+  simmap M1: tip end = last
+  simmap M0: tip end = last
+ESTIMATE full run (1000 sims, 100 maps, 14 cores): 32 min (0.5 h)
+GUARD_SUMMARY stage=90_pagel run=1012 skip=0 fail=0 na=0 total=1012

@@ -1,0 +1,2 @@
+ledger_species	ncbi_query_name	expected_taxid	reason
+Leucoraja erinacea	Leucoraja erinaceus	7782	NCBI Taxonomy lists the little skate as Leucoraja erinaceus (Taxonomy ID 7782; NCBI Taxonomy Browser page read 2026-11-19). The datasets CLI did not resolve "Leucoraja erinacea" in the run of 2026-11-19.

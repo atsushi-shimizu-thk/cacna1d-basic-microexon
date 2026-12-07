@@ -1,0 +1,4 @@
+variant	M1_ge_M0	M1_ge_M2	M0h_ge_M0	all_ok	rerun
+unknown	TRUE	TRUE	TRUE	TRUE	
+all_absent	TRUE	TRUE	TRUE	TRUE	
+all_present	TRUE	TRUE	TRUE	TRUE	

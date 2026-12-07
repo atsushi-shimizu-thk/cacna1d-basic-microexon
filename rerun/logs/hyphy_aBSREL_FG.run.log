@@ -1,0 +1,212 @@
+
+Analysis Description
+--------------------
+aBSREL (Adaptive branch-site random effects likelihood) uses an adaptive
+random effects branch-site model framework to test whether each branch
+has evolved under positive selection, using a procedure which infers an
+optimal number of rate categories per branch. v2.2 adds support for
+multiple-hit models. v2.3 adds support for SRV. v2.5 adds support for
+ancestral state reconstruction, identification of sites contributing to
+selection signal, and some diagnostics. v2.6 adds tree reports and ASCII
+art
+
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+
+- __Citation__:  Less Is More: An Adaptive Branch-Site Random Effects Model for
+Efficient Detection of Episodic Diversifying Selection (2015). Mol Biol
+Evol 32 (5): 1342-1353. 
+
+- __Written by__: Sergei L Kosakovsky Pond, Ben Murrell, Steven Weaver and Temple iGEM /
+UCSD viral evolution group
+
+- __Contact Information__: spond@temple.edu
+
+- __Analysis Version__: 2.6
+
+[Advanced option] Bag of little bootstrap alignment resampling rate (permissible range = [0.01,1], default value = 1): blb: 1
+
+>code => Universal
+results/run/hyphy/labeled/CACNA1D.FG.nwk
+results/run/hyphy/labeled/CACNA1D.FG.nwk
+
+>Loaded a multiple sequence alignment with **15** sequences, **2302** codons, and **1** partitions from `inputs/CACNA1D_NT.hyphy.fna`
+
+>branches => Foreground
+
+>multiple-hits => None
+
+>srv => No
+
+
+### * Selected 2 branches for testing: `platypus, echidna_sb`
+
+
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+
+>kill-zero-lengths => Yes
+
+### Deleted 1 zero-length internal branches: `Node26`
+* Log(L) = -37189.04, AIC-c = 74448.11 (35 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site)  1.051
+
+### Fitting the baseline model with a single dN/dS class per branch, and no site-to-site variation. 
+* Log(L) = -32993.74, AIC-c = 66119.74 (66 estimated parameters)
+* Branch-level non-synonymous/synonymous rate ratio distribution has median  0.07, and 95% of the weight in  0.00 -  0.37
+
+### Determining the optimal number of rate classes per branch using a step up procedure
+
+|              Branch               |  Length  |  Rates   |     Max. dN/dS     |    Log(L)     |     AIC-c     |Best AIC-c so far|
+|-----------------------------------|----------|----------|--------------------|---------------|---------------|-----------------|
+|           elephantshark           |   0.35   |    2     |    0.79 (14.66%)   |   -32928.13   |   65992.54    |    65992.54     |
+|           elephantshark           |   0.35   |    3     |   34.07 ( 3.36%)   |   -32921.57   |   65983.42    |    65983.42     |
+|           elephantshark           |   0.35   |    4     |   28.84 ( 3.37%)   |   -32921.57   |   65987.45    |    65983.42     |
+|            paddlefish             |   0.23   |    2     |    1.43 (17.26%)   |   -32853.45   |   65851.21    |    65851.21     |
+|            paddlefish             |   0.23   |    3     |    5.97 ( 6.33%)   |   -32845.88   |   65840.08    |    65840.08     |
+|            paddlefish             |   0.23   |    4     |    5.95 ( 6.34%)   |   -32845.88   |   65844.09    |    65840.08     |
+|               Node4               |   0.16   |    2     |    1.10 (17.25%)   |   -32820.84   |   65794.03    |    65794.03     |
+|               Node4               |   0.16   |    3     |    1.73 ( 4.25%)   |   -32820.86   |   65798.08    |    65794.03     |
+|              opossum              |   0.11   |    2     |    0.61 (13.67%)   |   -32813.66   |   65783.68    |    65783.68     |
+|              opossum              |   0.11   |    3     |    6.34 ( 0.56%)   |   -32812.79   |   65785.96    |    65783.68     |
+|               Node5               |   0.09   |    2     |  116.89 ( 0.41%)   |   -32804.28   |   65768.93    |    65768.93     |
+|               Node5               |   0.09   |    3     |  115.08 ( 0.37%)   |   -32804.35   |   65773.10    |    65768.93     |
+|              Node10               |   0.07   |    2     |    0.94 (10.96%)   |   -32797.72   |   65759.84    |    65759.84     |
+|              Node10               |   0.07   |    3     |    1.00 ( 0.22%)   |   -32797.72   |   65763.86    |    65759.84     |
+|               mouse               |   0.07   |    2     |    0.25 (16.08%)   |   -32796.69   |   65761.79    |    65759.84     |
+|               shrew               |   0.07   |    2     |    0.03 (99.99%)   |   -32797.72   |   65763.86    |    65759.84     |
+|              Node22               |   0.04   |    2     |   0.05 (100.00%)   |   -32797.72   |   65763.86    |    65759.84     |
+|               human               |   0.04   |    2     |   15.19 ( 2.17%)   |   -32732.22   |   65632.86    |    65632.86     |
+|               human               |   0.04   |    3     |  562.75 ( 1.02%)   |   -32725.57   |   65623.56    |    65623.56     |
+|               human               |   0.04   |    4     |   >1000 ( 1.02%)   |   -32725.57   |   65627.58    |    65623.56     |
+|           starnose_mole           |   0.04   |    2     |    0.05 (63.25%)   |   -32725.57   |   65627.59    |    65623.56     |
+|                dog                |   0.04   |    2     |    1.09 ( 8.62%)   |   -32722.07   |   65620.60    |    65620.60     |
+|                dog                |   0.04   |    3     |  168.64 ( 0.13%)   |   -32720.74   |   65621.96    |    65620.60     |
+|              beaver               |   0.03   |    2     |    0.74 ( 9.34%)   |   -32720.54   |   65621.56    |    65620.60     |
+|               Node8               |   0.02   |    2     |    4.89 ( 2.66%)   |   -32720.66   |   65621.79    |    65620.60     |
+|              Node24               |   0.01   |    2     |  307.61 ( 1.40%)   |   -32628.17   |   65436.82    |    65436.82     |
+|              Node24               |   0.01   |    3     |  379.16 ( 1.36%)   |   -32627.18   |   65438.85    |    65436.82     |
+|             delphinus             |   0.01   |    2     |  556.66 ( 1.31%)   |   -32521.40   |   65227.30    |    65227.30     |
+|             delphinus             |   0.01   |    3     |  642.10 ( 1.26%)   |   -32520.52   |   65229.57    |    65227.30     |
+|              Node13               |   0.01   |    2     |    0.09 (90.04%)   |   -32521.39   |   65231.30    |    65227.30     |
+|              Node17               |   0.01   |    2     |    9.11 ( 0.60%)   |   -32516.87   |   65222.26    |    65222.26     |
+|              Node17               |   0.01   |    3     |   10.40 ( 0.48%)   |   -32516.85   |   65226.24    |    65222.26     |
+|              Node16               |   0.01   |    2     |    0.14 (38.66%)   |   -32516.87   |   65226.28    |    65222.26     |
+|              Node11               |   0.01   |    2     |    0.50 (10.31%)   |   -32516.89   |   65226.32    |    65222.26     |
+|            echidna_sb             |   0.01   |    2     |   0.17 (100.00%)   |   -32516.87   |   65226.28    |    65222.26     |
+|             platypus              |   0.01   |    2     |   0.16 (100.00%)   |   -32516.87   |   65226.28    |    65222.26     |
+|              Node20               |   0.00   |    2     |    0.69 ( 5.18%)   |   -32516.84   |   65226.23    |    65222.26     |
+|              orcinus              |   0.00   |    2     |    0.82 (24.35%)   |   -32516.60   |   65225.75    |    65222.26     |
+|             tursiops              |   0.00   |    2     |    0.25 ( 0.00%)   |   -32516.87   |   65226.28    |    65222.26     |
+|              sotalia              |   0.00   |    2     |    0.25 ( 0.00%)   |   -32516.87   |   65226.28    |    65222.26     |
+
+### Rate class analyses summary
+*  3 branches with **3** rate classes
+*  8 branches with **2** rate classes
+*  15 branches with **1** rate classes
+
+### Annotated Tree
+(paddlefish{3},((platypus{1},echidna_sb{1})Node5{2},(opossum{2},((human{3},(mouse{1},beaver{1})Node13{1})Node11{1},((shrew{1},starnose_mole{1})Node17{2},(dog{2},(orcinus{1},(sotalia{1},tursiops{1},delphinus{2})Node24{2})Node22{1})Node20{1})Node16{1})Node10{2})Node8{1})Node4{2},elephantshark{3})
+
+----
+
+```
+|----------paddlefish (3)
+|            |platypus (1)
+|       |----+Node5 (2)
+|       |    |echidna_sb (1)
+|-------+Node4 (2)
+|       | |-----opossum (2)
+|       |-+Node8 (1)
+|         |    |--human (3)
+|         |   |+Node11 (1)
+|         |   || |---mouse (1)
+|         |   ||-+Node13 (1)
+|         |   |  |-beaver (1)
+|         |---+Node10 (2)
+|             |  |---shrew (1)
+|             ||-+Node17 (2)
+|             || |--starnose_mole (1)
+|             |+Node16 (1)
+|              ||--dog (2)
+|              |+Node20 (1)
+|               |  |orcinus (1)
+|               |--+Node22 (1)
+|                  | |sotalia (1)
+|                  |-+Node24 (2)
+|                    |tursiops (1)
+|                    |-delphinus (2)
+|---------------elephantshark (3)
+```
+
+
+### Improving parameter estimates of the adaptive rate class model
+* Log(L) = -32354.27, AIC-c = 64897.05 (94 estimated parameters)
+
+### Testing selected branches for selection
+
+|              Branch               |  Rates   |     Max. dN/dS     | Sites @ EBF>=100 |      Test LRT      |Uncorrected p-value |
+|-----------------------------------|----------|--------------------|------------------|--------------------|--------------------|
+|           elephantshark           |     3    |  732.50 ( 3.10%)   |       N/A        |    Not selected    |    for testing     |
+|            paddlefish             |     3    |    4.65 ( 5.22%)   |       N/A        |    Not selected    |    for testing     |
+|               Node4               |     2    |    0.95 (17.40%)   |       N/A        |    Not selected    |    for testing     |
+|              opossum              |     2    |    0.56 (11.14%)   |       N/A        |    Not selected    |    for testing     |
+|               Node5               |     2    |  112.37 ( 0.36%)   |       N/A        |    Not selected    |    for testing     |
+|              Node10               |     2    |    0.76 (10.97%)   |       N/A        |    Not selected    |    for testing     |
+|               mouse               |     1    |   0.03 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|               shrew               |     1    |   0.02 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|              Node22               |     1    |   0.04 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|               human               |     3    |  126.80 ( 0.97%)   |       N/A        |    Not selected    |    for testing     |
+|           starnose_mole           |     1    |   0.04 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|                dog                |     2    |    0.88 ( 8.68%)   |       N/A        |    Not selected    |    for testing     |
+|              beaver               |     1    |   0.06 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|               Node8               |     1    |   0.09 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|              Node24               |     2    |  452.83 ( 1.05%)   |       N/A        |    Not selected    |    for testing     |
+|             delphinus             |     2    |  675.53 ( 1.07%)   |       N/A        |    Not selected    |    for testing     |
+|              Node13               |     1    |   0.07 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|              Node17               |     2    |    8.00 ( 0.47%)   |       N/A        |    Not selected    |    for testing     |
+|              Node16               |     1    |   0.05 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|              Node11               |     1    |   0.04 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|            echidna_sb             |     1    |   0.14 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|             platypus              |     1    |   0.14 (100.00%)   |       N/A        |        0.00        |       1.00000      |
+|              Node20               |     1    |   0.03 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|              orcinus              |     1    |   0.16 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|             tursiops              |     1    |   0.00 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+|              sotalia              |     1    |   0.00 (100.00%)   |       N/A        |    Not selected    |    for testing     |
+----
+### Adaptive branch site random effects likelihood test 
+Likelihood ratio test for episodic diversifying positive selection at Holm-Bonferroni corrected _p =   0.0500_ found **0** branches under selection among **2** tested.
+
+
+### Annotated Tree
+(paddlefish,((platypus,echidna_sb)Node5,(opossum,((human,(mouse,beaver)Node13)Node11,((shrew,starnose_mole)Node17,(dog,(orcinus,(sotalia,tursiops,delphinus)Node24)Node22)Node20)Node16)Node10)Node8)Node4,elephantshark)
+
+----
+
+```
+|----------paddlefish (Not tested)
+|            |platypus (N.S)
+|       |----+Node5 (Not tested)
+|       |    |echidna_sb (N.S)
+|-------+Node4 (Not tested)
+|       | |-----opossum (Not tested)
+|       |-+Node8 (Not tested)
+|         |    |--human (Not tested)
+|         |   |+Node11 (Not tested)
+|         |   || |---mouse (Not tested)
+|         |   ||-+Node13 (Not tested)
+|         |   |  |-beaver (Not tested)
+|         |---+Node10 (Not tested)
+|             |  |---shrew (Not tested)
+|             ||-+Node17 (Not tested)
+|             || |--starnose_mole (Not tested)
+|             |+Node16 (Not tested)
+|              ||--dog (Not tested)
+|              |+Node20 (Not tested)
+|               |  |orcinus (Not tested)
+|               |--+Node22 (Not tested)
+|                  | |sotalia (Not tested)
+|                  |-+Node24 (Not tested)
+|                    |tursiops (Not tested)
+|                    |-delphinus (Not tested)
+|---------------elephantshark (Not tested)
+```
+

@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+# @kind: tool  TEST FIXTURE ONLY (cloud has no NCBI). Imitates the 3 `datasets` calls this package makes.
+# Taxids here are FAKE (900000 + ledger order). Never used on the terminal: the real CLI is found first there.
+import sys, os, json, csv
+a = sys.argv[1:]
+here = os.path.dirname(os.path.abspath(__file__))
+led = [r for r in csv.DictReader(open(os.path.join(here, "..", "..", "inputs", "ledger52.tsv")), delimiter="\t") if r.get("species")]
+tid = {r["species"]: 900000 + int(r["order"]) for r in led}
+if a[:1] == ["--version"]:
+    print("datasets version: FAKE-test-fixture"); sys.exit(0)
+if a[:3] == ["summary", "taxonomy", "taxon"]:
+    names = [x for x in a[3:] if not x.startswith("--")]
+    tid["Leucoraja erinaceus"] = 7782; tid["Balaenoptera edeni"] = 900101; tid["Balaenoptera borealis"] = 900102
+    if "Leucoraja erinacea" in names:           # as seen for real on 2026-11-19: the CLI does not resolve this spelling
+        if len(names) == 1:
+            sys.stderr.write("Error: name not found; did you mean Leucoraja erinaceus?\n"); sys.exit(1)
+    for n in names:
+        if n == "Leucoraja erinacea":
+            continue
+        if len(names) > 1 and n == "Balaenoptera ricei":
+            continue                      # dropped from the batch answer on purpose -> exercises the one-by-one path
+        if n in tid:
+            print(json.dumps({"query": [n], "taxonomy": {"tax_id": tid[n], "current_scientific_name": {"name": n}}}))
+    sys.exit(0)
+if a[:3] == ["summary", "genome", "accession"]:
+    acc = a[3]
+    recs = {"GCF_035594765.1": ["NC_085842.1"], "GCF_036013475.1": ["NC_088611.1"], "GCF_016699485.2": ["NC_052543.1"],
+            "GCF_016700215.2": ["NC_052584.1"], "GCF_000412655.1": ["NW_005362116.1"], "GCF_004348235.1": ["NW_022589716.1"]}
+    for r in recs.get(acc, []) + ["NC_999999.1"]:
+        print(json.dumps({"assembly_accession": acc, "refseq_accession": r, "role": "assembled-molecule", "length": 1}))
+    sys.exit(0)
+if a[:3] == ["summary", "genome", "taxon"]:
+    for acc in ("GCF_016699485.2", "GCF_016700215.2"):
+        print(json.dumps({"accession": acc, "organism": {"organism_name": a[3]}}))
+    sys.exit(0)
+sys.stderr.write("fake datasets: unsupported call %r\n" % a); sys.exit(2)

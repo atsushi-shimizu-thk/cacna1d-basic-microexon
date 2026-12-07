@@ -1,0 +1,38 @@
+  OK   md5 CACNA1D_NT.hyphy.fna = 6b18a5d0944a547dd1755b3b31282c14
+  OK   md5 tree52.nwk = 7395e07cd848c468b17db195bc8f6a28
+  OK   md5 ledger52.tsv = 5ac39fc17df7ffee939696f13b679da5
+  OK   md5 sankoff52.json = 4ec0dd2b606cded9bfba76ff68ab7789
+  OK   md5 fixed15.nwk = 517379441a8820c0e194368e884ae37c
+  OK   md5 taxon_aliases.tsv = 31fcf59b490c99858e00d0344f043611
+  OK   md5 timetree_substitutes.tsv = f8f9b2fbc048a881617ce504be381ffe
+  OK   alignment has 15 sequences
+  OK   alignment length is one value and a multiple of 3
+  OK   alignment names = leaves of fixed15.nwk
+  info alignment: 15 seqs x 6906 nt (2302 codons)
+  OK   tree52 has 52 leaves
+  OK   tree52 leaves = ledger species
+  OK   tree52 is bifurcating
+  OK   tree52 has 51 internal nodes, all named, unique
+  OK   sankoff52.json taxa = 52
+  OK   sankoff52.json internal-node names = tree52 internal-node names
+  OK   sankoff52.json position-5 key nodes cover the report nodes or the all-K flag does
+  OK   ledger net = charge recomputed from the decapeptide (52 rows)
+  OK   ledger net within -1..+4 and all 6 states observed
+  OK   ledger pos5 = 5th residue of the decapeptide
+  info position 5: K in 24 taxa, not-K in 28
+  OK   the 10 report nodes exist in tree52
+  OK   labelled tree FG: 2 tags, all on the intended tips
+  info FG: (elephantshark,(paddlefish,((platypus{Foreground},echidna_sb{Foreground}),(opossum,((human,(mouse,beaver)),((shrew,starnose_mole),(dog,(orcinus,(sotalia,(tursiops,delphinus))))))))));
+  OK   labelled tree CONF: 3 tags, all on the intended tips
+  info CONF: (elephantshark,(paddlefish,((platypus,echidna_sb),(opossum,((human,(mouse,beaver{Foreground})),((shrew{Foreground},starnose_mole{Foreground}),(dog,(orcinus,(sotalia,(tursiops,delphinus))))))))));
+  OK   labelled tree RELAX: 1 tags, all on the intended tips
+  info RELAX: (elephantshark,(paddlefish,((platypus,echidna_sb{Test}),(opossum,((human,(mouse,beaver)),((shrew,starnose_mole),(dog,(orcinus,(sotalia,(tursiops,delphinus))))))))));
+  info version hyphy: HYPHY 2.5.101(MP) for Darwin on arm64 ARM Neon SIMD zlib (v1.3.2)
+  info version R: R version 4.4.3 (2025-02-28)
+  info version phytools: 2.5.2
+  info version ape: 5.8.1
+  info version python: 3.12.16
+  info version numpy/scipy: 2.5.5 1.18.1
+  info version datasets: datasets version: 18.41.1
+  info version uname: Darwin 25.6.0 arm64
+GUARD_SUMMARY stage=10_check_inputs run=24 skip=0 fail=0 na=0 total=24

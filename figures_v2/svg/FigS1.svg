@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="758" viewBox="0 0 1400 758" font-family="Arial, Helvetica, sans-serif"><rect width="1400" height="758" fill="#ffffff"/>
+<text x="456" y="76" font-size="21" fill="#1A1A1A" text-anchor="end">Brain — cerebellar hemisphere</text>
+<rect x="470" y="57" width="560.0" height="20" fill="#0B3EA8"/>
+<text x="1042.0" y="75" font-size="20" fill="#1A1A1A">2.8%</text>
+<text x="1220" y="75" font-size="19" fill="#8A9099">7 / 250</text>
+<text x="456" y="122" font-size="21" fill="#1A1A1A" text-anchor="end">Brain — hippocampus</text>
+<rect x="470" y="103" width="360.0" height="20" fill="#0B3EA8"/>
+<text x="842.0" y="121" font-size="20" fill="#1A1A1A">1.8%</text>
+<text x="1220" y="121" font-size="19" fill="#8A9099">4 / 220</text>
+<text x="456" y="168" font-size="21" fill="#1A1A1A" text-anchor="end">Brain — cerebellum</text>
+<rect x="470" y="149" width="360.0" height="20" fill="#0B3EA8"/>
+<text x="842.0" y="167" font-size="20" fill="#1A1A1A">1.8%</text>
+<text x="1220" y="167" font-size="19" fill="#8A9099">5 / 285</text>
+<text x="456" y="214" font-size="21" fill="#1A1A1A" text-anchor="end">Brain — frontal cortex (BA9)</text>
+<rect x="470" y="195" width="260.0" height="20" fill="#0B3EA8"/>
+<text x="742.0" y="213" font-size="20" fill="#1A1A1A">1.3%</text>
+<text x="1220" y="213" font-size="19" fill="#8A9099">3 / 224</text>
+<text x="456" y="260" font-size="21" fill="#1A1A1A" text-anchor="end">Small intestine — terminal ileum</text>
+<rect x="470" y="241" width="200.0" height="20" fill="#8A9099"/>
+<text x="682.0" y="259" font-size="20" fill="#1A1A1A">1.0%</text>
+<text x="1220" y="259" font-size="19" fill="#8A9099">2 / 193</text>
+<text x="456" y="306" font-size="21" fill="#1A1A1A" text-anchor="end">Brain — anterior cingulate (BA24)</text>
+<rect x="470" y="287" width="200.0" height="20" fill="#0B3EA8"/>
+<text x="682.0" y="305" font-size="20" fill="#1A1A1A">1.0%</text>
+<text x="1220" y="305" font-size="19" fill="#8A9099">2 / 201</text>
+<text x="456" y="352" font-size="21" fill="#1A1A1A" text-anchor="end">Brain — putamen</text>
+<rect x="470" y="333" width="180.0" height="20" fill="#0B3EA8"/>
+<text x="662.0" y="351" font-size="20" fill="#1A1A1A">0.9%</text>
+<text x="1220" y="351" font-size="19" fill="#8A9099">2 / 221</text>
+<text x="456" y="398" font-size="21" fill="#1A1A1A" text-anchor="end">Testis</text>
+<rect x="470" y="379" width="140.0" height="20" fill="#8A9099"/>
+<text x="622.0" y="397" font-size="20" fill="#1A1A1A">0.7%</text>
+<text x="1220" y="397" font-size="19" fill="#8A9099">3 / 410</text>
+<text x="456" y="444" font-size="21" fill="#1A1A1A" text-anchor="end">Heart — atrial appendage</text>
+<rect x="470" y="425" width="80.0" height="20" fill="#8A9099"/>
+<text x="562.0" y="443" font-size="20" fill="#1A1A1A">0.4%</text>
+<text x="1220" y="443" font-size="19" fill="#8A9099">2 / 450</text>
+<text x="456" y="490" font-size="21" fill="#1A1A1A" text-anchor="end">Breast — mammary tissue</text>
+<rect x="470" y="471" width="40.0" height="20" fill="#8A9099"/>
+<text x="522.0" y="489" font-size="20" fill="#1A1A1A">0.2%</text>
+<text x="1220" y="489" font-size="19" fill="#8A9099">1 / 482</text>
+<text x="456" y="536" font-size="21" fill="#1A1A1A" text-anchor="end">Lung</text>
+<rect x="470" y="517" width="40.0" height="20" fill="#8A9099"/>
+<text x="522.0" y="535" font-size="20" fill="#1A1A1A">0.2%</text>
+<text x="1220" y="535" font-size="19" fill="#8A9099">1 / 655</text>
+<text x="456" y="582" font-size="21" fill="#1A1A1A" text-anchor="end">Nerve — tibial</text>
+<rect x="470" y="563" width="40.0" height="20" fill="#8A9099"/>
+<text x="522.0" y="581" font-size="20" fill="#1A1A1A">0.2%</text>
+<text x="1220" y="581" font-size="19" fill="#8A9099">1 / 659</text>
+<text x="456" y="628" font-size="21" fill="#1A1A1A" text-anchor="end">Muscle — skeletal</text>
+<rect x="470" y="609" width="20.0" height="20" fill="#8A9099"/>
+<text x="502.0" y="627" font-size="20" fill="#1A1A1A">0.1%</text>
+<text x="1220" y="627" font-size="19" fill="#8A9099">1 / 881</text>
+<line x1="470" y1="648" x2="1070" y2="648" stroke="#8A9099" stroke-width="1.5"/>
+<line x1="470.0" y1="648" x2="470.0" y2="656" stroke="#8A9099" stroke-width="1.5"/>
+<text x="470.0" y="678" font-size="19" fill="#8A9099" text-anchor="middle">0%</text>
+<line x1="670.0" y1="648" x2="670.0" y2="656" stroke="#8A9099" stroke-width="1.5"/>
+<text x="670.0" y="678" font-size="19" fill="#8A9099" text-anchor="middle">1%</text>
+<line x1="870.0" y1="648" x2="870.0" y2="656" stroke="#8A9099" stroke-width="1.5"/>
+<text x="870.0" y="678" font-size="19" fill="#8A9099" text-anchor="middle">2%</text>
+<line x1="1070.0" y1="648" x2="1070.0" y2="656" stroke="#8A9099" stroke-width="1.5"/>
+<text x="1070.0" y="678" font-size="19" fill="#8A9099" text-anchor="middle">3%</text>
+<text x="770.0" y="710" font-size="19" fill="#8A9099" text-anchor="middle">samples with a junction (%)</text>
+<text x="1220" y="678" font-size="19" fill="#8A9099">positive / total</text>
+<rect x="100" y="698" width="20" height="14" fill="#0B3EA8"/>
+<text x="128" y="710" font-size="19" fill="#1A1A1A">brain</text>
+<rect x="210" y="698" width="20" height="14" fill="#8A9099"/>
+<text x="238" y="710" font-size="19" fill="#1A1A1A">other tissues</text>
+</svg>

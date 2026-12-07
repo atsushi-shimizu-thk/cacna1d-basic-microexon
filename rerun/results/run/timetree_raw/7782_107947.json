@@ -1,0 +1,257 @@
+{
+    "taxon_a": "little skate",
+    "taxon_b": "chain catshark",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 1701,
+            "pubmed_id": 19029191,
+            "ref_id": null,
+            "author": "Hallstr\u00f6m",
+            "title": "Gnathostome phylogenomics utilizing lungfish EST sequences.",
+            "year": 2009,
+            "time": 301.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 393,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2100,
+            "pubmed_id": 20551041,
+            "ref_id": null,
+            "author": "Inoue",
+            "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+            "year": 2010,
+            "time": 281,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2809,
+            "pubmed_id": 22558409,
+            "ref_id": null,
+            "author": "Chen",
+            "title": "Basal jawed vertebrate phylogenomics using transcriptomic data from Solexa sequencing.",
+            "year": 2012,
+            "time": 263.83,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2064,
+            "pubmed_id": 22209858,
+            "ref_id": null,
+            "author": "Aschliman",
+            "title": "Body plan convergence in the evolution of skates and rays (Chondrichthyes: Batoidea).",
+            "year": 2012,
+            "time": 213.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2226,
+            "pubmed_id": null,
+            "ref_id": "Licht2012a",
+            "author": "Licht",
+            "title": "Contribution to the molecular phylogenetic analysis of extant holocephalan fishes (Holocephali, Chimaeriformes)",
+            "year": 2012,
+            "time": 263.76,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 343.02,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 249.47,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4880,
+            "pubmed_id": 33887481,
+            "ref_id": null,
+            "author": "Tims",
+            "title": "A fossil-calibrated time-tree of all Australian freshwater fishes",
+            "year": 2021,
+            "time": 219.67,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4833,
+            "pubmed_id": 36595684,
+            "ref_id": null,
+            "author": "Cassemiro",
+            "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+            "year": 2023,
+            "time": 276.85,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5462,
+            "pubmed_id": 39711580,
+            "ref_id": null,
+            "author": "Tagliacollo",
+            "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+            "year": 2024,
+            "time": 276.85,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 30475,
+    "taxon_b_id": 107947,
+    "scientific_name_a": "Leucoraja erinaceus",
+    "scientific_name_b": "Scyliorhinus retifer",
+    "common_name_a": "little skate",
+    "common_name_b": "chain catshark",
+    "sum_simple_mol_time": 273.30748865715907,
+    "sum_median_time": 276.8482,
+    "ncbi_crown": {
+        "scientific_name": "Elasmobranchii",
+        "taxon_id": 7778,
+        "precomputed_age": 273.30748865715907,
+        "adjusted_age": 273.30749,
+        "precomputed_ci_low": 243.66158944063497,
+        "precomputed_ci_high": 302.9533878736832,
+        "hit_records": [
+            {
+                "citation_num": 5462,
+                "pubmed_id": 39711580,
+                "ref_id": null,
+                "author": "Tagliacollo",
+                "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+                "year": 2024,
+                "time": 276.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4833,
+                "pubmed_id": 36595684,
+                "ref_id": null,
+                "author": "Cassemiro",
+                "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+                "year": 2023,
+                "time": 276.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4880,
+                "pubmed_id": 33887481,
+                "ref_id": null,
+                "author": "Tims",
+                "title": "A fossil-calibrated time-tree of all Australian freshwater fishes",
+                "year": 2021,
+                "time": 219.67,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 343.02,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 249.47,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2809,
+                "pubmed_id": 22558409,
+                "ref_id": null,
+                "author": "Chen",
+                "title": "Basal jawed vertebrate phylogenomics using transcriptomic data from Solexa sequencing.",
+                "year": 2012,
+                "time": 263.83,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2064,
+                "pubmed_id": 22209858,
+                "ref_id": null,
+                "author": "Aschliman",
+                "title": "Body plan convergence in the evolution of skates and rays (Chondrichthyes: Batoidea).",
+                "year": 2012,
+                "time": 213.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2226,
+                "pubmed_id": null,
+                "ref_id": "Licht2012a",
+                "author": "Licht",
+                "title": "Contribution to the molecular phylogenetic analysis of extant holocephalan fishes (Holocephali, Chimaeriformes)",
+                "year": 2012,
+                "time": 263.76,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2100,
+                "pubmed_id": 20551041,
+                "ref_id": null,
+                "author": "Inoue",
+                "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+                "year": 2010,
+                "time": 281,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1701,
+                "pubmed_id": 19029191,
+                "ref_id": null,
+                "author": "Hallstr\u00f6m",
+                "title": "Gnathostome phylogenomics utilizing lungfish EST sequences.",
+                "year": 2009,
+                "time": 301.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 393,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 11,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=7782&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=107947&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{276.8482,393,301.4,263.8282206,249.467,213.4,281,263.7608,343.0167,219.66773,276.8482}",
+        "precomputed_age": 273.30748865715907,
+        "precomputed_ci_low": 243.66158944063497,
+        "precomputed_ci_high": 302.9533878736832,
+        "adjusted_age": 273.30749
+    },
+    "version": 20260820
+}

@@ -1,0 +1,477 @@
+{
+    "taxon_a": "coelacanth",
+    "taxon_b": "axolotl",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 2086,
+            "pubmed_id": 17118581,
+            "ref_id": null,
+            "author": "Kumazawa",
+            "title": "Mitochondrial genomes from major lizard families suggest their phylogenetic relationships and ancient radiations.",
+            "year": 2007,
+            "time": 429.99,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1624,
+            "pubmed_id": 18670139,
+            "ref_id": null,
+            "author": "Amer",
+            "title": "Timing of a mtDNA gene rearrangement and intercontinental dispersal of varanid lizards.",
+            "year": 2008,
+            "time": 351,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1294,
+            "pubmed_id": 18651942,
+            "ref_id": null,
+            "author": "Azuma",
+            "title": "Mitogenomic evaluation of the historical biogeography of cichlids toward reliable dating of teleostean divergences.",
+            "year": 2008,
+            "time": 392,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 299.83,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2157,
+            "pubmed_id": 19664233,
+            "ref_id": null,
+            "author": "Santini",
+            "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+            "year": 2009,
+            "time": 409.48,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1245,
+            "pubmed_id": 18598742,
+            "ref_id": null,
+            "author": "Okajima",
+            "title": "Mitogenomic perspectives into iguanid phylogeny and biogeography: Gondwanan vicariance for the origin of Madagascan oplurines.",
+            "year": 2009,
+            "time": 424.19,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1238,
+            "pubmed_id": 19595776,
+            "ref_id": null,
+            "author": "Zhang",
+            "title": "Higher-level salamander relationships and divergence dates inferred from complete mitochondrial genomes.",
+            "year": 2009,
+            "time": 415,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1237,
+            "pubmed_id": 19586967,
+            "ref_id": null,
+            "author": "Setiamarga",
+            "title": "Divergence time of the two regional medaka populations in Japan as a new time scale for comparative genomics of vertebrates.",
+            "year": 2009,
+            "time": 433.28,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1159,
+            "pubmed_id": 20399871,
+            "ref_id": null,
+            "author": "San Mauro",
+            "title": "A multilocus timescale for the origin of extant amphibians.",
+            "year": 2010,
+            "time": 474.63,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1246,
+            "pubmed_id": 20465814,
+            "ref_id": null,
+            "author": "Okajima",
+            "title": "Mitochondrial genomes of acrodont lizards: timing of gene rearrangements and phylogenetic and biogeographic implications.",
+            "year": 2010,
+            "time": 406.76,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1247,
+            "pubmed_id": 20525629,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+            "year": 2010,
+            "time": 335.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1935,
+            "pubmed_id": null,
+            "ref_id": "Sudarto2010a",
+            "author": "Sudarto",
+            "title": "Mitochondrial genomic divergence in coelacanths (Latimeria): slow rate of evolution or recent speciation?",
+            "year": 2010,
+            "time": 414,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1421,
+            "pubmed_id": 21693066,
+            "ref_id": null,
+            "author": "Nakatani",
+            "title": "Evolutionary history of Otophysi (Teleostei), a major clade of the modern freshwater fishes: Pangaean origin and Mesozoic radiation.",
+            "year": 2011,
+            "time": 417.33,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1519,
+            "pubmed_id": 21849321,
+            "ref_id": null,
+            "author": "Johnson",
+            "title": "A 'living fossil' eel (Anguilliformes: Protanguillidae, fam. nov.) from an undersea cave in Palau.",
+            "year": 2012,
+            "time": 396.92,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3206,
+            "pubmed_id": 23653398,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "The tree of life and a new classification of bony fishes.",
+            "year": 2013,
+            "time": 410.66,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2823,
+            "pubmed_id": 12396585,
+            "ref_id": null,
+            "author": "Aris-Brosou",
+            "title": "Effects of models of rate evolution on estimation of divergence dates with special reference to the metazoan 18S ribosomal RNA phylogeny.",
+            "year": 2013,
+            "time": 415,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3574,
+            "pubmed_id": 25808114,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+            "year": 2015,
+            "time": 409.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4586,
+            "pubmed_id": 28673970,
+            "ref_id": null,
+            "author": "Feng",
+            "title": "Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary.",
+            "year": 2017,
+            "time": 432.24,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 391.44,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4425,
+            "pubmed_id": 29760103,
+            "ref_id": null,
+            "author": "Hughes",
+            "title": "Comprehensive phylogeny of ray-finned fishes (Actinopterygii) based on transcriptomic and genomic data.",
+            "year": 2018,
+            "time": 425.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4741,
+            "pubmed_id": 32359157,
+            "ref_id": null,
+            "author": "Hime",
+            "title": "Phylogenomics Reveals Ancient Gene Tree Discordance in the Amphibian Tree of Life",
+            "year": 2020,
+            "time": 430.57,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5452,
+            "pubmed_id": 39681150,
+            "ref_id": null,
+            "author": "Stewart",
+            "title": "A time-calibrated salamander phylogeny including 765 species and 503 genes",
+            "year": 2024,
+            "time": 427.84,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 7897,
+    "taxon_b_id": 8296,
+    "scientific_name_a": "Latimeria chalumnae",
+    "scientific_name_b": "Ambystoma mexicanum",
+    "common_name_a": "coelacanth",
+    "common_name_b": "axolotl",
+    "sum_simple_mol_time": 412.46113625971003,
+    "sum_median_time": 414.5,
+    "ncbi_crown": {
+        "scientific_name": "Sarcopterygii",
+        "taxon_id": 8287,
+        "precomputed_age": 412.46113625971003,
+        "adjusted_age": 412.46114,
+        "precomputed_ci_low": 403.6755101535166,
+        "precomputed_ci_high": 421.24676236590346,
+        "hit_records": [
+            {
+                "citation_num": 5452,
+                "pubmed_id": 39681150,
+                "ref_id": null,
+                "author": "Stewart",
+                "title": "A time-calibrated salamander phylogeny including 765 species and 503 genes",
+                "year": 2024,
+                "time": 427.84,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4741,
+                "pubmed_id": 32359157,
+                "ref_id": null,
+                "author": "Hime",
+                "title": "Phylogenomics Reveals Ancient Gene Tree Discordance in the Amphibian Tree of Life",
+                "year": 2020,
+                "time": 430.57,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 391.44,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4425,
+                "pubmed_id": 29760103,
+                "ref_id": null,
+                "author": "Hughes",
+                "title": "Comprehensive phylogeny of ray-finned fishes (Actinopterygii) based on transcriptomic and genomic data.",
+                "year": 2018,
+                "time": 425.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4586,
+                "pubmed_id": 28673970,
+                "ref_id": null,
+                "author": "Feng",
+                "title": "Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary.",
+                "year": 2017,
+                "time": 432.24,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3574,
+                "pubmed_id": 25808114,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+                "year": 2015,
+                "time": 409.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3206,
+                "pubmed_id": 23653398,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "The tree of life and a new classification of bony fishes.",
+                "year": 2013,
+                "time": 410.66,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2823,
+                "pubmed_id": 12396585,
+                "ref_id": null,
+                "author": "Aris-Brosou",
+                "title": "Effects of models of rate evolution on estimation of divergence dates with special reference to the metazoan 18S ribosomal RNA phylogeny.",
+                "year": 2013,
+                "time": 415,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1519,
+                "pubmed_id": 21849321,
+                "ref_id": null,
+                "author": "Johnson",
+                "title": "A 'living fossil' eel (Anguilliformes: Protanguillidae, fam. nov.) from an undersea cave in Palau.",
+                "year": 2012,
+                "time": 396.92,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1421,
+                "pubmed_id": 21693066,
+                "ref_id": null,
+                "author": "Nakatani",
+                "title": "Evolutionary history of Otophysi (Teleostei), a major clade of the modern freshwater fishes: Pangaean origin and Mesozoic radiation.",
+                "year": 2011,
+                "time": 417.33,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1159,
+                "pubmed_id": 20399871,
+                "ref_id": null,
+                "author": "San Mauro",
+                "title": "A multilocus timescale for the origin of extant amphibians.",
+                "year": 2010,
+                "time": 474.63,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1246,
+                "pubmed_id": 20465814,
+                "ref_id": null,
+                "author": "Okajima",
+                "title": "Mitochondrial genomes of acrodont lizards: timing of gene rearrangements and phylogenetic and biogeographic implications.",
+                "year": 2010,
+                "time": 406.76,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1247,
+                "pubmed_id": 20525629,
+                "ref_id": null,
+                "author": "Pyron",
+                "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+                "year": 2010,
+                "time": 335.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1935,
+                "pubmed_id": null,
+                "ref_id": "Sudarto2010a",
+                "author": "Sudarto",
+                "title": "Mitochondrial genomic divergence in coelacanths (Latimeria): slow rate of evolution or recent speciation?",
+                "year": 2010,
+                "time": 414,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 299.83,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2157,
+                "pubmed_id": 19664233,
+                "ref_id": null,
+                "author": "Santini",
+                "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+                "year": 2009,
+                "time": 409.48,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1245,
+                "pubmed_id": 18598742,
+                "ref_id": null,
+                "author": "Okajima",
+                "title": "Mitogenomic perspectives into iguanid phylogeny and biogeography: Gondwanan vicariance for the origin of Madagascan oplurines.",
+                "year": 2009,
+                "time": 424.19,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1238,
+                "pubmed_id": 19595776,
+                "ref_id": null,
+                "author": "Zhang",
+                "title": "Higher-level salamander relationships and divergence dates inferred from complete mitochondrial genomes.",
+                "year": 2009,
+                "time": 415,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1237,
+                "pubmed_id": 19586967,
+                "ref_id": null,
+                "author": "Setiamarga",
+                "title": "Divergence time of the two regional medaka populations in Japan as a new time scale for comparative genomics of vertebrates.",
+                "year": 2009,
+                "time": 433.28,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1624,
+                "pubmed_id": 18670139,
+                "ref_id": null,
+                "author": "Amer",
+                "title": "Timing of a mtDNA gene rearrangement and intercontinental dispersal of varanid lizards.",
+                "year": 2008,
+                "time": 351,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1294,
+                "pubmed_id": 18651942,
+                "ref_id": null,
+                "author": "Azuma",
+                "title": "Mitogenomic evaluation of the historical biogeography of cichlids toward reliable dating of teleostean divergences.",
+                "year": 2008,
+                "time": 392,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2086,
+                "pubmed_id": 17118581,
+                "ref_id": null,
+                "author": "Kumazawa",
+                "title": "Mitochondrial genomes from major lizard families suggest their phylogenetic relationships and ancient radiations.",
+                "year": 2007,
+                "time": 429.99,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 22,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=7897&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=8296&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{474.63,430.568,427.83836,415,432.2435,424.19,406.759,351,429.99489,391.438,415,410.66,409.4,425.697,414,335.295,409.479,299.8319,433.279,392,417.33,396.92}",
+        "precomputed_age": 412.46113625971003,
+        "precomputed_ci_low": 403.6755101535166,
+        "precomputed_ci_high": 421.24676236590346,
+        "adjusted_age": 412.46114
+    },
+    "version": 20260820
+}

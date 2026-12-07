@@ -1,0 +1,997 @@
+{
+    "taxon_a": "rock pigeon",
+    "taxon_b": "chicken",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 167,
+            "pubmed_id": 11158379,
+            "ref_id": null,
+            "author": "van Tuinen",
+            "title": "Calibration of avian molecular clocks.",
+            "year": 2001,
+            "time": 101.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 136,
+            "pubmed_id": 11958716,
+            "ref_id": null,
+            "author": "Paton",
+            "title": "Complete mitochondrial DNA genome sequences show that modern birds are not descended from transitional shorebirds.",
+            "year": 2002,
+            "time": 100,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 76,
+            "pubmed_id": 16774978,
+            "ref_id": null,
+            "author": "Pereira",
+            "title": "A mitogenomic timescale for birds detects variable phylogenetic rates of molecular evolution and refutes the standard molecular clock.",
+            "year": 2006,
+            "time": 122.2,
+            "tree_count": 19
+        },
+        {
+            "citation_num": 126,
+            "pubmed_id": 17148284,
+            "ref_id": null,
+            "author": "Ericson",
+            "title": "Diversification of Neoaves: integration of molecular sequence data and fossils.",
+            "year": 2006,
+            "time": 96,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 7,
+            "pubmed_id": 16533822,
+            "ref_id": null,
+            "author": "Slack",
+            "title": "Early penguin fossils, plus mitochondrial genomes, calibrate avian evolution.",
+            "year": 2006,
+            "time": 89.8,
+            "tree_count": 9
+        },
+        {
+            "citation_num": 720,
+            "pubmed_id": 17284401,
+            "ref_id": null,
+            "author": "Baker",
+            "title": "Phylogenetic relationships and divergence times of Charadriiformes genera: multigene evidence for the Cretaceous origin of at least 14 clades of shorebirds.",
+            "year": 2007,
+            "time": 122,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 653,
+            "pubmed_id": 17654361,
+            "ref_id": null,
+            "author": "Hugall",
+            "title": "Calibration choice, rate smoothing, and the pattern of tetrapod diversification according to the long nuclear gene RAG-1.",
+            "year": 2007,
+            "time": 87,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 711,
+            "pubmed_id": 17389215,
+            "ref_id": null,
+            "author": "Brown",
+            "title": "Nuclear DNA does not reconcile 'rocks' and 'clocks' in Neoaves: a comment on Ericson et al.",
+            "year": 2007,
+            "time": 125,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2086,
+            "pubmed_id": 17118581,
+            "ref_id": null,
+            "author": "Kumazawa",
+            "title": "Mitochondrial genomes from major lizard families suggest their phylogenetic relationships and ancient radiations.",
+            "year": 2007,
+            "time": 128.82,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 660,
+            "pubmed_id": 18191344,
+            "ref_id": null,
+            "author": "Chojnowski",
+            "title": "Introns outperform exons in analyses of basal avian phylogeny using clathrin heavy chain genes.",
+            "year": 2008,
+            "time": 87,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 714,
+            "pubmed_id": 18226223,
+            "ref_id": null,
+            "author": "Brown",
+            "title": "Strong mitochondrial DNA support for a Cretaceous origin of modern avian lineages.",
+            "year": 2008,
+            "time": 126,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1245,
+            "pubmed_id": 18598742,
+            "ref_id": null,
+            "author": "Okajima",
+            "title": "Mitogenomic perspectives into iguanid phylogeny and biogeography: Gondwanan vicariance for the origin of Madagascan oplurines.",
+            "year": 2009,
+            "time": 121.86,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 105,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 92.46,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1217,
+            "pubmed_id": null,
+            "ref_id": "Njabo2009a",
+            "author": "Njabo",
+            "title": "Origin of Bannerman's Turaco Tauraco bannermani in relation to historical climate change and the distribution of West African montane forests",
+            "year": 2009,
+            "time": 86.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1247,
+            "pubmed_id": 20525629,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+            "year": 2010,
+            "time": 77.09,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 959,
+            "pubmed_id": 20525622,
+            "ref_id": null,
+            "author": "Phillips",
+            "title": "Tinamous and moa flock together: mitochondrial genome sequence analysis reveals independent losses of flight among ratites.",
+            "year": 2010,
+            "time": 85.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1938,
+            "pubmed_id": 21156082,
+            "ref_id": null,
+            "author": "Subramanian",
+            "title": "Next generation sequencing and analysis of a conserved transcriptome of New Zealand's kiwi.",
+            "year": 2010,
+            "time": 120,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 81.07,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1366,
+            "pubmed_id": 21419232,
+            "ref_id": null,
+            "author": "White",
+            "title": "The evolutionary history of cockatoos (Aves: Psittaciformes: Cacatuidae).",
+            "year": 2011,
+            "time": 95.24,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 1565,
+            "pubmed_id": 21612607,
+            "ref_id": null,
+            "author": "Braun",
+            "title": "Homoplastic microinversions and the avian tree of life.",
+            "year": 2011,
+            "time": 121.99,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2893,
+            "pubmed_id": 22977150,
+            "ref_id": null,
+            "author": "Haddrath",
+            "title": "Multiple nuclear genes and retroposons support vicariance and dispersal of the palaeognaths, and an Early Cretaceous origin of modern birds.",
+            "year": 2012,
+            "time": 106,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2412,
+            "pubmed_id": 22720083,
+            "ref_id": null,
+            "author": "Shen",
+            "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+            "year": 2012,
+            "time": 106.85,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2414,
+            "pubmed_id": 22431616,
+            "ref_id": null,
+            "author": "Crottini",
+            "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+            "year": 2012,
+            "time": 81.61,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3108,
+            "pubmed_id": 23562800,
+            "ref_id": null,
+            "author": "Gibb",
+            "title": "Beyond phylogeny: pelecaniform and ciconiiform birds, and long-term niche stability.",
+            "year": 2013,
+            "time": 90.84,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2823,
+            "pubmed_id": 12396585,
+            "ref_id": null,
+            "author": "Aris-Brosou",
+            "title": "Effects of models of rate evolution on estimation of divergence dates with special reference to the metazoan 18S ribosomal RNA phylogeny.",
+            "year": 2013,
+            "time": 135,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3250,
+            "pubmed_id": null,
+            "ref_id": "Quintero2013a",
+            "author": "Quintero",
+            "title": "The Andean Hapalopsittaca parrots (Psittacidae, Aves): an example of montane-tropical lowland vicariance",
+            "year": 2013,
+            "time": 83.2,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 3274,
+            "pubmed_id": 23624526,
+            "ref_id": null,
+            "author": "Wang",
+            "title": "The draft genomes of soft-shell turtle and green sea turtle yield insights into the development and evolution of the turtle-specific body plan.",
+            "year": 2013,
+            "time": 76.69,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3550,
+            "pubmed_id": 25685620,
+            "ref_id": null,
+            "author": "Roquet",
+            "title": "One tree to link them all: a phylogenetic dataset for the European tetrapoda.",
+            "year": 2014,
+            "time": 126,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 3516,
+            "pubmed_id": 25504713,
+            "ref_id": null,
+            "author": "Jarvis",
+            "title": "Whole-genome analyses resolve early branches in the tree of life of modern birds.",
+            "year": 2014,
+            "time": 88.57,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4192,
+            "pubmed_id": 24776798,
+            "ref_id": null,
+            "author": "Price",
+            "title": "Niche filling slows the diversification of Himalayan songbirds.",
+            "year": 2014,
+            "time": 92.88,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3416,
+            "pubmed_id": 24855267,
+            "ref_id": null,
+            "author": "Mitchell",
+            "title": "Ancient DNA reveals elephant birds and kiwi are sister taxa and clarifies ratite bird evolution.",
+            "year": 2014,
+            "time": 88.92,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3267,
+            "pubmed_id": 26444237,
+            "ref_id": null,
+            "author": "Prum",
+            "title": "A comprehensive phylogeny of birds (Aves) using targeted next-generation DNA sequencing.",
+            "year": 2015,
+            "time": 71.86,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3926,
+            "pubmed_id": null,
+            "ref_id": "Song2015a",
+            "author": "Song",
+            "title": "The complete mitochondrial genome of Accipiter virgatus and evolutionary history of the pseudo-control regions in Falconiformes",
+            "year": 2015,
+            "time": 84,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3732,
+            "pubmed_id": 26824065,
+            "ref_id": null,
+            "author": "Claramunt",
+            "title": "A new time tree reveals Earth history's imprint on the evolution of modern birds.",
+            "year": 2015,
+            "time": 85.19,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5641,
+            "pubmed_id": null,
+            "ref_id": "Ksepka2015a",
+            "author": "Ksepka",
+            "title": "AVIAN DIVERSIFICATION PATTERNS ACROSS THE K-PG BOUNDARY: INFLUENCE OF CALIBRATIONS, DATASETS, AND MODEL MISSPECIFICATION",
+            "year": 2015,
+            "time": 98.68,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4570,
+            "pubmed_id": 27782796,
+            "ref_id": null,
+            "author": "Soares",
+            "title": "Complete mitochondrial genomes of living and extinct pigeons revise the timing of the columbiform radiation.",
+            "year": 2016,
+            "time": 67.97,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4244,
+            "pubmed_id": 27601346,
+            "ref_id": null,
+            "author": "Johnson",
+            "title": "Multi-locus phylogenetic inference among New World Vultures (Aves: Cathartidae).",
+            "year": 2016,
+            "time": 126.76,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4579,
+            "pubmed_id": 28089793,
+            "ref_id": null,
+            "author": "Grealy",
+            "title": "Eggshell palaeogenomics: Palaeognath evolutionary history revealed through ancient nuclear and mitochondrial DNA from Madagascan elephant bird (Aepyornis sp.) eggshell.",
+            "year": 2017,
+            "time": 85.15,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 111.31,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 79.63,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4450,
+            "pubmed_id": null,
+            "ref_id": "Laurin2018a",
+            "author": "Laurin",
+            "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+            "year": 2022,
+            "time": 71.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4839,
+            "pubmed_id": null,
+            "ref_id": "Selvatti2022a",
+            "author": "Selvatti",
+            "title": "Southern hemisphere tectonics in the Cenozoic shaped the pantropical distribution of parrots and passerines",
+            "year": 2022,
+            "time": 85.73,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5292,
+            "pubmed_id": 38205241,
+            "ref_id": null,
+            "author": "Wang",
+            "title": "Insights into the adaptive evolution of chromosome and essential traits through chromosome-level genome assembly of Gekko japonicus",
+            "year": 2023,
+            "time": 99.71,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5368,
+            "pubmed_id": 39031594,
+            "ref_id": null,
+            "author": "Gable",
+            "title": "Differential Conservation and Loss of Chicken Repeat 1 (CR1) Retrotransposons in Squamates Reveal Lineage-Specific Genome Dynamics Across Reptiles",
+            "year": 2024,
+            "time": 215.61,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5333,
+            "pubmed_id": 38658744,
+            "ref_id": null,
+            "author": "Buthasane",
+            "title": "Comprehensive genome assembly reveals genetic diversity and carcass consumption insights in critically endangered Asian king vultures",
+            "year": 2024,
+            "time": 91.98,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4955,
+            "pubmed_id": 38560995,
+            "ref_id": null,
+            "author": "Stiller",
+            "title": "Complexity of avian evolution revealed by family-level genomes",
+            "year": 2024,
+            "time": 88.43,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 76.57,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 8932,
+    "taxon_b_id": 9031,
+    "scientific_name_a": "Columba livia",
+    "scientific_name_b": "Gallus gallus",
+    "common_name_a": "rock pigeon",
+    "common_name_b": "chicken",
+    "sum_simple_mol_time": 96.40669571614288,
+    "sum_median_time": 92.217825,
+    "ncbi_crown": {
+        "scientific_name": "Neognathae",
+        "taxon_id": 8825,
+        "precomputed_age": 96.40669571614288,
+        "adjusted_age": 96.4067,
+        "precomputed_ci_low": 90.20486959912388,
+        "precomputed_ci_high": 102.60852183316187,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 76.57,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5368,
+                "pubmed_id": 39031594,
+                "ref_id": null,
+                "author": "Gable",
+                "title": "Differential Conservation and Loss of Chicken Repeat 1 (CR1) Retrotransposons in Squamates Reveal Lineage-Specific Genome Dynamics Across Reptiles",
+                "year": 2024,
+                "time": 215.61,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5333,
+                "pubmed_id": 38658744,
+                "ref_id": null,
+                "author": "Buthasane",
+                "title": "Comprehensive genome assembly reveals genetic diversity and carcass consumption insights in critically endangered Asian king vultures",
+                "year": 2024,
+                "time": 91.98,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4955,
+                "pubmed_id": 38560995,
+                "ref_id": null,
+                "author": "Stiller",
+                "title": "Complexity of avian evolution revealed by family-level genomes",
+                "year": 2024,
+                "time": 88.43,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5292,
+                "pubmed_id": 38205241,
+                "ref_id": null,
+                "author": "Wang",
+                "title": "Insights into the adaptive evolution of chromosome and essential traits through chromosome-level genome assembly of Gekko japonicus",
+                "year": 2023,
+                "time": 99.71,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4450,
+                "pubmed_id": null,
+                "ref_id": "Laurin2018a",
+                "author": "Laurin",
+                "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+                "year": 2022,
+                "time": 71.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4839,
+                "pubmed_id": null,
+                "ref_id": "Selvatti2022a",
+                "author": "Selvatti",
+                "title": "Southern hemisphere tectonics in the Cenozoic shaped the pantropical distribution of parrots and passerines",
+                "year": 2022,
+                "time": 85.73,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 111.31,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 79.63,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4579,
+                "pubmed_id": 28089793,
+                "ref_id": null,
+                "author": "Grealy",
+                "title": "Eggshell palaeogenomics: Palaeognath evolutionary history revealed through ancient nuclear and mitochondrial DNA from Madagascan elephant bird (Aepyornis sp.) eggshell.",
+                "year": 2017,
+                "time": 85.15,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4570,
+                "pubmed_id": 27782796,
+                "ref_id": null,
+                "author": "Soares",
+                "title": "Complete mitochondrial genomes of living and extinct pigeons revise the timing of the columbiform radiation.",
+                "year": 2016,
+                "time": 67.97,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4244,
+                "pubmed_id": 27601346,
+                "ref_id": null,
+                "author": "Johnson",
+                "title": "Multi-locus phylogenetic inference among New World Vultures (Aves: Cathartidae).",
+                "year": 2016,
+                "time": 126.76,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3267,
+                "pubmed_id": 26444237,
+                "ref_id": null,
+                "author": "Prum",
+                "title": "A comprehensive phylogeny of birds (Aves) using targeted next-generation DNA sequencing.",
+                "year": 2015,
+                "time": 71.86,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3926,
+                "pubmed_id": null,
+                "ref_id": "Song2015a",
+                "author": "Song",
+                "title": "The complete mitochondrial genome of Accipiter virgatus and evolutionary history of the pseudo-control regions in Falconiformes",
+                "year": 2015,
+                "time": 84,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3732,
+                "pubmed_id": 26824065,
+                "ref_id": null,
+                "author": "Claramunt",
+                "title": "A new time tree reveals Earth history's imprint on the evolution of modern birds.",
+                "year": 2015,
+                "time": 85.19,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5641,
+                "pubmed_id": null,
+                "ref_id": "Ksepka2015a",
+                "author": "Ksepka",
+                "title": "AVIAN DIVERSIFICATION PATTERNS ACROSS THE K-PG BOUNDARY: INFLUENCE OF CALIBRATIONS, DATASETS, AND MODEL MISSPECIFICATION",
+                "year": 2015,
+                "time": 98.68,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3550,
+                "pubmed_id": 25685620,
+                "ref_id": null,
+                "author": "Roquet",
+                "title": "One tree to link them all: a phylogenetic dataset for the European tetrapoda.",
+                "year": 2014,
+                "time": 126,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 3516,
+                "pubmed_id": 25504713,
+                "ref_id": null,
+                "author": "Jarvis",
+                "title": "Whole-genome analyses resolve early branches in the tree of life of modern birds.",
+                "year": 2014,
+                "time": 88.57,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4192,
+                "pubmed_id": 24776798,
+                "ref_id": null,
+                "author": "Price",
+                "title": "Niche filling slows the diversification of Himalayan songbirds.",
+                "year": 2014,
+                "time": 92.88,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3416,
+                "pubmed_id": 24855267,
+                "ref_id": null,
+                "author": "Mitchell",
+                "title": "Ancient DNA reveals elephant birds and kiwi are sister taxa and clarifies ratite bird evolution.",
+                "year": 2014,
+                "time": 88.92,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3108,
+                "pubmed_id": 23562800,
+                "ref_id": null,
+                "author": "Gibb",
+                "title": "Beyond phylogeny: pelecaniform and ciconiiform birds, and long-term niche stability.",
+                "year": 2013,
+                "time": 90.84,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2823,
+                "pubmed_id": 12396585,
+                "ref_id": null,
+                "author": "Aris-Brosou",
+                "title": "Effects of models of rate evolution on estimation of divergence dates with special reference to the metazoan 18S ribosomal RNA phylogeny.",
+                "year": 2013,
+                "time": 135,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3250,
+                "pubmed_id": null,
+                "ref_id": "Quintero2013a",
+                "author": "Quintero",
+                "title": "The Andean Hapalopsittaca parrots (Psittacidae, Aves): an example of montane-tropical lowland vicariance",
+                "year": 2013,
+                "time": 83.2,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 3274,
+                "pubmed_id": 23624526,
+                "ref_id": null,
+                "author": "Wang",
+                "title": "The draft genomes of soft-shell turtle and green sea turtle yield insights into the development and evolution of the turtle-specific body plan.",
+                "year": 2013,
+                "time": 76.69,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2893,
+                "pubmed_id": 22977150,
+                "ref_id": null,
+                "author": "Haddrath",
+                "title": "Multiple nuclear genes and retroposons support vicariance and dispersal of the palaeognaths, and an Early Cretaceous origin of modern birds.",
+                "year": 2012,
+                "time": 106,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2412,
+                "pubmed_id": 22720083,
+                "ref_id": null,
+                "author": "Shen",
+                "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+                "year": 2012,
+                "time": 106.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2414,
+                "pubmed_id": 22431616,
+                "ref_id": null,
+                "author": "Crottini",
+                "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+                "year": 2012,
+                "time": 81.61,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 81.07,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1366,
+                "pubmed_id": 21419232,
+                "ref_id": null,
+                "author": "White",
+                "title": "The evolutionary history of cockatoos (Aves: Psittaciformes: Cacatuidae).",
+                "year": 2011,
+                "time": 95.24,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 1565,
+                "pubmed_id": 21612607,
+                "ref_id": null,
+                "author": "Braun",
+                "title": "Homoplastic microinversions and the avian tree of life.",
+                "year": 2011,
+                "time": 121.99,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1247,
+                "pubmed_id": 20525629,
+                "ref_id": null,
+                "author": "Pyron",
+                "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+                "year": 2010,
+                "time": 77.09,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 959,
+                "pubmed_id": 20525622,
+                "ref_id": null,
+                "author": "Phillips",
+                "title": "Tinamous and moa flock together: mitochondrial genome sequence analysis reveals independent losses of flight among ratites.",
+                "year": 2010,
+                "time": 85.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1938,
+                "pubmed_id": 21156082,
+                "ref_id": null,
+                "author": "Subramanian",
+                "title": "Next generation sequencing and analysis of a conserved transcriptome of New Zealand's kiwi.",
+                "year": 2010,
+                "time": 120,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1245,
+                "pubmed_id": 18598742,
+                "ref_id": null,
+                "author": "Okajima",
+                "title": "Mitogenomic perspectives into iguanid phylogeny and biogeography: Gondwanan vicariance for the origin of Madagascan oplurines.",
+                "year": 2009,
+                "time": 121.86,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 105,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 92.46,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1217,
+                "pubmed_id": null,
+                "ref_id": "Njabo2009a",
+                "author": "Njabo",
+                "title": "Origin of Bannerman's Turaco Tauraco bannermani in relation to historical climate change and the distribution of West African montane forests",
+                "year": 2009,
+                "time": 86.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 660,
+                "pubmed_id": 18191344,
+                "ref_id": null,
+                "author": "Chojnowski",
+                "title": "Introns outperform exons in analyses of basal avian phylogeny using clathrin heavy chain genes.",
+                "year": 2008,
+                "time": 87,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 714,
+                "pubmed_id": 18226223,
+                "ref_id": null,
+                "author": "Brown",
+                "title": "Strong mitochondrial DNA support for a Cretaceous origin of modern avian lineages.",
+                "year": 2008,
+                "time": 126,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 720,
+                "pubmed_id": 17284401,
+                "ref_id": null,
+                "author": "Baker",
+                "title": "Phylogenetic relationships and divergence times of Charadriiformes genera: multigene evidence for the Cretaceous origin of at least 14 clades of shorebirds.",
+                "year": 2007,
+                "time": 122,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 653,
+                "pubmed_id": 17654361,
+                "ref_id": null,
+                "author": "Hugall",
+                "title": "Calibration choice, rate smoothing, and the pattern of tetrapod diversification according to the long nuclear gene RAG-1.",
+                "year": 2007,
+                "time": 87,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 711,
+                "pubmed_id": 17389215,
+                "ref_id": null,
+                "author": "Brown",
+                "title": "Nuclear DNA does not reconcile 'rocks' and 'clocks' in Neoaves: a comment on Ericson et al.",
+                "year": 2007,
+                "time": 125,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2086,
+                "pubmed_id": 17118581,
+                "ref_id": null,
+                "author": "Kumazawa",
+                "title": "Mitochondrial genomes from major lizard families suggest their phylogenetic relationships and ancient radiations.",
+                "year": 2007,
+                "time": 128.82,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 76,
+                "pubmed_id": 16774978,
+                "ref_id": null,
+                "author": "Pereira",
+                "title": "A mitogenomic timescale for birds detects variable phylogenetic rates of molecular evolution and refutes the standard molecular clock.",
+                "year": 2006,
+                "time": 122.2,
+                "tree_count": 19
+            },
+            {
+                "citation_num": 126,
+                "pubmed_id": 17148284,
+                "ref_id": null,
+                "author": "Ericson",
+                "title": "Diversification of Neoaves: integration of molecular sequence data and fossils.",
+                "year": 2006,
+                "time": 96,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 7,
+                "pubmed_id": 16533822,
+                "ref_id": null,
+                "author": "Slack",
+                "title": "Early penguin fossils, plus mitochondrial genomes, calibrate avian evolution.",
+                "year": 2006,
+                "time": 89.8,
+                "tree_count": 9
+            },
+            {
+                "citation_num": 136,
+                "pubmed_id": 11958716,
+                "ref_id": null,
+                "author": "Paton",
+                "title": "Complete mitochondrial DNA genome sequences show that modern birds are not descended from transitional shorebirds.",
+                "year": 2002,
+                "time": 100,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 167,
+                "pubmed_id": 11158379,
+                "ref_id": null,
+                "author": "van Tuinen",
+                "title": "Calibration of avian molecular clocks.",
+                "year": 2001,
+                "time": 101.8,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 48,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=8932&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9031&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{89.8,122.2,101.8,96,125,105,86.50225,71.856645,85.18873,88.42802,76.56543,126,122,121.98831,83.2,126,215.60575,100,87,98.68266,106.85,88.92356,88.5714,92.87546,126.76408,79.6276,111.3063,71.5,85.14837,77.0853,92.45835,87,85.3,95.2416,90.83966,106,135,121.862,81.0725,120,128.82,81.6058,76.6908,84,67.96515,85.72975,99.71192,91.9773}",
+        "precomputed_age": 96.40669571614288,
+        "precomputed_ci_low": 90.20486959912388,
+        "precomputed_ci_high": 102.60852183316187,
+        "adjusted_age": 96.4067
+    },
+    "version": 20260820
+}

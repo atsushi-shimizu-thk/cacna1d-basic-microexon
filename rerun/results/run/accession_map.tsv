@@ -1,0 +1,7 @@
+species	assembly_in_Table_S1	record_found_20261119	in_listed_assembly	n_sequence_lines_in_report	source	assembly_that_contains_it
+Anolis carolinensis	GCF_035594765.1	NC_085842.1	yes	211	cached	
+Columba livia	GCF_036013475.1	NC_088611.1	yes	869	cached	
+Gallus gallus	GCF_016699485.2	NC_052543.1	yes	214	cached	
+Gallus gallus	GCF_016699485.2	NC_052584.1	no	214	cached	GCF_016700215.2
+Myotis brandtii	GCF_000412655.1	NW_005362116.1	yes	169750	cached	
+Phoca vitulina	GCF_004348235.1	NW_022589716.1	yes	5541	cached	

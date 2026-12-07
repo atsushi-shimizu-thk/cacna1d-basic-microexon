@@ -1,0 +1,6 @@
+# generated: 2026-11-19T13:43:54Z
+# output: results/run/hyphy/CACNA1D.RELAX_r06.json
+script	steps/20_hyphy.sh	mtime=1795095232	bytes=6890
+params	RELAX --test Test hyphy=HYPHY 2.5.101(MP) for Darwin on arm64 ARM Neon SIMD zlib (v1.3.2) tolerate_numerical_errors=no
+input	inputs/CACNA1D_NT.hyphy.fna	mtime=1795068742	bytes=103751
+input	results/run/hyphy/labeled/CACNA1D.RELAX.nwk	mtime=1795084380	bytes=166

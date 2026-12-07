@@ -1,0 +1,437 @@
+{
+    "taxon_a": "sperm whale",
+    "taxon_b": "pygmy sperm whale",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 164,
+            "pubmed_id": 11027333,
+            "ref_id": null,
+            "author": "Cassens",
+            "title": "Independent adaptation to riverine habitats allowed survival of ancient cetacean lineages.",
+            "year": 2000,
+            "time": 38,
+            "tree_count": 5
+        },
+        {
+            "citation_num": 25,
+            "pubmed_id": 15177677,
+            "ref_id": null,
+            "author": "Arnason",
+            "title": "Mitogenomic analyses provide new insights into cetacean origin and evolution.",
+            "year": 2004,
+            "time": 24.5,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 2440,
+            "pubmed_id": 19392714,
+            "ref_id": null,
+            "author": "Fritz",
+            "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+            "year": 2009,
+            "time": 37.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2385,
+            "pubmed_id": 20525610,
+            "ref_id": null,
+            "author": "Steeman",
+            "title": "Radiation of extant cetaceans driven by restructuring of the oceans.",
+            "year": 2009,
+            "time": 22.04,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1069,
+            "pubmed_id": 19699809,
+            "ref_id": null,
+            "author": "McGowen",
+            "title": "Divergence date estimation and a comprehensive molecular tree of extant cetaceans.",
+            "year": 2009,
+            "time": 24.21,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1568,
+            "pubmed_id": 20484243,
+            "ref_id": null,
+            "author": "Slater",
+            "title": "Diversity versus disparity and the radiation of modern cetaceans.",
+            "year": 2010,
+            "time": 25.38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1203,
+            "pubmed_id": 20795783,
+            "ref_id": null,
+            "author": "Ho",
+            "title": "Improved characterisation of among-lineage rate variation in cetacean mitogenomes using codon-partitioned relaxed clocks.",
+            "year": 2010,
+            "time": 24.31,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 25.94,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1740,
+            "pubmed_id": 22163290,
+            "ref_id": null,
+            "author": "Cunha",
+            "title": "Phylogenetic status and timescale for the diversification of Steno and Sotalia dolphins.",
+            "year": 2011,
+            "time": 23.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2420,
+            "pubmed_id": 22628470,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+            "year": 2012,
+            "time": 25.13,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1679,
+            "pubmed_id": 22226162,
+            "ref_id": null,
+            "author": "Hassanin",
+            "title": "Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes.",
+            "year": 2012,
+            "time": 22.39,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1784,
+            "pubmed_id": 21926070,
+            "ref_id": null,
+            "author": "Dornburg",
+            "title": "Relaxed clocks and inferences of heterogeneous patterns of nucleotide substitution and divergence time estimates across whales and dolphins (Mammalia: Cetacea).",
+            "year": 2012,
+            "time": 24,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2973,
+            "pubmed_id": 22896648,
+            "ref_id": null,
+            "author": "Soria-Carrasco",
+            "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+            "year": 2012,
+            "time": 25.68,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4190,
+            "pubmed_id": 24695424,
+            "ref_id": null,
+            "author": "Humphreys",
+            "title": "The evolutionary reality of higher taxa in mammals.",
+            "year": 2014,
+            "time": 15.91,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 4140,
+            "pubmed_id": null,
+            "ref_id": "Ritchie2016a",
+            "author": "Ritchie",
+            "title": "Examining the sensitivity of molecular species delimitations to the choice of mitochondrial marker",
+            "year": 2016,
+            "time": 23.66,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 4584,
+            "pubmed_id": 28637223,
+            "ref_id": null,
+            "author": "Toljagic",
+            "title": "Millions of Years Behind: Slow Adaptation of Ruminants to Grasslands.",
+            "year": 2018,
+            "time": 23.21,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 35.08,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5039,
+            "pubmed_id": 30562611,
+            "ref_id": null,
+            "author": "Zurano",
+            "title": "Cetartiodactyla: Updating a time-calibrated molecular phylogeny",
+            "year": 2019,
+            "time": 21.68,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 22.57,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 24.02,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 9755,
+    "taxon_b_id": 27615,
+    "scientific_name_a": "Physeter macrocephalus",
+    "scientific_name_b": "Kogia breviceps",
+    "common_name_a": "sperm whale",
+    "common_name_b": "pygmy sperm whale",
+    "sum_simple_mol_time": 24.23904729168635,
+    "sum_median_time": 24.116355,
+    "ncbi_crown": {
+        "scientific_name": "Physeteridae",
+        "taxon_id": 9750,
+        "precomputed_age": 24.23904729168635,
+        "adjusted_age": 24.23905,
+        "precomputed_ci_low": 23.30435995435564,
+        "precomputed_ci_high": 25.173734629017062,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 24.02,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 22.57,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5039,
+                "pubmed_id": 30562611,
+                "ref_id": null,
+                "author": "Zurano",
+                "title": "Cetartiodactyla: Updating a time-calibrated molecular phylogeny",
+                "year": 2019,
+                "time": 21.68,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4584,
+                "pubmed_id": 28637223,
+                "ref_id": null,
+                "author": "Toljagic",
+                "title": "Millions of Years Behind: Slow Adaptation of Ruminants to Grasslands.",
+                "year": 2018,
+                "time": 23.21,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 35.08,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4140,
+                "pubmed_id": null,
+                "ref_id": "Ritchie2016a",
+                "author": "Ritchie",
+                "title": "Examining the sensitivity of molecular species delimitations to the choice of mitochondrial marker",
+                "year": 2016,
+                "time": 23.66,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 4190,
+                "pubmed_id": 24695424,
+                "ref_id": null,
+                "author": "Humphreys",
+                "title": "The evolutionary reality of higher taxa in mammals.",
+                "year": 2014,
+                "time": 15.91,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 25.13,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1679,
+                "pubmed_id": 22226162,
+                "ref_id": null,
+                "author": "Hassanin",
+                "title": "Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes.",
+                "year": 2012,
+                "time": 22.39,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1784,
+                "pubmed_id": 21926070,
+                "ref_id": null,
+                "author": "Dornburg",
+                "title": "Relaxed clocks and inferences of heterogeneous patterns of nucleotide substitution and divergence time estimates across whales and dolphins (Mammalia: Cetacea).",
+                "year": 2012,
+                "time": 24,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2973,
+                "pubmed_id": 22896648,
+                "ref_id": null,
+                "author": "Soria-Carrasco",
+                "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+                "year": 2012,
+                "time": 25.68,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 25.94,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1740,
+                "pubmed_id": 22163290,
+                "ref_id": null,
+                "author": "Cunha",
+                "title": "Phylogenetic status and timescale for the diversification of Steno and Sotalia dolphins.",
+                "year": 2011,
+                "time": 23.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1568,
+                "pubmed_id": 20484243,
+                "ref_id": null,
+                "author": "Slater",
+                "title": "Diversity versus disparity and the radiation of modern cetaceans.",
+                "year": 2010,
+                "time": 25.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1203,
+                "pubmed_id": 20795783,
+                "ref_id": null,
+                "author": "Ho",
+                "title": "Improved characterisation of among-lineage rate variation in cetacean mitogenomes using codon-partitioned relaxed clocks.",
+                "year": 2010,
+                "time": 24.31,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2440,
+                "pubmed_id": 19392714,
+                "ref_id": null,
+                "author": "Fritz",
+                "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+                "year": 2009,
+                "time": 37.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2385,
+                "pubmed_id": 20525610,
+                "ref_id": null,
+                "author": "Steeman",
+                "title": "Radiation of extant cetaceans driven by restructuring of the oceans.",
+                "year": 2009,
+                "time": 22.04,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1069,
+                "pubmed_id": 19699809,
+                "ref_id": null,
+                "author": "McGowen",
+                "title": "Divergence date estimation and a comprehensive molecular tree of extant cetaceans.",
+                "year": 2009,
+                "time": 24.21,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 25,
+                "pubmed_id": 15177677,
+                "ref_id": null,
+                "author": "Arnason",
+                "title": "Mitogenomic analyses provide new insights into cetacean origin and evolution.",
+                "year": 2004,
+                "time": 24.5,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 164,
+                "pubmed_id": 11027333,
+                "ref_id": null,
+                "author": "Cassens",
+                "title": "Independent adaptation to riverine habitats allowed survival of ancient cetacean lineages.",
+                "year": 2000,
+                "time": 38,
+                "tree_count": 5
+            }
+        ]
+    },
+    "all_total": 20,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9755&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=27615&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{24.5,38,24.21,25.38,22.0444,37.3,15.90672,35.08387,21.67546,22.569,24.02271,24.309,25.9445,22.388,23.5,24,25.1326,25.6759,23.66,23.20778}",
+        "precomputed_age": 24.23904729168635,
+        "precomputed_ci_low": 23.30435995435564,
+        "precomputed_ci_high": 25.173734629017062,
+        "adjusted_age": 24.23905
+    },
+    "version": 20260820
+}

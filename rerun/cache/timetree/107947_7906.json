@@ -1,0 +1,437 @@
+{
+    "taxon_a": "chain catshark",
+    "taxon_b": "sterlet",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 278,
+            "pubmed_id": 12781743,
+            "ref_id": null,
+            "author": "Otsuka",
+            "title": "Advanced formulation of base pair changes in the stem regions of ribosomal RNAs; its application to mitochondrial rRNAs for resolving the phylogeny of animals.",
+            "year": 2003,
+            "time": 400,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 160,
+            "pubmed_id": 16049193,
+            "ref_id": null,
+            "author": "Blair",
+            "title": "Molecular phylogeny and divergence times of deuterostome animals.",
+            "year": 2005,
+            "time": 525,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2157,
+            "pubmed_id": 19664233,
+            "ref_id": null,
+            "author": "Santini",
+            "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+            "year": 2009,
+            "time": 439.89,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1701,
+            "pubmed_id": 19029191,
+            "ref_id": null,
+            "author": "Hallstr\u00f6m",
+            "title": "Gnathostome phylogenomics utilizing lungfish EST sequences.",
+            "year": 2009,
+            "time": 515.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 526.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 465.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1247,
+            "pubmed_id": 20525629,
+            "ref_id": null,
+            "author": "Pyron",
+            "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+            "year": 2010,
+            "time": 522.86,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2100,
+            "pubmed_id": 20551041,
+            "ref_id": null,
+            "author": "Inoue",
+            "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+            "year": 2010,
+            "time": 457,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1588,
+            "pubmed_id": 20045326,
+            "ref_id": null,
+            "author": "Roelants",
+            "title": "Identical skin toxins by convergent molecular adaptation in frogs.",
+            "year": 2010,
+            "time": 481.17,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2809,
+            "pubmed_id": 22558409,
+            "ref_id": null,
+            "author": "Chen",
+            "title": "Basal jawed vertebrate phylogenomics using transcriptomic data from Solexa sequencing.",
+            "year": 2012,
+            "time": 495.23,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3206,
+            "pubmed_id": 23653398,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "The tree of life and a new classification of bony fishes.",
+            "year": 2013,
+            "time": 464.02,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3574,
+            "pubmed_id": 25808114,
+            "ref_id": null,
+            "author": "Betancur-R",
+            "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+            "year": 2015,
+            "time": 462.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3264,
+            "pubmed_id": 26603774,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Uncertainty in the Timing of Origin of Animals and the Limits of Precision in Molecular Timescales.",
+            "year": 2015,
+            "time": 450.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 427.89,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 442.73,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5675,
+            "pubmed_id": null,
+            "ref_id": "Medeiros2021b",
+            "author": "Medeiros",
+            "title": "Centenary shipwrecks reveal the limits of artificial habitats in protecting regional reef fish diversity",
+            "year": 2021,
+            "time": 462.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4880,
+            "pubmed_id": 33887481,
+            "ref_id": null,
+            "author": "Tims",
+            "title": "A fossil-calibrated time-tree of all Australian freshwater fishes",
+            "year": 2021,
+            "time": 427.13,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4833,
+            "pubmed_id": 36595684,
+            "ref_id": null,
+            "author": "Cassemiro",
+            "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+            "year": 2023,
+            "time": 440.84,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5462,
+            "pubmed_id": 39711580,
+            "ref_id": null,
+            "author": "Tagliacollo",
+            "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+            "year": 2024,
+            "time": 440.84,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5520,
+            "pubmed_id": 40127795,
+            "ref_id": null,
+            "author": "Ye",
+            "title": "Integrated single-cell transcriptome and comparative genome analysis reveals the origin of intermuscular bones in zebrafish",
+            "year": 2025,
+            "time": 462.18,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 107947,
+    "taxon_b_id": 7906,
+    "scientific_name_a": "Scyliorhinus retifer",
+    "scientific_name_b": "Acipenser ruthenus",
+    "common_name_a": "chain catshark",
+    "common_name_b": "sterlet",
+    "sum_simple_mol_time": 463.2424614767318,
+    "sum_median_time": 462.29234499999995,
+    "ncbi_crown": {
+        "scientific_name": "Gnathostomata",
+        "taxon_id": 7776,
+        "precomputed_age": 463.2424614767318,
+        "adjusted_age": 463.24246,
+        "precomputed_ci_low": 447.1226792010432,
+        "precomputed_ci_high": 479.36224375242045,
+        "hit_records": [
+            {
+                "citation_num": 5520,
+                "pubmed_id": 40127795,
+                "ref_id": null,
+                "author": "Ye",
+                "title": "Integrated single-cell transcriptome and comparative genome analysis reveals the origin of intermuscular bones in zebrafish",
+                "year": 2025,
+                "time": 462.18,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5462,
+                "pubmed_id": 39711580,
+                "ref_id": null,
+                "author": "Tagliacollo",
+                "title": "Time-calibrated phylogeny of neotropical freshwater fishes",
+                "year": 2024,
+                "time": 440.84,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4833,
+                "pubmed_id": 36595684,
+                "ref_id": null,
+                "author": "Cassemiro",
+                "title": "Landscape dynamics and diversification of the megadiverse South American freshwater fish fauna",
+                "year": 2023,
+                "time": 440.84,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5675,
+                "pubmed_id": null,
+                "ref_id": "Medeiros2021b",
+                "author": "Medeiros",
+                "title": "Centenary shipwrecks reveal the limits of artificial habitats in protecting regional reef fish diversity",
+                "year": 2021,
+                "time": 462.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4880,
+                "pubmed_id": 33887481,
+                "ref_id": null,
+                "author": "Tims",
+                "title": "A fossil-calibrated time-tree of all Australian freshwater fishes",
+                "year": 2021,
+                "time": 427.13,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 427.89,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 442.73,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3574,
+                "pubmed_id": 25808114,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "Fossil-based comparative analyses reveal ancient marine ancestry erased by extinction in ray-finned fishes.",
+                "year": 2015,
+                "time": 462.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3264,
+                "pubmed_id": 26603774,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Uncertainty in the Timing of Origin of Animals and the Limits of Precision in Molecular Timescales.",
+                "year": 2015,
+                "time": 450.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3206,
+                "pubmed_id": 23653398,
+                "ref_id": null,
+                "author": "Betancur-R",
+                "title": "The tree of life and a new classification of bony fishes.",
+                "year": 2013,
+                "time": 464.02,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2809,
+                "pubmed_id": 22558409,
+                "ref_id": null,
+                "author": "Chen",
+                "title": "Basal jawed vertebrate phylogenomics using transcriptomic data from Solexa sequencing.",
+                "year": 2012,
+                "time": 495.23,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1247,
+                "pubmed_id": 20525629,
+                "ref_id": null,
+                "author": "Pyron",
+                "title": "A likelihood method for assessing molecular divergence time estimates and the placement of fossil calibrations.",
+                "year": 2010,
+                "time": 522.86,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2100,
+                "pubmed_id": 20551041,
+                "ref_id": null,
+                "author": "Inoue",
+                "title": "Evolutionary origin and phylogeny of the modern holocephalans (Chondrichthyes: Chimaeriformes): a mitogenomic perspective.",
+                "year": 2010,
+                "time": 457,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1588,
+                "pubmed_id": 20045326,
+                "ref_id": null,
+                "author": "Roelants",
+                "title": "Identical skin toxins by convergent molecular adaptation in frogs.",
+                "year": 2010,
+                "time": 481.17,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2157,
+                "pubmed_id": 19664233,
+                "ref_id": null,
+                "author": "Santini",
+                "title": "Did genome duplication drive the origin of teleosts? A comparative study of diversification in ray-finned fishes.",
+                "year": 2009,
+                "time": 439.89,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1701,
+                "pubmed_id": 19029191,
+                "ref_id": null,
+                "author": "Hallstr\u00f6m",
+                "title": "Gnathostome phylogenomics utilizing lungfish EST sequences.",
+                "year": 2009,
+                "time": 515.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 526.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 465.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 160,
+                "pubmed_id": 16049193,
+                "ref_id": null,
+                "author": "Blair",
+                "title": "Molecular phylogeny and divergence times of deuterostome animals.",
+                "year": 2005,
+                "time": 525,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 278,
+                "pubmed_id": 12781743,
+                "ref_id": null,
+                "author": "Otsuka",
+                "title": "Advanced formulation of base pair changes in the stem regions of ribosomal RNAs; its application to mitochondrial rRNAs for resolving the phylogeny of animals.",
+                "year": 2003,
+                "time": 400,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 20,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=107947&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=7906&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{525,400,440.84265,526.5,515.5,495.2298348,464.02,450.8,462.4,442.7255,462.4,457,427.8915,427.12828,440.84265,481.1735,522.861,439.885,465.795,462.18469}",
+        "precomputed_age": 463.2424614767318,
+        "precomputed_ci_low": 447.1226792010432,
+        "precomputed_ci_high": 479.36224375242045,
+        "adjusted_age": 463.24246
+    },
+    "version": 20260820
+}

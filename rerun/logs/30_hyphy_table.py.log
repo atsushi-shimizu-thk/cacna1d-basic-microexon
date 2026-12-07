@@ -1,0 +1,45 @@
+  OK   aBSREL_FG
+  OK   aBSREL_CONF
+  OK   BUSTED
+  OK   RELAX_r01
+  OK   RELAX_r02
+  OK   RELAX_r03
+  OK   RELAX_r04
+  OK   RELAX_r05
+  OK   RELAX_r06
+  OK   RELAX_r07
+  OK   RELAX_r08
+  OK   RELAX_r09
+  OK   RELAX_r10
+  RELAX over 10 runs: K 0.0955 to 0.621; LRT 2.94 to 41.39; P 1.24e-10 to 0.0864; P < 0.05 in 9 of 10; K < 1 in 10 of 10; logL(alternative) -33918.844 to -32545.764; logL(null) -33939.541 to -32549.670; LRT from the best alternative and the best null over all runs = 7.813 (P = 0.00519, chi-square 1 d.f.)
+  RELAX_r01 K=0.4927 LRT=6.544 P=0.01052 logL_alt=-32551.001 logL_null=-32554.273
+  RELAX_r02 K=0.5317 LRT=15.11 P=0.0001013 logL_alt=-32617.166 logL_null=-32624.722
+  RELAX_r03 K=0.09546 LRT=41.39 P=1.244e-10 logL_alt=-33918.844 logL_null=-33939.541
+  RELAX_r04 K=0.5222 LRT=9.137 P=0.002505 logL_alt=-32546.919 logL_null=-32551.488
+  RELAX_r05 K=0.4986 LRT=7.199 P=0.007295 logL_alt=-32550.578 logL_null=-32554.178
+  RELAX_r06 K=0.5533 LRT=7.506 P=0.006149 logL_alt=-32549.960 logL_null=-32553.713
+  RELAX_r07 K=0.5486 LRT=8.491 P=0.003568 logL_alt=-32548.927 logL_null=-32553.172
+  RELAX_r08 K=0.4739 LRT=7.813 P=0.005188 logL_alt=-32545.764 logL_null=-32549.670  <- reported
+  RELAX_r09 K=0.6212 LRT=2.94 P=0.08642 logL_alt=-33278.593 logL_null=-33280.063
+  RELAX_r10 K=0.1967 LRT=7.458 P=0.006314 logL_alt=-32549.954 logL_null=-32553.683
+  aBSREL_FG | echidna_sb | 0 | 1 | 1 | omega=0.136547 (weight 1) | 1 | 0.163173 | 
+  aBSREL_FG | platypus | 0 | 1 | 1 | omega=0.141268 (weight 1) | 1 | 0.16713 | 
+  aBSREL_CONF | beaver | 0 | 1 | 1 | omega=0.0560539 (weight 1) | 1 | 0.0660643 | 
+  aBSREL_CONF | shrew | 0 | 1 | 1 | omega=0.0225653 (weight 1) | 1 | 0.0259692 | 
+  aBSREL_CONF | starnose_mole | 0 | 1 | 1 | omega=0.0414145 (weight 1) | 1 | 0.0481145 | 
+  BUSTED | echidna_sb+platypus | 0 | 0.5 |  |  |  |  | 
+  RELAX (run reported: RELAX_r08 = highest logL of the alternative model among 10 runs) | echidna_sb (test) vs all other branches (reference) | 7.81267 | 0.00518812 |  |  |  |  | 0.473882
+  numerical self-check BUSTED: ENV used=no; none reported
+  numerical self-check RELAX_r01: ENV used=no; none reported
+  numerical self-check RELAX_r02: ENV used=no; none reported
+  numerical self-check RELAX_r03: ENV used=no; none reported
+  numerical self-check RELAX_r04: ENV used=no; none reported
+  numerical self-check RELAX_r05: ENV used=no; none reported
+  numerical self-check RELAX_r06: ENV used=no; none reported
+  numerical self-check RELAX_r07: ENV used=no; none reported
+  numerical self-check RELAX_r08: ENV used=no; none reported
+  numerical self-check RELAX_r09: ENV used=no; none reported
+  numerical self-check RELAX_r10: ENV used=no; none reported
+  numerical self-check aBSREL_CONF: ENV used=no; none reported
+  numerical self-check aBSREL_FG: ENV used=no; none reported
+GUARD_SUMMARY stage=30_hyphy_table run=13 skip=0 fail=0 na=0 total=13

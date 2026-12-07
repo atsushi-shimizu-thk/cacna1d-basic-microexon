@@ -1,0 +1,6 @@
+# generated: 2026-11-19T12:37:35Z
+# output: results/run/hyphy/CACNA1D.aBSREL_CONF.json
+script	steps/20_hyphy.sh	mtime=1795081249	bytes=5752
+params	aBSREL --branches Foreground hyphy=HYPHY 2.5.101(MP) for Darwin on arm64 ARM Neon SIMD zlib (v1.3.2) tolerate_numerical_errors=no
+input	inputs/CACNA1D_NT.hyphy.fna	mtime=1795068742	bytes=103751
+input	results/run/hyphy/labeled/CACNA1D.CONF.nwk	mtime=1795084380	bytes=196

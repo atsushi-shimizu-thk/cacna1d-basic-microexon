@@ -1,0 +1,227 @@
+{
+    "taxon_a": "Chinese hamster",
+    "taxon_b": "golden hamster",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 42,
+            "pubmed_id": 16483801,
+            "ref_id": null,
+            "author": "Neumann",
+            "title": "Molecular phylogeny of the Cricetinae subfamily based on the mitochondrial cytochrome b and 12S rRNA genes and the nuclear vWF gene.",
+            "year": 2006,
+            "time": 10.8,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 3085,
+            "pubmed_id": 22697210,
+            "ref_id": null,
+            "author": "Fabre",
+            "title": "A glimpse on the pattern of rodent diversification: a phylogenetic approach.",
+            "year": 2012,
+            "time": 18.68,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2420,
+            "pubmed_id": 22628470,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+            "year": 2012,
+            "time": 13.14,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4049,
+            "pubmed_id": null,
+            "ref_id": "Vilela2013a",
+            "author": "Vilela",
+            "title": "Sigmodontine rodents diversified in South America prior to the complete rise of the Panamanian Isthmus",
+            "year": 2013,
+            "time": 14.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3895,
+            "pubmed_id": null,
+            "ref_id": "Pisano2015a",
+            "author": "Pisano",
+            "title": "Out of Himalaya: The impact of past Asian environmental changes on the evolutionary and biogeographical history of Dipodoidea (Rodentia)",
+            "year": 2015,
+            "time": 23.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4897,
+            "pubmed_id": 28813483,
+            "ref_id": null,
+            "author": "Steppan",
+            "title": "Muroid rodent phylogenetics: 900-species tree reveals increasing diversification rates",
+            "year": 2017,
+            "time": 7.29,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 13.02,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5293,
+            "pubmed_id": 38223757,
+            "ref_id": null,
+            "author": "Withnell",
+            "title": "A new perspective on the taxonomy and systematics of Arvicolinae (Gray, 1821) and a new time-calibrated phylogeny for the clade",
+            "year": 2024,
+            "time": 7.85,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 23.08,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5427,
+            "pubmed_id": 39547600,
+            "ref_id": null,
+            "author": "Pan",
+            "title": "Phylogenomic analyses of hamsters (Cricetinae) inferred from GBS data and mitochondrial genomes",
+            "year": 2025,
+            "time": 11.86,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 10029,
+    "taxon_b_id": 10036,
+    "scientific_name_a": "Cricetulus griseus",
+    "scientific_name_b": "Mesocricetus auratus",
+    "common_name_a": "Chinese hamster",
+    "common_name_b": "golden hamster",
+    "sum_simple_mol_time": 13.389035321961222,
+    "sum_median_time": 13.023,
+    "ncbi_crown": {
+        "scientific_name": "Cricetinae",
+        "taxon_id": 10026,
+        "precomputed_age": 14.031592533305934,
+        "adjusted_age": 14.03159,
+        "precomputed_ci_low": 11.55043285396865,
+        "precomputed_ci_high": 16.51275221264322,
+        "hit_records": [
+            {
+                "citation_num": 5427,
+                "pubmed_id": 39547600,
+                "ref_id": null,
+                "author": "Pan",
+                "title": "Phylogenomic analyses of hamsters (Cricetinae) inferred from GBS data and mitochondrial genomes",
+                "year": 2025,
+                "time": 12.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 14.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5074,
+                "pubmed_id": 33777513,
+                "ref_id": null,
+                "author": "Shi",
+                "title": "Phylogeny and evolution of Lasiopodomys in subfamily Arvivolinae based on mitochondrial genomics",
+                "year": 2021,
+                "time": 4.53,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4897,
+                "pubmed_id": 28813483,
+                "ref_id": null,
+                "author": "Steppan",
+                "title": "Muroid rodent phylogenetics: 900-species tree reveals increasing diversification rates",
+                "year": 2017,
+                "time": 7.97,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3895,
+                "pubmed_id": null,
+                "ref_id": "Pisano2015a",
+                "author": "Pisano",
+                "title": "Out of Himalaya: The impact of past Asian environmental changes on the evolutionary and biogeographical history of Dipodoidea (Rodentia)",
+                "year": 2015,
+                "time": 26.35,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4050,
+                "pubmed_id": null,
+                "ref_id": "Yin2014a",
+                "author": "Yin",
+                "title": "The divergence of small mammals in Xinjiang, China, as revealed by phylogentic analyses of COI and Cytb",
+                "year": 2014,
+                "time": 17.44,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3085,
+                "pubmed_id": 22697210,
+                "ref_id": null,
+                "author": "Fabre",
+                "title": "A glimpse on the pattern of rodent diversification: a phylogenetic approach.",
+                "year": 2012,
+                "time": 20.15,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 42,
+                "pubmed_id": 16483801,
+                "ref_id": null,
+                "author": "Neumann",
+                "title": "Molecular phylogeny of the Cricetinae subfamily based on the mitochondrial cytochrome b and 12S rRNA genes and the nuclear vWF gene.",
+                "year": 2006,
+                "time": 12.2,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 117,
+                "pubmed_id": 15371245,
+                "ref_id": null,
+                "author": "Steppan",
+                "title": "Phylogeny and divergence-date estimates of rapid radiations in muroid rodents based on multiple nuclear genes.",
+                "year": 2004,
+                "time": 13.8,
+                "tree_count": 3
+            }
+        ]
+    },
+    "all_total": 10,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=10029&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=10036&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{10.8,13.1415,14.9,7.28906,13.023,18.67501,23.60072,11.86,23.07515,7.84712}",
+        "precomputed_age": 13.389035321961222,
+        "precomputed_ci_low": 9.410694618030261,
+        "precomputed_ci_high": 17.367376025892185,
+        "adjusted_age": 13.38904
+    },
+    "version": 20260820
+}

@@ -1,0 +1,217 @@
+{
+    "taxon_a": "melon-headed whale",
+    "taxon_b": "Guyana river dolphin",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 1069,
+            "pubmed_id": 19699809,
+            "ref_id": null,
+            "author": "McGowen",
+            "title": "Divergence date estimation and a comprehensive molecular tree of extant cetaceans.",
+            "year": 2009,
+            "time": 7.35,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1740,
+            "pubmed_id": 22163290,
+            "ref_id": null,
+            "author": "Cunha",
+            "title": "Phylogenetic status and timescale for the diversification of Steno and Sotalia dolphins.",
+            "year": 2011,
+            "time": 8.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1434,
+            "pubmed_id": 22029548,
+            "ref_id": null,
+            "author": "Chen",
+            "title": "Whale phylogeny and rapid radiation events revealed using novel retroposed elements and their flanking sequences.",
+            "year": 2011,
+            "time": 12.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1282,
+            "pubmed_id": 21315162,
+            "ref_id": null,
+            "author": "Zhou",
+            "title": "Phylogenomic analyses and improved resolution of Cetartiodactyla.",
+            "year": 2011,
+            "time": 11.19,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1784,
+            "pubmed_id": 21926070,
+            "ref_id": null,
+            "author": "Dornburg",
+            "title": "Relaxed clocks and inferences of heterogeneous patterns of nucleotide substitution and divergence time estimates across whales and dolphins (Mammalia: Cetacea).",
+            "year": 2012,
+            "time": 5.95,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1679,
+            "pubmed_id": 22226162,
+            "ref_id": null,
+            "author": "Hassanin",
+            "title": "Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes.",
+            "year": 2012,
+            "time": 4.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4190,
+            "pubmed_id": 24695424,
+            "ref_id": null,
+            "author": "Humphreys",
+            "title": "The evolutionary reality of higher taxa in mammals.",
+            "year": 2014,
+            "time": 6.86,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 3457,
+            "pubmed_id": 25130419,
+            "ref_id": null,
+            "author": "Banguera-Hinestroza",
+            "title": "Delphinid systematics and biogeography with a focus on the current genus Lagenorhynchus: multiple pathways for antitropical and trans-oceanic radiation.",
+            "year": 2014,
+            "time": 7.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4584,
+            "pubmed_id": 28637223,
+            "ref_id": null,
+            "author": "Toljagic",
+            "title": "Millions of Years Behind: Slow Adaptation of Ruminants to Grasslands.",
+            "year": 2018,
+            "time": 5.01,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 26.57,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4795,
+            "pubmed_id": null,
+            "ref_id": "Guo2021a",
+            "author": "Guo",
+            "title": "Extensive Interspecific Gene Flow Shaped Complex Evolutionary History and Underestimated Species Diversity in Rapidly Radiated Dolphins.",
+            "year": 2021,
+            "time": 8.08,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 103596,
+    "taxon_b_id": 338729,
+    "scientific_name_a": "Peponocephala electra",
+    "scientific_name_b": "Sotalia guianensis",
+    "common_name_a": "melon-headed whale",
+    "common_name_b": "Guyana river dolphin",
+    "sum_simple_mol_time": 7.7762159428322155,
+    "sum_median_time": 7.35,
+    "ncbi_crown": {
+        "scientific_name": "Delphinidae",
+        "taxon_id": 9726,
+        "precomputed_age": 7.812276431431515,
+        "adjusted_age": 7.81228,
+        "precomputed_ci_low": 6.061069852092096,
+        "precomputed_ci_high": 9.563483010770934,
+        "hit_records": [
+            {
+                "citation_num": 5039,
+                "pubmed_id": 30562611,
+                "ref_id": null,
+                "author": "Zurano",
+                "title": "Cetartiodactyla: Updating a time-calibrated molecular phylogeny",
+                "year": 2019,
+                "time": 6.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3457,
+                "pubmed_id": 25130419,
+                "ref_id": null,
+                "author": "Banguera-Hinestroza",
+                "title": "Delphinid systematics and biogeography with a focus on the current genus Lagenorhynchus: multiple pathways for antitropical and trans-oceanic radiation.",
+                "year": 2014,
+                "time": 12.46,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3010,
+                "pubmed_id": 23533597,
+                "ref_id": null,
+                "author": "Soares",
+                "title": "Evaluating purifying selection in the mitochondrial DNA of various mammalian species.",
+                "year": 2013,
+                "time": 6.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1784,
+                "pubmed_id": 21926070,
+                "ref_id": null,
+                "author": "Dornburg",
+                "title": "Relaxed clocks and inferences of heterogeneous patterns of nucleotide substitution and divergence time estimates across whales and dolphins (Mammalia: Cetacea).",
+                "year": 2012,
+                "time": 6.74,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1679,
+                "pubmed_id": 22226162,
+                "ref_id": null,
+                "author": "Hassanin",
+                "title": "Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes.",
+                "year": 2012,
+                "time": 5.08,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1213,
+                "pubmed_id": 21392378,
+                "ref_id": null,
+                "author": "Vilstrup",
+                "title": "Mitogenomic phylogenetic analyses of the Delphinidae with an emphasis on the Globicephalinae.",
+                "year": 2011,
+                "time": 9.14,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1740,
+                "pubmed_id": 22163290,
+                "ref_id": null,
+                "author": "Cunha",
+                "title": "Phylogenetic status and timescale for the diversification of Steno and Sotalia dolphins.",
+                "year": 2011,
+                "time": 9.7,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 11,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=103596&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=338729&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{6.63264,7.08074,8.3,26.56886,11.194018,12.90215,4.3962,5.95,5.01275,8.0806,7.35,7.3}",
+        "precomputed_age": 7.7762159428322155,
+        "precomputed_ci_low": 5.923844535000435,
+        "precomputed_ci_high": 9.628587350663997,
+        "adjusted_age": 7.62042
+    },
+    "version": 20260820
+}

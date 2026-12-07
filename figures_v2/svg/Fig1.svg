@@ -1,0 +1,963 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="944" height="1148" viewBox="0 0 944 1148" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="242.5" y="30.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="49.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="68.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="87.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="106.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="144.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="163.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="220.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="239.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="353.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="372.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="600.5" width="698.0" height="19.0" fill="#e4e4e4"/>
+<rect x="242.5" y="619.5" width="698.0" height="19.0" fill="#e4e4e4"/>
+<rect x="242.5" y="638.5" width="698.0" height="19.0" fill="#e4e4e4"/>
+<rect x="242.5" y="657.5" width="698.0" height="19.0" fill="#e4e4e4"/>
+<rect x="242.5" y="676.5" width="698.0" height="19.0" fill="#e4e4e4"/>
+<rect x="242.5" y="980.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="242.5" y="999.5" width="698.0" height="19.0" fill="#fbf3dc"/>
+<rect x="653.0" y="21.0" width="15.0" height="997.5" fill="#eef2f8" opacity="0.8"/>
+<rect x="704.0" y="21.0" width="15.0" height="997.5" fill="#eef2f8" opacity="0.8"/>
+<rect x="738.0" y="21.0" width="15.0" height="997.5" fill="#eef2f8" opacity="0.8"/>
+<text x="246.5" y="26.0" font-size="10.5" fill="#444">species</text>
+<text x="436.5" y="26.0" font-size="10.5" fill="#444">common name</text>
+<text x="626.5" y="26.0" font-size="10.5" fill="#666" text-anchor="middle">1</text>
+<text x="643.5" y="26.0" font-size="10.5" fill="#666" text-anchor="middle">2</text>
+<text x="660.5" y="26.0" font-size="10.5" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<text x="677.5" y="26.0" font-size="10.5" fill="#666" text-anchor="middle">4</text>
+<text x="694.5" y="26.0" font-size="10.5" fill="#666" text-anchor="middle">5</text>
+<text x="711.5" y="26.0" font-size="10.5" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<text x="728.5" y="26.0" font-size="10.5" fill="#666" text-anchor="middle">7</text>
+<text x="745.5" y="26.0" font-size="10.5" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="762.5" y="26.0" font-size="10.5" fill="#666" text-anchor="middle">9</text>
+<text x="779.5" y="26.0" font-size="10.5" fill="#666" text-anchor="middle">10</text>
+<text x="818.5" y="26.0" font-size="10.5" fill="#444" text-anchor="middle">net</text>
+<text x="856.5" y="26.0" font-size="10.5" fill="#444" text-anchor="start">electroreception</text>
+<path d="M 14.0 122.7 V 49.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 49.5 V 40.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 49.5 V 59.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 14.0 122.7 V 195.9 H 24.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 24.5 195.9 V 116.6 H 182.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 182.0 116.6 V 87.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 87.5 V 78.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 87.5 V 97.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 182.0 116.6 V 145.7 H 192.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 192.5 145.7 V 116.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 192.5 145.7 V 175.4 H 203.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 175.4 V 149.2 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 149.2 V 135.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 149.2 V 163.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 163.5 V 154.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 163.5 V 173.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 175.4 V 201.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 201.5 V 192.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 201.5 V 211.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 24.5 195.9 V 275.3 H 35.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 35.0 275.3 V 230.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 35.0 275.3 V 320.6 H 45.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 45.5 320.6 V 263.2 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 263.2 V 249.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 263.2 V 277.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 277.5 V 268.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 277.5 V 287.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 45.5 320.6 V 377.9 H 56.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 56.0 377.9 V 320.2 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 320.2 V 306.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 320.2 V 334.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 334.5 V 325.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 334.5 V 344.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 56.0 377.9 V 435.5 H 66.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 66.5 435.5 V 372.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 372.5 V 363.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 372.5 V 382.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 66.5 435.5 V 498.4 H 77.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 77.0 498.4 V 422.4 H 203.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 422.4 V 401.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 422.4 V 443.8 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 443.8 V 429.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 429.5 V 420.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 429.5 V 439.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 443.8 V 458.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 77.0 498.4 V 574.5 H 87.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 87.5 574.5 V 491.2 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 491.2 V 477.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 491.2 V 505.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 505.5 V 496.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 505.5 V 515.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 87.5 574.5 V 657.7 H 98.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 98.0 657.7 V 590.4 H 182.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 182.0 590.4 V 557.8 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 557.8 V 543.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 543.5 V 534.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 543.5 V 553.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 557.8 V 572.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 182.0 590.4 V 623.1 H 192.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 192.5 623.1 V 591.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 192.5 623.1 V 655.1 H 203.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 655.1 V 633.8 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 633.8 V 619.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 619.5 V 610.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 619.5 V 629.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 633.8 V 648.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 655.1 V 676.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 676.5 V 667.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 676.5 V 686.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 98.0 657.7 V 725.0 H 108.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 108.5 725.0 V 705.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 108.5 725.0 V 745.1 H 119.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 119.0 745.1 V 724.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 119.0 745.1 V 766.2 H 129.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 129.5 766.2 V 743.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 129.5 766.2 V 789.4 H 140.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 140.0 789.4 V 762.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 140.0 789.4 V 816.8 H 150.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 150.5 816.8 V 781.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 150.5 816.8 V 852.5 H 161.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 161.0 852.5 V 814.2 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 814.2 V 800.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 814.2 V 828.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 828.5 V 819.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 828.5 V 838.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 161.0 852.5 V 890.8 H 171.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 171.5 890.8 V 866.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 866.5 V 857.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 866.5 V 876.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 171.5 890.8 V 915.2 H 182.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 182.0 915.2 V 895.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 182.0 915.2 V 935.4 H 192.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 192.5 935.4 V 914.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 192.5 935.4 V 956.8 H 203.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 956.8 V 933.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 203.0 956.8 V 980.5 H 213.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 980.5 V 961.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 961.5 V 952.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 961.5 V 971.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 213.5 980.5 V 999.5 H 224.0" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 999.5 V 990.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 224.0 999.5 V 1009.0 H 234.5" fill="none" stroke="#333" stroke-width="1"/>
+<path d="M 234.5 40.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 59.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 78.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 97.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 116.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 135.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 154.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 173.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 192.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 211.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 230.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 249.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 268.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 287.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 306.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 325.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 344.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 363.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 382.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 401.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 420.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 439.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 458.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 477.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 496.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 515.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 534.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 553.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 572.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 591.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 610.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 629.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 648.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 667.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 686.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 705.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 724.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 743.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 762.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 781.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 800.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 819.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 838.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 857.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 876.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 895.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 914.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 933.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 952.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 971.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 990.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 234.5 1009.0 H 241.5" stroke="#bbb" stroke-width="0.6" stroke-dasharray="1.5,2"/>
+<path d="M 66.8 494.4 L 76.8 494.4 L 71.8 503.4 Z" fill="#D55E00" stroke="#ffffff" stroke-width="0.8"/>
+<path d="M 192.8 960.8 L 202.8 960.8 L 197.8 951.8 Z" fill="#009E73" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="66.5" cy="435.5" r="3.2" fill="#ffffff" stroke="#333" stroke-width="1.2"/>
+<rect x="-0.5" y="420.5" width="62" height="12" fill="#ffffff"/>
+<text x="60.5" y="429.5" font-size="9.5" fill="#333" text-anchor="end">K 0.77 / 0.59</text>
+<text x="246.5" y="44.1" font-size="11.5" font-style="italic" fill="#111">Leucoraja erinaceus</text>
+<text x="436.5" y="44.1" font-size="11.0" fill="#444">little skate</text>
+<text x="626.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="643.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="694.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="44.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="44.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<circle cx="862.5" cy="40.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="44.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="63.1" font-size="11.5" font-style="italic" fill="#111">Scyliorhinus retifer</text>
+<text x="436.5" y="63.1" font-size="11.0" fill="#444">chain catshark</text>
+<text x="626.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="643.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="694.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="63.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="63.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="59.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="63.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="82.1" font-size="11.5" font-style="italic" fill="#111">Acipenser ruthenus</text>
+<text x="436.5" y="82.1" font-size="11.0" fill="#444">sterlet</text>
+<text x="626.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="694.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="728.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="745.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">M</text>
+<text x="779.5" y="82.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="82.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<circle cx="862.5" cy="78.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="82.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="101.1" font-size="11.5" font-style="italic" fill="#111">Polyodon spathula</text>
+<text x="436.5" y="101.1" font-size="11.0" fill="#444">American paddlefish</text>
+<text x="626.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="694.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="745.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="779.5" y="101.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="101.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<circle cx="862.5" cy="97.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="101.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="120.1" font-size="11.5" font-style="italic" fill="#111">Paramormyrops kingsleyae</text>
+<text x="436.5" y="120.1" font-size="11.0" fill="#444"></text>
+<text x="626.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="694.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="120.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="120.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="116.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="120.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="139.1" font-size="11.5" font-style="italic" fill="#111">Danio rerio</text>
+<text x="436.5" y="139.1" font-size="11.0" fill="#444">zebrafish</text>
+<text x="626.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="694.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="745.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">M</text>
+<text x="779.5" y="139.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="139.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="135.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="158.1" font-size="11.5" font-style="italic" fill="#111">Ictalurus punctatus</text>
+<text x="436.5" y="158.1" font-size="11.0" fill="#444">channel catfish</text>
+<text x="626.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="694.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="779.5" y="158.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="158.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="154.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="158.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="177.1" font-size="11.5" font-style="italic" fill="#111">Electrophorus electricus</text>
+<text x="436.5" y="177.1" font-size="11.0" fill="#444">electric eel</text>
+<text x="626.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="694.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="745.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="779.5" y="177.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="177.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+4</text>
+<circle cx="862.5" cy="173.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="177.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="196.1" font-size="11.5" font-style="italic" fill="#111">Oncorhynchus mykiss</text>
+<text x="436.5" y="196.1" font-size="11.0" fill="#444">rainbow trout</text>
+<text x="626.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="694.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="745.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="779.5" y="196.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="818.5" y="196.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="192.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="215.1" font-size="11.5" font-style="italic" fill="#111">Oryzias latipes</text>
+<text x="436.5" y="215.1" font-size="11.0" fill="#444">Japanese medaka</text>
+<text x="626.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="694.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="745.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">M</text>
+<text x="779.5" y="215.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="215.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="211.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="234.1" font-size="11.5" font-style="italic" fill="#111">Latimeria chalumnae</text>
+<text x="436.5" y="234.1" font-size="11.0" fill="#444">West Indian Ocean coelacanth</text>
+<text x="626.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="643.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="694.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="234.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="234.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="230.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="234.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="253.1" font-size="11.5" font-style="italic" fill="#111">Ambystoma mexicanum</text>
+<text x="436.5" y="253.1" font-size="11.0" fill="#444">axolotl</text>
+<text x="626.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="694.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="745.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="253.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="253.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<circle cx="862.5" cy="249.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="253.1" font-size="9.5" fill="#555">anatomy</text>
+<text x="246.5" y="272.1" font-size="11.5" font-style="italic" fill="#111">Xenopus laevis</text>
+<text x="436.5" y="272.1" font-size="11.0" fill="#444">African clawed frog</text>
+<text x="626.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">A</text>
+<text x="694.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="272.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="272.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="268.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="291.1" font-size="11.5" font-style="italic" fill="#111">Xenopus tropicalis</text>
+<text x="436.5" y="291.1" font-size="11.0" fill="#444">western clawed frog</text>
+<text x="626.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">A</text>
+<text x="694.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="291.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="291.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="287.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="310.1" font-size="11.5" font-style="italic" fill="#111">Anolis carolinensis</text>
+<text x="436.5" y="310.1" font-size="11.0" fill="#444">green anole</text>
+<text x="626.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="660.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="694.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="745.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Y</text>
+<text x="779.5" y="310.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="310.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+4</text>
+<circle cx="862.5" cy="306.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="329.1" font-size="11.5" font-style="italic" fill="#111">Columba livia</text>
+<text x="436.5" y="329.1" font-size="11.0" fill="#444">rock pigeon</text>
+<text x="626.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="694.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="329.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="329.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<circle cx="862.5" cy="325.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="348.1" font-size="11.5" font-style="italic" fill="#111">Gallus gallus</text>
+<text x="436.5" y="348.1" font-size="11.0" fill="#444">chicken</text>
+<text x="626.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="694.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">W</text>
+<text x="779.5" y="348.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="348.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+3</text>
+<circle cx="862.5" cy="344.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="367.1" font-size="11.5" font-style="italic" fill="#111">Ornithorhynchus anatinus</text>
+<text x="436.5" y="367.1" font-size="11.0" fill="#444">platypus</text>
+<text x="626.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="367.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="367.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="363.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="367.1" font-size="9.5" fill="#555">threshold</text>
+<text x="246.5" y="386.1" font-size="11.5" font-style="italic" fill="#111">Tachyglossus aculeatus</text>
+<text x="436.5" y="386.1" font-size="11.0" fill="#444">short-beaked echidna</text>
+<text x="626.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">N</text>
+<text x="694.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="386.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="386.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+2</text>
+<circle cx="862.5" cy="382.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="386.1" font-size="9.5" fill="#555">recording</text>
+<text x="246.5" y="405.1" font-size="11.5" font-style="italic" fill="#111">Monodelphis domestica</text>
+<text x="436.5" y="405.1" font-size="11.0" fill="#444">gray short-tailed opossum</text>
+<text x="626.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="405.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="405.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="401.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="424.1" font-size="11.5" font-style="italic" fill="#111">Sminthopsis crassicaudata</text>
+<text x="436.5" y="424.1" font-size="11.0" fill="#444">fat-tailed dunnart</text>
+<text x="626.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">S</text>
+<text x="762.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="424.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="424.1" font-size="11.5" text-anchor="middle" fill="#111">−1</text>
+<circle cx="862.5" cy="420.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="443.1" font-size="11.5" font-style="italic" fill="#111">Sarcophilus harrisii</text>
+<text x="436.5" y="443.1" font-size="11.0" fill="#444">Tasmanian devil</text>
+<text x="626.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="677.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">S</text>
+<text x="762.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="443.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="443.1" font-size="11.5" text-anchor="middle" fill="#111">−1</text>
+<circle cx="862.5" cy="439.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="462.1" font-size="11.5" font-style="italic" fill="#111">Vombatus ursinus</text>
+<text x="436.5" y="462.1" font-size="11.0" fill="#444">common wombat</text>
+<text x="626.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="711.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="462.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="462.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="458.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="481.1" font-size="11.5" font-style="italic" fill="#111">Loxodonta africana</text>
+<text x="436.5" y="481.1" font-size="11.0" fill="#444">African savanna elephant</text>
+<text x="626.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="481.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="481.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="477.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="500.1" font-size="11.5" font-style="italic" fill="#111">Choloepus didactylus</text>
+<text x="436.5" y="500.1" font-size="11.0" fill="#444">Linnaeus&#x27;s two-toed sloth</text>
+<text x="626.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="500.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="500.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="496.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="519.1" font-size="11.5" font-style="italic" fill="#111">Dasypus novemcinctus</text>
+<text x="436.5" y="519.1" font-size="11.0" fill="#444">nine-banded armadillo</text>
+<text x="626.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="643.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="519.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="519.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="515.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="538.1" font-size="11.5" font-style="italic" fill="#111">Homo sapiens</text>
+<text x="436.5" y="538.1" font-size="11.0" fill="#444">human</text>
+<text x="626.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="538.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="538.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="534.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="557.1" font-size="11.5" font-style="italic" fill="#111">Pongo abelii</text>
+<text x="436.5" y="557.1" font-size="11.0" fill="#444">Sumatran orangutan</text>
+<text x="626.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="557.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="557.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="553.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="576.1" font-size="11.5" font-style="italic" fill="#111">Macaca fascicularis</text>
+<text x="436.5" y="576.1" font-size="11.0" fill="#444">crab-eating macaque</text>
+<text x="626.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="576.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="576.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="572.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="595.1" font-size="11.5" font-style="italic" fill="#111">Heterocephalus glaber</text>
+<text x="436.5" y="595.1" font-size="11.0" fill="#444">naked mole-rat</text>
+<text x="626.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="595.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="595.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="591.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="614.1" font-size="11.5" font-style="italic" fill="#111">Cricetulus griseus</text>
+<text x="436.5" y="614.1" font-size="11.0" fill="#444">Chinese hamster</text>
+<text x="626.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="614.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="614.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="610.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="633.1" font-size="11.5" font-style="italic" fill="#111">Mesocricetus auratus</text>
+<text x="436.5" y="633.1" font-size="11.0" fill="#444">golden hamster</text>
+<text x="626.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="633.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="633.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="629.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="652.1" font-size="11.5" font-style="italic" fill="#111">Peromyscus leucopus</text>
+<text x="436.5" y="652.1" font-size="11.0" fill="#444">white-footed mouse</text>
+<text x="626.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="652.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="652.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="648.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="671.1" font-size="11.5" font-style="italic" fill="#111">Rattus norvegicus</text>
+<text x="436.5" y="671.1" font-size="11.0" fill="#444">brown rat</text>
+<text x="626.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="745.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">G</text>
+<text x="762.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">H</text>
+<text x="779.5" y="671.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="671.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="667.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="690.1" font-size="11.5" font-style="italic" fill="#111">Mus musculus</text>
+<text x="436.5" y="690.1" font-size="11.0" fill="#444">house mouse</text>
+<text x="626.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="711.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="690.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="818.5" y="690.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="686.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="709.1" font-size="11.5" font-style="italic" fill="#111">Myotis brandtii</text>
+<text x="436.5" y="709.1" font-size="11.0" fill="#444">Brandt&#x27;s bat</text>
+<text x="626.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="711.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="709.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="709.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="705.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="728.1" font-size="11.5" font-style="italic" fill="#111">Phoca vitulina</text>
+<text x="436.5" y="728.1" font-size="11.0" fill="#444">harbor seal</text>
+<text x="626.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="728.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="728.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="724.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="747.1" font-size="11.5" font-style="italic" fill="#111">Sus scrofa</text>
+<text x="436.5" y="747.1" font-size="11.0" fill="#444">pig</text>
+<text x="626.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="694.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="747.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="747.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="743.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="766.1" font-size="11.5" font-style="italic" fill="#111">Bos taurus</text>
+<text x="436.5" y="766.1" font-size="11.0" fill="#444">cattle</text>
+<text x="626.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="766.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="766.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="762.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="246.5" y="785.1" font-size="11.5" font-style="italic" fill="#111">Hippopotamus amphibius</text>
+<text x="436.5" y="785.1" font-size="11.0" fill="#444">common hippopotamus</text>
+<text x="626.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="785.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="785.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="781.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 776.4 A 4.6 4.6 0 0 0 862.5 785.6 Z" fill="#E69F00"/>
+<text x="246.5" y="804.1" font-size="11.5" font-style="italic" fill="#111">Eubalaena glacialis</text>
+<text x="436.5" y="804.1" font-size="11.0" fill="#444">North Atlantic right whale</text>
+<text x="626.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="804.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="804.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="800.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 795.4 A 4.6 4.6 0 0 0 862.5 804.6 Z" fill="#E69F00"/>
+<text x="246.5" y="823.1" font-size="11.5" font-style="italic" fill="#111">Balaenoptera musculus</text>
+<text x="436.5" y="823.1" font-size="11.0" fill="#444">blue whale</text>
+<text x="626.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="823.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="823.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="819.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 814.4 A 4.6 4.6 0 0 0 862.5 823.6 Z" fill="#E69F00"/>
+<text x="246.5" y="842.1" font-size="11.5" font-style="italic" fill="#111">Balaenoptera ricei</text>
+<text x="436.5" y="842.1" font-size="11.0" fill="#444">Rice&#x27;s whale</text>
+<text x="626.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="842.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="842.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="838.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 833.4 A 4.6 4.6 0 0 0 862.5 842.6 Z" fill="#E69F00"/>
+<text x="246.5" y="861.1" font-size="11.5" font-style="italic" fill="#111">Physeter macrocephalus</text>
+<text x="436.5" y="861.1" font-size="11.0" fill="#444">sperm whale</text>
+<text x="626.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="861.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="861.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="857.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 852.4 A 4.6 4.6 0 0 0 862.5 861.6 Z" fill="#E69F00"/>
+<text x="246.5" y="880.1" font-size="11.5" font-style="italic" fill="#111">Kogia breviceps</text>
+<text x="436.5" y="880.1" font-size="11.0" fill="#444">pygmy sperm whale</text>
+<text x="626.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="880.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="880.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="876.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 871.4 A 4.6 4.6 0 0 0 862.5 880.6 Z" fill="#E69F00"/>
+<text x="246.5" y="899.1" font-size="11.5" font-style="italic" fill="#111">Mesoplodon densirostris</text>
+<text x="436.5" y="899.1" font-size="11.0" fill="#444">Blainville&#x27;s beaked whale</text>
+<text x="626.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="643.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="762.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="899.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="899.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="895.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 890.4 A 4.6 4.6 0 0 0 862.5 899.6 Z" fill="#E69F00"/>
+<text x="246.5" y="918.1" font-size="11.5" font-style="italic" fill="#111">Phocoena sinus</text>
+<text x="436.5" y="918.1" font-size="11.0" fill="#444">vaquita</text>
+<text x="626.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="711.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="918.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="918.1" font-size="11.5" text-anchor="middle" fill="#111">0</text>
+<circle cx="862.5" cy="914.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 909.4 A 4.6 4.6 0 0 0 862.5 918.6 Z" fill="#E69F00"/>
+<text x="246.5" y="937.1" font-size="11.5" font-style="italic" fill="#111">Lagenorhynchus albirostris</text>
+<text x="436.5" y="937.1" font-size="11.0" fill="#444">white-beaked dolphin</text>
+<text x="626.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="937.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="937.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="933.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 928.4 A 4.6 4.6 0 0 0 862.5 937.6 Z" fill="#E69F00"/>
+<text x="246.5" y="956.1" font-size="11.5" font-style="italic" fill="#111">Peponocephala electra</text>
+<text x="436.5" y="956.1" font-size="11.0" fill="#444">melon-headed whale</text>
+<text x="626.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="956.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="956.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="952.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 947.4 A 4.6 4.6 0 0 0 862.5 956.6 Z" fill="#E69F00"/>
+<text x="246.5" y="975.1" font-size="11.5" font-style="italic" fill="#111">Pseudorca crassidens</text>
+<text x="436.5" y="975.1" font-size="11.0" fill="#444">false killer whale</text>
+<text x="626.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="975.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="975.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="971.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 862.5 966.4 A 4.6 4.6 0 0 0 862.5 975.6 Z" fill="#E69F00"/>
+<text x="246.5" y="994.1" font-size="11.5" font-style="italic" fill="#111">Sotalia guianensis</text>
+<text x="436.5" y="994.1" font-size="11.0" fill="#444">Guiana dolphin</text>
+<text x="626.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="994.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="994.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="990.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="994.1" font-size="9.5" fill="#555">threshold</text>
+<text x="246.5" y="1013.1" font-size="11.5" font-style="italic" fill="#111">Tursiops truncatus</text>
+<text x="436.5" y="1013.1" font-size="11.0" fill="#444">common bottlenose dolphin</text>
+<text x="626.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="643.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="660.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="677.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="694.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="711.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="728.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="745.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="762.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">T</text>
+<text x="779.5" y="1013.1" font-size="12.0" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="818.5" y="1013.1" font-size="11.5" text-anchor="middle" fill="#111" font-weight="bold">+1</text>
+<circle cx="862.5" cy="1009.0" r="4.6" fill="#0072B2"/>
+<text x="874.5" y="1013.1" font-size="9.5" fill="#555">threshold</text>
+<text x="14.0" y="1050.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#0b3ea8">R</text>
+<text x="26.0" y="1050.0" font-size="10.5" fill="#333">Arg</text>
+<text x="72.0" y="1050.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#4a86e8">K</text>
+<text x="84.0" y="1050.0" font-size="10.5" fill="#333">Lys</text>
+<text x="130.0" y="1050.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#d05a9e">D</text>
+<text x="142.0" y="1050.0" font-size="10.5" fill="#333">Asp</text>
+<text x="188.0" y="1050.0" font-size="12" font-weight="bold" font-family="Courier New, Courier, monospace" fill="#a3106a">E</text>
+<text x="200.0" y="1050.0" font-size="10.5" fill="#333">Glu</text>
+<text x="252.0" y="1050.0" font-size="10.5" fill="#333">net = (K + R) − (D + E);  shaded columns = positions 3, 6, and 8</text>
+<rect x="14.0" y="1061.0" width="14" height="11" fill="#fbf3dc"/>
+<text x="34.0" y="1070.0" font-size="10.5" fill="#333">electroreceptive organ reported</text>
+<rect x="244.0" y="1061.0" width="14" height="11" fill="#e4e4e4"/>
+<text x="264.0" y="1070.0" font-size="10.5" fill="#333">splice acceptor disrupted (AG → GG)</text>
+<circle cx="20.0" cy="1086.0" r="4.6" fill="#0072B2"/>
+<text x="30.0" y="1090.0" font-size="10.5" fill="#333">reported (evidence: threshold, recording, anatomy)</text>
+<circle cx="330.0" cy="1086.0" r="4.6" fill="#ffffff" stroke="#E69F00" stroke-width="1.4"/><path d="M 330.0 1081.4 A 4.6 4.6 0 0 0 330.0 1090.6 Z" fill="#E69F00"/>
+<text x="340.0" y="1090.0" font-size="10.5" fill="#333">untested</text>
+<circle cx="420.0" cy="1086.0" r="4.6" fill="#ffffff" stroke="#7f7f7f" stroke-width="1.4"/>
+<text x="430.0" y="1090.0" font-size="10.5" fill="#333">absent (clade-level inference)</text>
+<path d="M 15.0 1102.0 L 25.0 1102.0 L 20.0 1111.0 Z" fill="#D55E00"/>
+<text x="30.0" y="1110.0" font-size="10.5" fill="#333">position 5, K → Q (therian stem)</text>
+<path d="M 245.0 1111.0 L 255.0 1111.0 L 250.0 1102.0 Z" fill="#009E73"/>
+<text x="260.0" y="1110.0" font-size="10.5" fill="#333">position 5, Q → K (delphinid stem)</text>
+<circle cx="490.0" cy="1106.0" r="3.2" fill="#ffffff" stroke="#333" stroke-width="1.2"/>
+<text x="499.0" y="1110.0" font-size="10.5" fill="#333">Mammalia: probability of K at position 5 (equal-rates / two-rate Mk model)</text>
+</svg>

@@ -70,7 +70,7 @@ in the ledger species name.
   (R, +1), *Oncorhynchus mykiss* (K, 0) and *Rattus norvegicus* (Q, +1). They are pruned from the
   tree before Fitch and enumeration (49 taxa counted). Without Murinae, Euarchontoglires is
   uniformly neutral and Resolution counts it once; the single +1 at Murinae had split it into
-  four (Primates, *Heterocephalus*, Cricetidae, Murinae). Result: 13 branches, 12 opportunity +
+  four (Catarrhini [the three primates of the panel], *Heterocephalus*, Cricetidae, Murinae). Result: 13 branches, 12 opportunity +
   1 regain (Delphinidae), identical under both readings of ambiguous nodes and under the
   revised enumeration `enumerate_branches_v2` (`enumeration_v2_identical`).
   Earlier releases of this area shipped the count without Reversal (16 = 14 + 2, regains

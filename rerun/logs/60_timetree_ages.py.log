@@ -1,0 +1,6 @@
+  reversal: Teleostei (217.60514) <= Clupeocephala (217.60514) -> branch set to 0.1 Myr
+  wrote tree52_timetree.nwk (51 nodes with TimeTree ages, 0 placeholder, 1 branches set to 0.1 Myr)
+  2nd pair Theria: 1st=159.15818  2nd=159.15818
+  2nd pair Mammalia: 1st=181.19192  2nd=181.19192
+  2nd pair Delphinidae: 1st=7.81228  2nd=7.81228
+GUARD_SUMMARY stage=60_timetree_ages run=51 skip=0 fail=0 na=0 total=51 reversals=1 pair2_differs=0 placeholder=0

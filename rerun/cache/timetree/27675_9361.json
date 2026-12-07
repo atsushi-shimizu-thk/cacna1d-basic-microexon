@@ -1,0 +1,417 @@
+{
+    "taxon_a": "southern two-toed sloth",
+    "taxon_b": "nine-banded armadillo",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 130,
+            "pubmed_id": 11487408,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "The evolution of armadillos, anteaters and sloths depicted by nuclear and mitochondrial phylogenies: implications for the status of the enigmatic fossil Eurotamandua.",
+            "year": 2001,
+            "time": 63,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 140,
+            "pubmed_id": 12552136,
+            "ref_id": null,
+            "author": "Springer",
+            "title": "Placental mammal diversification and the Cretaceous-Tertiary boundary.",
+            "year": 2003,
+            "time": 75.5,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 111,
+            "pubmed_id": 15115541,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "Influence of Tertiary paleoenvironmental changes on the diversification of South American mammals: a relaxed molecular clock study within xenarthrans.",
+            "year": 2004,
+            "time": 65,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 828,
+            "pubmed_id": 16751257,
+            "ref_id": null,
+            "author": "Kullberg",
+            "title": "Housekeeping genes for phylogenetic analysis of eutherian relationships.",
+            "year": 2006,
+            "time": 38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 649,
+            "pubmed_id": 17392779,
+            "ref_id": null,
+            "author": "Bininda-Emonds",
+            "title": "The delayed rise of present-day mammals.",
+            "year": 2007,
+            "time": 72.5,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 648,
+            "pubmed_id": 17322288,
+            "ref_id": null,
+            "author": "Murphy",
+            "title": "Using genomic data to unravel the root of the placental mammal phylogeny.",
+            "year": 2007,
+            "time": 72.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1621,
+            "pubmed_id": 18590805,
+            "ref_id": null,
+            "author": "Arnason",
+            "title": "Mitogenomic relationships of placental mammals and molecular estimates of their divergences.",
+            "year": 2008,
+            "time": 79,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 56.39,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 70.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2108,
+            "pubmed_id": 20591845,
+            "ref_id": null,
+            "author": "Hallstr\u00f6m",
+            "title": "Mammalian evolution may not be strictly bifurcating.",
+            "year": 2010,
+            "time": 65.08,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 67.76,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2973,
+            "pubmed_id": 22896648,
+            "ref_id": null,
+            "author": "Soria-Carrasco",
+            "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+            "year": 2012,
+            "time": 60.68,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2420,
+            "pubmed_id": 22628470,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+            "year": 2012,
+            "time": 69.36,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3712,
+            "pubmed_id": 26556496,
+            "ref_id": null,
+            "author": "Gibb",
+            "title": "Shotgun Mitogenomics Provides a Reference Phylogenetic Framework and Timescale for Living Xenarthrans.",
+            "year": 2016,
+            "time": 67.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5021,
+            "pubmed_id": 26906483,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "The phylogenetic affinities of the extinct glyptodonts",
+            "year": 2016,
+            "time": 67.78,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4228,
+            "pubmed_id": 27158910,
+            "ref_id": null,
+            "author": "Mitchell",
+            "title": "Ancient DNA from the extinct South American giant glyptodont Doedicurus sp. (Xenarthra: Glyptodontidae) reveals that glyptodonts evolved from Eocene armadillos.",
+            "year": 2016,
+            "time": 80.39,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 63.56,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4450,
+            "pubmed_id": null,
+            "ref_id": "Laurin2018a",
+            "author": "Laurin",
+            "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+            "year": 2022,
+            "time": 56.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 57.65,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 27675,
+    "taxon_b_id": 9361,
+    "scientific_name_a": "Choloepus didactylus",
+    "scientific_name_b": "Dasypus novemcinctus",
+    "common_name_a": "southern two-toed sloth",
+    "common_name_b": "nine-banded armadillo",
+    "sum_simple_mol_time": 66.00498266667437,
+    "sum_median_time": 67.7,
+    "ncbi_crown": {
+        "scientific_name": "Xenarthra",
+        "taxon_id": 9348,
+        "precomputed_age": 66.00498266667437,
+        "adjusted_age": 66.00498,
+        "precomputed_ci_low": 62.08636224636614,
+        "precomputed_ci_high": 69.9236030869826,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 57.65,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 63.56,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4450,
+                "pubmed_id": null,
+                "ref_id": "Laurin2018a",
+                "author": "Laurin",
+                "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+                "year": 2022,
+                "time": 56.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3712,
+                "pubmed_id": 26556496,
+                "ref_id": null,
+                "author": "Gibb",
+                "title": "Shotgun Mitogenomics Provides a Reference Phylogenetic Framework and Timescale for Living Xenarthrans.",
+                "year": 2016,
+                "time": 67.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5021,
+                "pubmed_id": 26906483,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "The phylogenetic affinities of the extinct glyptodonts",
+                "year": 2016,
+                "time": 67.78,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4228,
+                "pubmed_id": 27158910,
+                "ref_id": null,
+                "author": "Mitchell",
+                "title": "Ancient DNA from the extinct South American giant glyptodont Doedicurus sp. (Xenarthra: Glyptodontidae) reveals that glyptodonts evolved from Eocene armadillos.",
+                "year": 2016,
+                "time": 80.39,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2973,
+                "pubmed_id": 22896648,
+                "ref_id": null,
+                "author": "Soria-Carrasco",
+                "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+                "year": 2012,
+                "time": 60.68,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 69.36,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 67.76,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2108,
+                "pubmed_id": 20591845,
+                "ref_id": null,
+                "author": "Hallstr\u00f6m",
+                "title": "Mammalian evolution may not be strictly bifurcating.",
+                "year": 2010,
+                "time": 65.08,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 56.39,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 70.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1621,
+                "pubmed_id": 18590805,
+                "ref_id": null,
+                "author": "Arnason",
+                "title": "Mitogenomic relationships of placental mammals and molecular estimates of their divergences.",
+                "year": 2008,
+                "time": 79,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 649,
+                "pubmed_id": 17392779,
+                "ref_id": null,
+                "author": "Bininda-Emonds",
+                "title": "The delayed rise of present-day mammals.",
+                "year": 2007,
+                "time": 72.5,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 648,
+                "pubmed_id": 17322288,
+                "ref_id": null,
+                "author": "Murphy",
+                "title": "Using genomic data to unravel the root of the placental mammal phylogeny.",
+                "year": 2007,
+                "time": 72.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 828,
+                "pubmed_id": 16751257,
+                "ref_id": null,
+                "author": "Kullberg",
+                "title": "Housekeeping genes for phylogenetic analysis of eutherian relationships.",
+                "year": 2006,
+                "time": 38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 111,
+                "pubmed_id": 15115541,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "Influence of Tertiary paleoenvironmental changes on the diversification of South American mammals: a relaxed molecular clock study within xenarthrans.",
+                "year": 2004,
+                "time": 65,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 140,
+                "pubmed_id": 12552136,
+                "ref_id": null,
+                "author": "Springer",
+                "title": "Placental mammal diversification and the Cretaceous-Tertiary boundary.",
+                "year": 2003,
+                "time": 75.5,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 130,
+                "pubmed_id": 11487408,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "The evolution of armadillos, anteaters and sloths depicted by nuclear and mitochondrial phylogenies: implications for the status of the enigmatic fossil Eurotamandua.",
+                "year": 2001,
+                "time": 63,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 19,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=27675&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=9361&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{72.9,72.5,70.5,65,63,67.7,80.3878,67.78261,63.562,57.65482,38,79,69.3617,56.6,67.7572,56.3884,60.67641,81,70,65.08}",
+        "precomputed_age": 66.00498266667437,
+        "precomputed_ci_low": 62.08636224636614,
+        "precomputed_ci_high": 69.9236030869826,
+        "adjusted_age": 66.00498
+    },
+    "version": 20260820
+}

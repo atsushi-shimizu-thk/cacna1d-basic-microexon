@@ -1,0 +1,52 @@
+node	n_leaves	age_used_Myr	source	leaf_a	leaf_b	taxid_a	taxid_b	adjusted_age	precomputed_age	ci_low	ci_high	pairs_tried	substituted_pair	pair2_leaf_a	pair2_leaf_b	pair2_adjusted_age	pair2_differs
+Gnathostomata	52	463.24246	adjusted_age	Leucoraja_erinacea	Acipenser_ruthenus	7782	7906	463.24246	463.2424614767318	447.1226792010432	479.36224375242045	1	no				
+Chondrichthyes	2	273.30749	adjusted_age	Leucoraja_erinacea	Scyliorhinus_retifer	7782	107947	273.30749	273.30748865715907	243.66158944063497	302.9533878736832	1	no				
+Osteichthyes	50	435.12563	adjusted_age	Acipenser_ruthenus	Latimeria_chalumnae	7906	7897	435.12563	435.12562641043445	428.1353989674493	442.1158538534196	1	no				
+Actinopterygii	8	347.07202	adjusted_age	Acipenser_ruthenus	Paramormyrops_kingsleyae	7906	1676925	347.07202	347.07202483406286	329.36701425718684	364.7770354109389	1	no				
+Acipenseriformes	2	138.29867	adjusted_age	Acipenser_ruthenus	Polyodon_spathula	7906	7913	138.29867	138.29867386801334	125.44285869475371	151.15448904127297	1	no				
+Teleostei	6	217.60514	adjusted_age	Paramormyrops_kingsleyae	Danio_rerio	1676925	7955	217.60514	213.54696132870765	187.22069815911857	239.87322449829674	1	no				
+Clupeocephala	5	217.60514	adjusted_age	Danio_rerio	Oncorhynchus_mykiss	7955	8022	217.60514	220.35924149825414	203.54814962467321	237.17033337183506	1	no				
+Ostariophysi	3	144.37839	adjusted_age	Danio_rerio	Ictalurus_punctatus	7955	7998	144.37839	144.37839264396607	132.4046310816838	156.35215420624834	1	no				
+Siluriphysi	2	126.53097	adjusted_age	Ictalurus_punctatus	Electrophorus_electricus	7998	8005	126.53097	126.53096772845886	115.53596868342046	137.52596677349726	1	no				
+Euteleosteomorpha	2	194.19774	adjusted_age	Oncorhynchus_mykiss	Oryzias_latipes	8022	8090	194.19774	200.366948514419	180.42429383964523	220.30960318919276	1	no				
+Sarcopterygii	42	412.46114	adjusted_age	Latimeria_chalumnae	Ambystoma_mexicanum	7897	8296	412.46114	412.46113625971003	403.6755101535166	421.24676236590346	1	no				
+Tetrapoda	41	352.08192	adjusted_age	Ambystoma_mexicanum	Anolis_carolinensis	8296	28377	352.08192	352.08191893590595	349.4414735503424	354.7223643214695	1	no				
+Amphibia	3	289.94838	adjusted_age	Ambystoma_mexicanum	Xenopus_laevis	8296	8355	289.94838	289.9483806451688	278.8615842355221	301.0351770548155	1	no				
+Pipidae	2	67.26868	adjusted_age	Xenopus_laevis	Xenopus_tropicalis	8355	8364	67.26868	67.26868336284588	48.67951017000222	85.85785655568954	1	no				
+Amniota	38	318.82488	adjusted_age	Anolis_carolinensis	Ornithorhynchus_anatinus	28377	9258	318.82488	318.8248776320549	316.68717845111286	320.96257681299693	1	no				
+Reptilia	3	280.68497	adjusted_age	Anolis_carolinensis	Columba_livia	28377	8932	280.68497	280.6849720961846	276.5517926558291	284.8181515365401	1	no				
+Aves	2	96.40670	adjusted_age	Columba_livia	Gallus_gallus	8932	9031	96.4067	96.40669571614288	90.20486959912388	102.60852183316187	1	no				
+Mammalia	35	181.19192	adjusted_age	Ornithorhynchus_anatinus	Monodelphis_domestica	9258	13616	181.19192	181.19191752501615	168.09370425708732	194.29013079294498	1	no	Tachyglossus_aculeatus	Sminthopsis_crassicaudata	181.19192	no
+Monotremata	2	47.07980	adjusted_age	Ornithorhynchus_anatinus	Tachyglossus_aculeatus	9258	9261	47.0798	47.07980090000228	38.414801408683246	55.74480039132132	1	no				
+Theria	33	159.15818	adjusted_age	Monodelphis_domestica	Heterocephalus_glaber	13616	10181	159.15818	159.1581830164024	152.24224520775496	166.07412082504985	1	no	Sminthopsis_crassicaudata	Cricetulus_griseus	159.15818	no
+Marsupialia	4	70.24086	adjusted_age	Monodelphis_domestica	Sminthopsis_crassicaudata	13616	9301	70.24086	73.80681892418411	65.63357613338863	81.9800617149796	1	no				
+Australidelphia	3	56.94327	adjusted_age	Sminthopsis_crassicaudata	Vombatus_ursinus	9301	29139	56.94327	56.943269221686414	50.91975903407682	62.96677940929601	1	no				
+Dasyuromorphia	2	22.71808	adjusted_age	Sminthopsis_crassicaudata	Sarcophilus_harrisii	9301	9305	22.71808	22.718080000015103	19.242617988075263	26.193542011954943	1	no				
+Placentalia	29	96.97232	adjusted_age	Loxodonta_africana	Heterocephalus_glaber	9785	10181	96.97232	96.97232292468553	92.48266675326553	101.46197909610552	1	no				
+Atlantogenata	3	90.59373	adjusted_age	Loxodonta_africana	Choloepus_didactylus	9785	27675	90.59373	90.59373042112512	85.61146753093195	95.57599331131829	1	no				
+Xenarthra	2	66.00498	adjusted_age	Choloepus_didactylus	Dasypus_novemcinctus	27675	9361	66.00498	66.00498266667437	62.08636224636614	69.9236030869826	1	no				
+Boreoeutheria	26	89.48067	adjusted_age	Heterocephalus_glaber	Myotis_brandtii	10181	109478	89.48067	89.48066966415587	86.01842015691636	92.94291917139537	1	no				
+Euarchontoglires	9	83.51396	adjusted_age	Homo_sapiens	Heterocephalus_glaber	9606	10181	83.51396	83.51395605057974	80.13669528675152	86.89121681440795	1	no				
+Catarrhini	3	28.89794	adjusted_age	Homo_sapiens	Macaca_fascicularis	9606	9541	28.89794	28.89794378125726	27.810465034188905	29.985422528325618	1	no				
+Hominidae	2	15.63404	adjusted_age	Homo_sapiens	Pongo_abelii	9606	9601	15.63404	15.63404182670767	14.904309179567317	16.36377447384802	1	no				
+Rodentia	6	69.81511	adjusted_age	Heterocephalus_glaber	Cricetulus_griseus	10181	10029	69.81511	70.8958259695146	63.250236712536406	78.5414152264928	1	no				
+Muroidea	5	26.21720	adjusted_age	Cricetulus_griseus	Rattus_norvegicus	10029	10116	26.2172	26.93589145709412	24.147838773515417	29.72394414067282	1	no				
+Cricetidae	3	19.44472	adjusted_age	Cricetulus_griseus	Peromyscus_leucopus	10029	10041	19.44472	18.751940326082057	14.42622221116688	23.077658440997233	1	no				
+Cricetinae	2	13.38904	adjusted_age	Cricetulus_griseus	Mesocricetus_auratus	10029	10036	13.38904	13.389035321961222	9.410694618030261	17.367376025892185	1	no				
+Murinae	2	13.27372	adjusted_age	Rattus_norvegicus	Mus_musculus	10116	10090	13.27372	19.43005423427962	16.891101085273515	21.969007383285724	1	no				
+Laurasiatheria	17	79.30243	adjusted_age	Myotis_brandtii	Phoca_vitulina	109478	9720	79.30243	79.30242765604451	76.16212127960246	82.44273403248657	1	no				
+Carnivora_Cetart	16	75.95421	adjusted_age	Phoca_vitulina	Sus_scrofa	9720	9823	75.95421	75.95421279686649	72.06159162572847	79.8468339680045	1	no				
+Cetartiodactyla	15	58.95515	adjusted_age	Sus_scrofa	Bos_taurus	9823	9913	58.95515	58.95514931176172	55.54297668667962	62.36732193684382	1	no				
+Ruminantia_Whippo	14	56.76222	adjusted_age	Bos_taurus	Hippopotamus_amphibius	9913	9833	56.76222	56.7622161195267	54.9163645579609	58.6080676810925	1	no				
+Whippomorpha	13	53.00687	adjusted_age	Hippopotamus_amphibius	Eubalaena_glacialis	9833	27606	53.00687	53.00686777776532	51.78343752396394	54.230298031566704	1	no				
+Cetacea	12	33.54771	adjusted_age	Eubalaena_glacialis	Physeter_macrocephalus	27606	9755	33.54771	33.54770915734808	32.38363936636453	34.711778948331634	1	no				
+Mysticeti	3	24.32934	adjusted_age	Eubalaena_glacialis	Balaenoptera_musculus	27606	9771	24.32934	24.32934116436783	21.759379609194927	26.89930271954073	1	no				
+Balaenopteridae	2	9.28737	adjusted_age	Balaenoptera_musculus	Balaenoptera_edeni(for Balaenoptera_ricei)	9771	9769	9.28737	9.287372142857143	7.701803107658697	10.872941178055589	2	yes				
+Odontoceti	9	32.71618	adjusted_age	Physeter_macrocephalus	Phocoena_sinus	9755	42100	32.71618	32.71617951636915	31.687813134510506	33.7445458982278	1	no				
+Physeteroidea	2	24.23905	adjusted_age	Physeter_macrocephalus	Kogia_breviceps	9755	27615	24.23905	24.23904729168635	23.30435995435564	25.173734629017062	1	no				
+Ziphi_Delphinoidea	7	32.04008	adjusted_age	Mesoplodon_densirostris	Phocoena_sinus	48708	42100	32.04008	32.04008054972609	30.995531365979897	33.08462973347228	1	no				
+Delphinoidea	6	17.59482	adjusted_age	Phocoena_sinus	Peponocephala_electra	42100	103596	17.59482	17.59481886400852	16.365203863455744	18.824433864561296	1	no				
+Delphinidae	5	7.81228	adjusted_age	Lagenorhynchus_albirostris	Peponocephala_electra	27610	103596	7.81228	7.812276431431515	6.061069852092096	9.563483010770934	1	no	Lagenorhynchus_albirostris	Sotalia_guianensis	7.81228	no
+Delphinidae_core	4	7.62042	adjusted_age	Peponocephala_electra	Sotalia_guianensis	103596	338729	7.62042	7.7762159428322155	5.923844535000435	9.628587350663997	1	no				
+Globicephalinae	2	4.61399	adjusted_age	Peponocephala_electra	Pseudorca_crassidens	103596	82174	4.61399	4.62710795942342	4.010911887891577	5.243304030955263	1	no				
+Delphininae	2	6.93256	adjusted_age	Sotalia_guianensis	Tursiops_truncatus	338729	9739	6.93256	6.932557265838651	6.426752941395877	7.438361590281424	1	no				

@@ -1,0 +1,1317 @@
+{
+    "taxon_a": "naked mole-rat",
+    "taxon_b": "Brandt's bat",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 769,
+            "pubmed_id": 1909377,
+            "ref_id": null,
+            "author": "Saccone",
+            "title": "The main regulatory region of mammalian mitochondrial DNA: structure-function model and evolutionary pattern.",
+            "year": 1991,
+            "time": 45.4,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 162,
+            "pubmed_id": 8056314,
+            "ref_id": null,
+            "author": "Janke",
+            "title": "The marsupial mitochondrial genome and the evolution of placental mammals.",
+            "year": 1994,
+            "time": 103.5,
+            "tree_count": 6
+        },
+        {
+            "citation_num": 511,
+            "pubmed_id": 8622763,
+            "ref_id": "Hedges1996a",
+            "author": "Hedges",
+            "title": "Continental breakup and the ordinal diversification of birds and mammals",
+            "year": 1996,
+            "time": 101.5,
+            "tree_count": 4
+        },
+        {
+            "citation_num": 1127,
+            "pubmed_id": null,
+            "ref_id": "Schreiber1997a",
+            "author": "Schreiber",
+            "title": "Strepsirhine dichotomy from a human perspective (Primates: Lorisoidea+ Lemuroidea)",
+            "year": 1997,
+            "time": 80,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 148,
+            "pubmed_id": 9582070,
+            "ref_id": null,
+            "author": "Kumar",
+            "title": "A molecular timescale for vertebrate evolution.",
+            "year": 1998,
+            "time": 92,
+            "tree_count": 26
+        },
+        {
+            "citation_num": 137,
+            "pubmed_id": 12078636,
+            "ref_id": null,
+            "author": "Waddell",
+            "title": "Assessing the Cretaceous superordinal divergence times within birds and placental mammals by using whole mitochondrial protein sequences and an extended statistical framework.",
+            "year": 1999,
+            "time": 151.5,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 371,
+            "pubmed_id": 9929383,
+            "ref_id": null,
+            "author": "Matassi",
+            "title": "The members of the RH gene family (RH50 and RH30) followed different evolutionary pathways.",
+            "year": 1999,
+            "time": 65.3,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 388,
+            "pubmed_id": 11396581,
+            "ref_id": null,
+            "author": "Eizirik",
+            "title": "Molecular dating and biogeography of the early placental mammal radiation.",
+            "year": 2001,
+            "time": 83.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 172,
+            "pubmed_id": 12082125,
+            "ref_id": null,
+            "author": "Huchon",
+            "title": "Rodent phylogeny and a timescale for the evolution of Glires: evidence from an extensive taxon sampling using three nuclear genes.",
+            "year": 2002,
+            "time": 83.2,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 38,
+            "pubmed_id": 12878465,
+            "ref_id": null,
+            "author": "Douady",
+            "title": "Molecular estimation of eulipotyphlan divergence times and the evolution of \"Insectivora\".",
+            "year": 2003,
+            "time": 94,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 412,
+            "pubmed_id": 12878468,
+            "ref_id": null,
+            "author": "Misawa",
+            "title": "Revisiting the Glires concept--phylogenetic analysis of nuclear sequences.",
+            "year": 2003,
+            "time": 94,
+            "tree_count": 5
+        },
+        {
+            "citation_num": 408,
+            "pubmed_id": 12644563,
+            "ref_id": null,
+            "author": "Glazko",
+            "title": "Estimation of divergence times for major lineages of primate species.",
+            "year": 2003,
+            "time": 104.93,
+            "tree_count": 5
+        },
+        {
+            "citation_num": 166,
+            "pubmed_id": 12195029,
+            "ref_id": null,
+            "author": "Nei",
+            "title": "The Wilhelmine E. Key 2001 Invitational Lecture. Estimation of divergence times for a few mammalian and several primate species.",
+            "year": 2003,
+            "time": 97.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 50,
+            "pubmed_id": 15008417,
+            "ref_id": null,
+            "author": "Douzery",
+            "title": "Local molecular clocks in three nuclear genes: divergence times for rodents and other mammals and incompatibility among fossil calibrations.",
+            "year": 2003,
+            "time": 74.5,
+            "tree_count": 5
+        },
+        {
+            "citation_num": 140,
+            "pubmed_id": 12552136,
+            "ref_id": null,
+            "author": "Springer",
+            "title": "Placental mammal diversification and the Cretaceous-Tertiary boundary.",
+            "year": 2003,
+            "time": 91.5,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 118,
+            "pubmed_id": 12878472,
+            "ref_id": null,
+            "author": "Woodburne",
+            "title": "The evolution of tribospheny and the antiquity of mammalian clades.",
+            "year": 2003,
+            "time": 91,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 26,
+            "pubmed_id": 15522813,
+            "ref_id": null,
+            "author": "Douzery",
+            "title": "Rabbits, if anything, are likely Glires.",
+            "year": 2004,
+            "time": 76.7,
+            "tree_count": 3
+        },
+        {
+            "citation_num": 111,
+            "pubmed_id": 15115541,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "Influence of Tertiary paleoenvironmental changes on the diversification of South American mammals: a relaxed molecular clock study within xenarthrans.",
+            "year": 2004,
+            "time": 94,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 101,
+            "pubmed_id": 16551580,
+            "ref_id": null,
+            "author": "Poux",
+            "title": "Arrival and diversification of caviomorph rodents and platyrrhine primates in South America.",
+            "year": 2006,
+            "time": 101,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 644,
+            "pubmed_id": 16683862,
+            "ref_id": null,
+            "author": "Drummond",
+            "title": "Relaxed phylogenetics and dating with confidence.",
+            "year": 2006,
+            "time": 81,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 76,
+            "pubmed_id": 16774978,
+            "ref_id": null,
+            "author": "Pereira",
+            "title": "A mitogenomic timescale for birds detects variable phylogenetic rates of molecular evolution and refutes the standard molecular clock.",
+            "year": 2006,
+            "time": 144.1,
+            "tree_count": 19
+        },
+        {
+            "citation_num": 2224,
+            "pubmed_id": 17440620,
+            "ref_id": null,
+            "author": "Kitazoe",
+            "title": "Robust time estimation reconciles views of the antiquity of placental mammals.",
+            "year": 2007,
+            "time": 74.57,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 649,
+            "pubmed_id": 17392779,
+            "ref_id": null,
+            "author": "Bininda-Emonds",
+            "title": "The delayed rise of present-day mammals.",
+            "year": 2007,
+            "time": 98.9,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 648,
+            "pubmed_id": 17322288,
+            "ref_id": null,
+            "author": "Murphy",
+            "title": "Using genomic data to unravel the root of the placental mammal phylogeny.",
+            "year": 2007,
+            "time": 97.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2337,
+            "pubmed_id": 17630282,
+            "ref_id": null,
+            "author": "Hallstr\u00f6m",
+            "title": "Phylogenomic data analyses provide evidence that Xenarthra and Afrotheria are sister groups.",
+            "year": 2007,
+            "time": 96.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4465,
+            "pubmed_id": 17997052,
+            "ref_id": null,
+            "author": "Igawa",
+            "title": "Complete mitochondrial genomes of three neobatrachian anurans: a case study of divergence time estimation using different data and calibration settings.",
+            "year": 2008,
+            "time": 113,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1621,
+            "pubmed_id": 18590805,
+            "ref_id": null,
+            "author": "Arnason",
+            "title": "Mitogenomic relationships of placental mammals and molecular estimates of their divergences.",
+            "year": 2008,
+            "time": 99,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1629,
+            "pubmed_id": 18505555,
+            "ref_id": null,
+            "author": "Hallstr\u00f6m",
+            "title": "Resolution among major placental mammal interordinal relationships with genome data imply that speciation influenced their earliest radiations.",
+            "year": 2008,
+            "time": 95.31,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2440,
+            "pubmed_id": 19392714,
+            "ref_id": null,
+            "author": "Fritz",
+            "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+            "year": 2009,
+            "time": 96.2,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 897,
+            "pubmed_id": 19805098,
+            "ref_id": null,
+            "author": "Phillips",
+            "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+            "year": 2009,
+            "time": 85.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2181,
+            "pubmed_id": 19633192,
+            "ref_id": null,
+            "author": "Alfaro",
+            "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+            "year": 2009,
+            "time": 88.61,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2438,
+            "pubmed_id": null,
+            "ref_id": "Hedges2009TTOL",
+            "author": "Hedges",
+            "title": "The TimeTree of Life",
+            "year": 2009,
+            "time": 97.4,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4467,
+            "pubmed_id": 18824224,
+            "ref_id": null,
+            "author": "Matsui",
+            "title": "Molecular phylogeny and evolution of prosimians based on complete sequences of mitochondrial DNAs.",
+            "year": 2009,
+            "time": 103.85,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1935,
+            "pubmed_id": null,
+            "ref_id": "Sudarto2010a",
+            "author": "Sudarto",
+            "title": "Mitochondrial genomic divergence in coelacanths (Latimeria): slow rate of evolution or recent speciation?",
+            "year": 2010,
+            "time": 95,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1292,
+            "pubmed_id": 20838784,
+            "ref_id": null,
+            "author": "Babb",
+            "title": "AVPR1A sequence variation in monogamous owl monkeys (Aotus azarai) and its implications for the evolution of platyrrhine social behavior.",
+            "year": 2010,
+            "time": 57.41,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1414,
+            "pubmed_id": 21940861,
+            "ref_id": null,
+            "author": "Meredith",
+            "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+            "year": 2011,
+            "time": 89.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1781,
+            "pubmed_id": 21620437,
+            "ref_id": null,
+            "author": "Jameson",
+            "title": "Genomic data reject the hypothesis of a prosimian primate clade.",
+            "year": 2011,
+            "time": 83.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2407,
+            "pubmed_id": 22536316,
+            "ref_id": null,
+            "author": "Psouni",
+            "title": "Impact of carnivory on human development and evolution revealed by a new unifying model of weaning in mammals.",
+            "year": 2012,
+            "time": 92.68,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2436,
+            "pubmed_id": 22369503,
+            "ref_id": null,
+            "author": "Nyakatura",
+            "title": "Updating the evolutionary history of Carnivora (Mammalia): a new species-level supertree complete with divergence time estimates.",
+            "year": 2012,
+            "time": 105.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2412,
+            "pubmed_id": 22720083,
+            "ref_id": null,
+            "author": "Shen",
+            "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+            "year": 2012,
+            "time": 83.01,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2414,
+            "pubmed_id": 22431616,
+            "ref_id": null,
+            "author": "Crottini",
+            "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+            "year": 2012,
+            "time": 117.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3055,
+            "pubmed_id": 23071573,
+            "ref_id": null,
+            "author": "Wu",
+            "title": "Molecular and paleontological evidence for a post-Cretaceous origin of rodents.",
+            "year": 2012,
+            "time": 69.8,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2973,
+            "pubmed_id": 22896648,
+            "ref_id": null,
+            "author": "Soria-Carrasco",
+            "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+            "year": 2012,
+            "time": 92.38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2424,
+            "pubmed_id": null,
+            "ref_id": "Ge2012a",
+            "author": "Ge",
+            "title": "Did the expansion of C4 plants drive extinction and massive range contraction of micromammals? Inferences from food preference and historical biogeography of pikas",
+            "year": 2012,
+            "time": 65.57,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2420,
+            "pubmed_id": 22628470,
+            "ref_id": null,
+            "author": "dos Reis",
+            "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+            "year": 2012,
+            "time": 83.85,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4628,
+            "pubmed_id": null,
+            "ref_id": "Liu2012a",
+            "author": "Liu",
+            "title": "Bioinformatics Analysis of Melanocortin-1 Receptor Gene for Silver Fox and Other Species",
+            "year": 2012,
+            "time": 94.45,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3274,
+            "pubmed_id": 23624526,
+            "ref_id": null,
+            "author": "Wang",
+            "title": "The draft genomes of soft-shell turtle and green sea turtle yield insights into the development and evolution of the turtle-specific body plan.",
+            "year": 2013,
+            "time": 94.51,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 2865,
+            "pubmed_id": null,
+            "ref_id": "Montagnon2013a",
+            "author": "Montagnon",
+            "title": "Strepsirhine Divergence Dates Estimated from Mitochondrial Gene Sequences, and the Status of Daubentonia madagascariensis",
+            "year": 2013,
+            "time": 59.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3275,
+            "pubmed_id": 23637943,
+            "ref_id": null,
+            "author": "Davies",
+            "title": "The evolution of bat vestibular systems in the face of potential antagonistic selection pressures for flight and echolocation.",
+            "year": 2013,
+            "time": 101.63,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3010,
+            "pubmed_id": 23533597,
+            "ref_id": null,
+            "author": "Soares",
+            "title": "Evaluating purifying selection in the mitochondrial DNA of various mammalian species.",
+            "year": 2013,
+            "time": 88.6,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3391,
+            "pubmed_id": 24583291,
+            "ref_id": null,
+            "author": "Pozzi",
+            "title": "Primate phylogenetic relationships and divergence dates inferred from complete mitochondrial genomes.",
+            "year": 2014,
+            "time": 88.02,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4537,
+            "pubmed_id": 26416383,
+            "ref_id": null,
+            "author": "Igea",
+            "title": "Multilocus species trees and species delimitation in a temporal context: application to the water shrews of the genus Neomys.",
+            "year": 2015,
+            "time": 92.23,
+            "tree_count": 2
+        },
+        {
+            "citation_num": 4761,
+            "pubmed_id": 28678835,
+            "ref_id": null,
+            "author": "Bhak",
+            "title": "Myotis rufoniger genome sequence and analyses: M. rufoniger's genomic feature and the decreasing effective population size of Myotis bats ",
+            "year": 2017,
+            "time": 97.5,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4762,
+            "pubmed_id": 29112761,
+            "ref_id": null,
+            "author": "Yang",
+            "title": "Draft genome of the Marco Polo Sheep (Ovis ammon polii)",
+            "year": 2017,
+            "time": 100.38,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4419,
+            "pubmed_id": 29653534,
+            "ref_id": null,
+            "author": "Delsuc",
+            "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+            "year": 2018,
+            "time": 61.97,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4395,
+            "pubmed_id": 29331683,
+            "ref_id": null,
+            "author": "Springer",
+            "title": "Appropriate fossil calibrations and tree constraints uphold the Mesozoic divergence of solenodons from other extant mammals",
+            "year": 2018,
+            "time": 82.35,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4408,
+            "pubmed_id": 29528459,
+            "ref_id": null,
+            "author": "Li",
+            "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+            "year": 2018,
+            "time": 109.29,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 4450,
+            "pubmed_id": null,
+            "ref_id": "Laurin2018a",
+            "author": "Laurin",
+            "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+            "year": 2022,
+            "time": 79.9,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5108,
+            "pubmed_id": 34937052,
+            "ref_id": null,
+            "author": "\u00c1lvarez-Carretero",
+            "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+            "year": 2022,
+            "time": 75.14,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5445,
+            "pubmed_id": 39604663,
+            "ref_id": null,
+            "author": "Bortoluzzi",
+            "title": "Genome assembly of wisent (Bison bonasus) uncovers a deletion that likely inactivates the THRSP gene",
+            "year": 2024,
+            "time": 52.76,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5423,
+            "pubmed_id": 39530650,
+            "ref_id": null,
+            "author": "Liu",
+            "title": "Comparative Genomics Provides Insights into Adaptive Evolution and Demographics of Bats",
+            "year": 2024,
+            "time": 78.58,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5359,
+            "pubmed_id": 38945974,
+            "ref_id": null,
+            "author": "Hogg",
+            "title": "Extant and extinct bilby genomes combined with Indigenous knowledge improve conservation of a unique Australian marsupial",
+            "year": 2024,
+            "time": 76.19,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5545,
+            "pubmed_id": 40339119,
+            "ref_id": null,
+            "author": "Cai",
+            "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+            "year": 2025,
+            "time": 83.12,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5483,
+            "pubmed_id": 39880942,
+            "ref_id": null,
+            "author": "Morales",
+            "title": "Bat genomes illuminate adaptations to viral tolerance and disease resistance",
+            "year": 2025,
+            "time": 64,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 10181,
+    "taxon_b_id": 109478,
+    "scientific_name_a": "Heterocephalus glaber",
+    "scientific_name_b": "Myotis brandtii",
+    "common_name_a": "naked mole-rat",
+    "common_name_b": "Brandt's bat",
+    "sum_simple_mol_time": 89.48066966415587,
+    "sum_median_time": 92,
+    "ncbi_crown": {
+        "scientific_name": "Boreoeutheria",
+        "taxon_id": 1437010,
+        "precomputed_age": 89.48066966415587,
+        "adjusted_age": 89.48067,
+        "precomputed_ci_low": 86.01842015691636,
+        "precomputed_ci_high": 92.94291917139537,
+        "hit_records": [
+            {
+                "citation_num": 5545,
+                "pubmed_id": 40339119,
+                "ref_id": null,
+                "author": "Cai",
+                "title": "Distinct latitudinal patterns of molecular rates across vertebrates",
+                "year": 2025,
+                "time": 83.12,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5483,
+                "pubmed_id": 39880942,
+                "ref_id": null,
+                "author": "Morales",
+                "title": "Bat genomes illuminate adaptations to viral tolerance and disease resistance",
+                "year": 2025,
+                "time": 64,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5445,
+                "pubmed_id": 39604663,
+                "ref_id": null,
+                "author": "Bortoluzzi",
+                "title": "Genome assembly of wisent (Bison bonasus) uncovers a deletion that likely inactivates the THRSP gene",
+                "year": 2024,
+                "time": 52.76,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5423,
+                "pubmed_id": 39530650,
+                "ref_id": null,
+                "author": "Liu",
+                "title": "Comparative Genomics Provides Insights into Adaptive Evolution and Demographics of Bats",
+                "year": 2024,
+                "time": 78.58,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5359,
+                "pubmed_id": 38945974,
+                "ref_id": null,
+                "author": "Hogg",
+                "title": "Extant and extinct bilby genomes combined with Indigenous knowledge improve conservation of a unique Australian marsupial",
+                "year": 2024,
+                "time": 76.19,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4450,
+                "pubmed_id": null,
+                "ref_id": "Laurin2018a",
+                "author": "Laurin",
+                "title": "What do ossification sequences tell us about the origin of extant amphibians?",
+                "year": 2022,
+                "time": 79.9,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 5108,
+                "pubmed_id": 34937052,
+                "ref_id": null,
+                "author": "\u00c1lvarez-Carretero",
+                "title": "A species-level timeline of mammal evolution integrating phylogenomic data",
+                "year": 2022,
+                "time": 75.14,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4419,
+                "pubmed_id": 29653534,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "A phylogenomic framework and timescale for comparative studies of tunicates.",
+                "year": 2018,
+                "time": 61.97,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4395,
+                "pubmed_id": 29331683,
+                "ref_id": null,
+                "author": "Springer",
+                "title": "Appropriate fossil calibrations and tree constraints uphold the Mesozoic divergence of solenodons from other extant mammals",
+                "year": 2018,
+                "time": 82.35,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4408,
+                "pubmed_id": 29528459,
+                "ref_id": null,
+                "author": "Li",
+                "title": "Molecular Phylogeny and Dating Reveal a Terrestrial Origin in the Early Carboniferous for Ascaridoid Nematodes.",
+                "year": 2018,
+                "time": 109.29,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4761,
+                "pubmed_id": 28678835,
+                "ref_id": null,
+                "author": "Bhak",
+                "title": "Myotis rufoniger genome sequence and analyses: M. rufoniger's genomic feature and the decreasing effective population size of Myotis bats ",
+                "year": 2017,
+                "time": 97.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4762,
+                "pubmed_id": 29112761,
+                "ref_id": null,
+                "author": "Yang",
+                "title": "Draft genome of the Marco Polo Sheep (Ovis ammon polii)",
+                "year": 2017,
+                "time": 100.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4537,
+                "pubmed_id": 26416383,
+                "ref_id": null,
+                "author": "Igea",
+                "title": "Multilocus species trees and species delimitation in a temporal context: application to the water shrews of the genus Neomys.",
+                "year": 2015,
+                "time": 92.23,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 3391,
+                "pubmed_id": 24583291,
+                "ref_id": null,
+                "author": "Pozzi",
+                "title": "Primate phylogenetic relationships and divergence dates inferred from complete mitochondrial genomes.",
+                "year": 2014,
+                "time": 88.02,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3274,
+                "pubmed_id": 23624526,
+                "ref_id": null,
+                "author": "Wang",
+                "title": "The draft genomes of soft-shell turtle and green sea turtle yield insights into the development and evolution of the turtle-specific body plan.",
+                "year": 2013,
+                "time": 94.51,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2865,
+                "pubmed_id": null,
+                "ref_id": "Montagnon2013a",
+                "author": "Montagnon",
+                "title": "Strepsirhine Divergence Dates Estimated from Mitochondrial Gene Sequences, and the Status of Daubentonia madagascariensis",
+                "year": 2013,
+                "time": 59.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3275,
+                "pubmed_id": 23637943,
+                "ref_id": null,
+                "author": "Davies",
+                "title": "The evolution of bat vestibular systems in the face of potential antagonistic selection pressures for flight and echolocation.",
+                "year": 2013,
+                "time": 101.63,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3010,
+                "pubmed_id": 23533597,
+                "ref_id": null,
+                "author": "Soares",
+                "title": "Evaluating purifying selection in the mitochondrial DNA of various mammalian species.",
+                "year": 2013,
+                "time": 88.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2407,
+                "pubmed_id": 22536316,
+                "ref_id": null,
+                "author": "Psouni",
+                "title": "Impact of carnivory on human development and evolution revealed by a new unifying model of weaning in mammals.",
+                "year": 2012,
+                "time": 92.68,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2436,
+                "pubmed_id": 22369503,
+                "ref_id": null,
+                "author": "Nyakatura",
+                "title": "Updating the evolutionary history of Carnivora (Mammalia): a new species-level supertree complete with divergence time estimates.",
+                "year": 2012,
+                "time": 105.7,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2412,
+                "pubmed_id": 22720083,
+                "ref_id": null,
+                "author": "Shen",
+                "title": "The development of three long universal nuclear protein-coding locus markers and their application to osteichthyan phylogenetics with nested PCR.",
+                "year": 2012,
+                "time": 83.01,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2414,
+                "pubmed_id": 22431616,
+                "ref_id": null,
+                "author": "Crottini",
+                "title": "Vertebrate time-tree elucidates the biogeographic pattern of a major biotic change around the K-T boundary in Madagascar.",
+                "year": 2012,
+                "time": 117.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3055,
+                "pubmed_id": 23071573,
+                "ref_id": null,
+                "author": "Wu",
+                "title": "Molecular and paleontological evidence for a post-Cretaceous origin of rodents.",
+                "year": 2012,
+                "time": 69.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2973,
+                "pubmed_id": 22896648,
+                "ref_id": null,
+                "author": "Soria-Carrasco",
+                "title": "Diversification rates and the latitudinal gradient of diversity in mammals.",
+                "year": 2012,
+                "time": 92.38,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2424,
+                "pubmed_id": null,
+                "ref_id": "Ge2012a",
+                "author": "Ge",
+                "title": "Did the expansion of C4 plants drive extinction and massive range contraction of micromammals? Inferences from food preference and historical biogeography of pikas",
+                "year": 2012,
+                "time": 65.57,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2420,
+                "pubmed_id": 22628470,
+                "ref_id": null,
+                "author": "dos Reis",
+                "title": "Phylogenomic datasets provide both precision and accuracy in estimating the timescale of placental mammal phylogeny.",
+                "year": 2012,
+                "time": 83.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4628,
+                "pubmed_id": null,
+                "ref_id": "Liu2012a",
+                "author": "Liu",
+                "title": "Bioinformatics Analysis of Melanocortin-1 Receptor Gene for Silver Fox and Other Species",
+                "year": 2012,
+                "time": 94.45,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1414,
+                "pubmed_id": 21940861,
+                "ref_id": null,
+                "author": "Meredith",
+                "title": "Impacts of the Cretaceous Terrestrial Revolution and KPg extinction on mammal diversification.",
+                "year": 2011,
+                "time": 89.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1781,
+                "pubmed_id": 21620437,
+                "ref_id": null,
+                "author": "Jameson",
+                "title": "Genomic data reject the hypothesis of a prosimian primate clade.",
+                "year": 2011,
+                "time": 83.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1935,
+                "pubmed_id": null,
+                "ref_id": "Sudarto2010a",
+                "author": "Sudarto",
+                "title": "Mitochondrial genomic divergence in coelacanths (Latimeria): slow rate of evolution or recent speciation?",
+                "year": 2010,
+                "time": 95,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1292,
+                "pubmed_id": 20838784,
+                "ref_id": null,
+                "author": "Babb",
+                "title": "AVPR1A sequence variation in monogamous owl monkeys (Aotus azarai) and its implications for the evolution of platyrrhine social behavior.",
+                "year": 2010,
+                "time": 57.41,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2440,
+                "pubmed_id": 19392714,
+                "ref_id": null,
+                "author": "Fritz",
+                "title": "Geographical variation in predictors of mammalian extinction risk: big is bad, but only in the tropics.",
+                "year": 2009,
+                "time": 96.2,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 897,
+                "pubmed_id": 19805098,
+                "ref_id": null,
+                "author": "Phillips",
+                "title": "Molecules, morphology, and ecology indicate a recent, amphibious ancestry for echidnas.",
+                "year": 2009,
+                "time": 85.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2181,
+                "pubmed_id": 19633192,
+                "ref_id": null,
+                "author": "Alfaro",
+                "title": "Nine exceptional radiations plus high turnover explain species diversity in jawed vertebrates.",
+                "year": 2009,
+                "time": 88.61,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2438,
+                "pubmed_id": null,
+                "ref_id": "Hedges2009TTOL",
+                "author": "Hedges",
+                "title": "The TimeTree of Life",
+                "year": 2009,
+                "time": 97.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4467,
+                "pubmed_id": 18824224,
+                "ref_id": null,
+                "author": "Matsui",
+                "title": "Molecular phylogeny and evolution of prosimians based on complete sequences of mitochondrial DNAs.",
+                "year": 2009,
+                "time": 103.85,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 4465,
+                "pubmed_id": 17997052,
+                "ref_id": null,
+                "author": "Igawa",
+                "title": "Complete mitochondrial genomes of three neobatrachian anurans: a case study of divergence time estimation using different data and calibration settings.",
+                "year": 2008,
+                "time": 113,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1621,
+                "pubmed_id": 18590805,
+                "ref_id": null,
+                "author": "Arnason",
+                "title": "Mitogenomic relationships of placental mammals and molecular estimates of their divergences.",
+                "year": 2008,
+                "time": 99,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1629,
+                "pubmed_id": 18505555,
+                "ref_id": null,
+                "author": "Hallstr\u00f6m",
+                "title": "Resolution among major placental mammal interordinal relationships with genome data imply that speciation influenced their earliest radiations.",
+                "year": 2008,
+                "time": 95.31,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2224,
+                "pubmed_id": 17440620,
+                "ref_id": null,
+                "author": "Kitazoe",
+                "title": "Robust time estimation reconciles views of the antiquity of placental mammals.",
+                "year": 2007,
+                "time": 74.57,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 649,
+                "pubmed_id": 17392779,
+                "ref_id": null,
+                "author": "Bininda-Emonds",
+                "title": "The delayed rise of present-day mammals.",
+                "year": 2007,
+                "time": 98.9,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 648,
+                "pubmed_id": 17322288,
+                "ref_id": null,
+                "author": "Murphy",
+                "title": "Using genomic data to unravel the root of the placental mammal phylogeny.",
+                "year": 2007,
+                "time": 97.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 2337,
+                "pubmed_id": 17630282,
+                "ref_id": null,
+                "author": "Hallstr\u00f6m",
+                "title": "Phylogenomic data analyses provide evidence that Xenarthra and Afrotheria are sister groups.",
+                "year": 2007,
+                "time": 96.4,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 101,
+                "pubmed_id": 16551580,
+                "ref_id": null,
+                "author": "Poux",
+                "title": "Arrival and diversification of caviomorph rodents and platyrrhine primates in South America.",
+                "year": 2006,
+                "time": 101,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 644,
+                "pubmed_id": 16683862,
+                "ref_id": null,
+                "author": "Drummond",
+                "title": "Relaxed phylogenetics and dating with confidence.",
+                "year": 2006,
+                "time": 81,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 76,
+                "pubmed_id": 16774978,
+                "ref_id": null,
+                "author": "Pereira",
+                "title": "A mitogenomic timescale for birds detects variable phylogenetic rates of molecular evolution and refutes the standard molecular clock.",
+                "year": 2006,
+                "time": 144.1,
+                "tree_count": 19
+            },
+            {
+                "citation_num": 26,
+                "pubmed_id": 15522813,
+                "ref_id": null,
+                "author": "Douzery",
+                "title": "Rabbits, if anything, are likely Glires.",
+                "year": 2004,
+                "time": 76.7,
+                "tree_count": 3
+            },
+            {
+                "citation_num": 111,
+                "pubmed_id": 15115541,
+                "ref_id": null,
+                "author": "Delsuc",
+                "title": "Influence of Tertiary paleoenvironmental changes on the diversification of South American mammals: a relaxed molecular clock study within xenarthrans.",
+                "year": 2004,
+                "time": 94,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 38,
+                "pubmed_id": 12878465,
+                "ref_id": null,
+                "author": "Douady",
+                "title": "Molecular estimation of eulipotyphlan divergence times and the evolution of \"Insectivora\".",
+                "year": 2003,
+                "time": 94,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 412,
+                "pubmed_id": 12878468,
+                "ref_id": null,
+                "author": "Misawa",
+                "title": "Revisiting the Glires concept--phylogenetic analysis of nuclear sequences.",
+                "year": 2003,
+                "time": 94,
+                "tree_count": 5
+            },
+            {
+                "citation_num": 408,
+                "pubmed_id": 12644563,
+                "ref_id": null,
+                "author": "Glazko",
+                "title": "Estimation of divergence times for major lineages of primate species.",
+                "year": 2003,
+                "time": 104.93,
+                "tree_count": 5
+            },
+            {
+                "citation_num": 166,
+                "pubmed_id": 12195029,
+                "ref_id": null,
+                "author": "Nei",
+                "title": "The Wilhelmine E. Key 2001 Invitational Lecture. Estimation of divergence times for a few mammalian and several primate species.",
+                "year": 2003,
+                "time": 97.8,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 50,
+                "pubmed_id": 15008417,
+                "ref_id": null,
+                "author": "Douzery",
+                "title": "Local molecular clocks in three nuclear genes: divergence times for rodents and other mammals and incompatibility among fossil calibrations.",
+                "year": 2003,
+                "time": 74.5,
+                "tree_count": 5
+            },
+            {
+                "citation_num": 140,
+                "pubmed_id": 12552136,
+                "ref_id": null,
+                "author": "Springer",
+                "title": "Placental mammal diversification and the Cretaceous-Tertiary boundary.",
+                "year": 2003,
+                "time": 91.5,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 118,
+                "pubmed_id": 12878472,
+                "ref_id": null,
+                "author": "Woodburne",
+                "title": "The evolution of tribospheny and the antiquity of mammalian clades.",
+                "year": 2003,
+                "time": 91,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 172,
+                "pubmed_id": 12082125,
+                "ref_id": null,
+                "author": "Huchon",
+                "title": "Rodent phylogeny and a timescale for the evolution of Glires: evidence from an extensive taxon sampling using three nuclear genes.",
+                "year": 2002,
+                "time": 83.2,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 388,
+                "pubmed_id": 11396581,
+                "ref_id": null,
+                "author": "Eizirik",
+                "title": "Molecular dating and biogeography of the early placental mammal radiation.",
+                "year": 2001,
+                "time": 83.5,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 137,
+                "pubmed_id": 12078636,
+                "ref_id": null,
+                "author": "Waddell",
+                "title": "Assessing the Cretaceous superordinal divergence times within birds and placental mammals by using whole mitochondrial protein sequences and an extended statistical framework.",
+                "year": 1999,
+                "time": 151.5,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 371,
+                "pubmed_id": 9929383,
+                "ref_id": null,
+                "author": "Matassi",
+                "title": "The members of the RH gene family (RH50 and RH30) followed different evolutionary pathways.",
+                "year": 1999,
+                "time": 65.3,
+                "tree_count": 2
+            },
+            {
+                "citation_num": 148,
+                "pubmed_id": 9582070,
+                "ref_id": null,
+                "author": "Kumar",
+                "title": "A molecular timescale for vertebrate evolution.",
+                "year": 1998,
+                "time": 92,
+                "tree_count": 26
+            },
+            {
+                "citation_num": 1127,
+                "pubmed_id": null,
+                "ref_id": "Schreiber1997a",
+                "author": "Schreiber",
+                "title": "Strepsirhine dichotomy from a human perspective (Primates: Lorisoidea+ Lemuroidea)",
+                "year": 1997,
+                "time": 80,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 511,
+                "pubmed_id": 8622763,
+                "ref_id": "Hedges1996a",
+                "author": "Hedges",
+                "title": "Continental breakup and the ordinal diversification of birds and mammals",
+                "year": 1996,
+                "time": 101.5,
+                "tree_count": 4
+            },
+            {
+                "citation_num": 162,
+                "pubmed_id": 8056314,
+                "ref_id": null,
+                "author": "Janke",
+                "title": "The marsupial mitochondrial genome and the evolution of placental mammals.",
+                "year": 1994,
+                "time": 103.5,
+                "tree_count": 6
+            },
+            {
+                "citation_num": 769,
+                "pubmed_id": 1909377,
+                "ref_id": null,
+                "author": "Saccone",
+                "title": "The main regulatory region of mammalian mitochondrial DNA: structure-function model and evolutionary pattern.",
+                "year": 1991,
+                "time": 45.4,
+                "tree_count": 2
+            }
+        ]
+    },
+    "all_total": 64,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=10181&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=109478&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{74.5,83.2,97.4,94,99,83.8547,96.2,82.35255,75.136,83.12009,89.5968,92.38175,74.57,88,95,101,94,92,90,97.4,95.31,92.68,117.8023,101.63443,92.23171,79.9,78.58121,98.9,83.5,64.00359,80,97.5,88.6,105.7,81,151.5,103.85215,83.01,69.8,88.0229,109.2872,94.45,100.38,93,59.3,92,114,76.7,57.407,83.3,96.4,94.5141,52.76103,65.57,144.1,113,90,85.6,97.8,65.3,92.8,128.7,93.3,94,45.4,95,61.965,113,76.18872,88.60567}",
+        "precomputed_age": 89.48066966415587,
+        "precomputed_ci_low": 86.01842015691636,
+        "precomputed_ci_high": 92.94291917139537,
+        "adjusted_age": 89.48067
+    },
+    "version": 20260820
+}

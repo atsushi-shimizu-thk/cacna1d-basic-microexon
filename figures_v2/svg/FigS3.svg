@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1014" height="300" viewBox="0 0 1014 300" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="20" font-size="10.5" fill="#444" text-anchor="start">species</text>
+<text x="230" y="20" font-size="10.5" fill="#444" text-anchor="start">copy</text>
+<text x="512" y="20" font-size="10.5" fill="#444" text-anchor="middle">microexon (10 residues)</text>
+<text x="674" y="20" font-size="10.5" fill="#444" text-anchor="middle">net</text>
+<text x="714" y="20" font-size="10.5" fill="#444" text-anchor="start">assignment</text>
+<text x="904" y="20" font-size="10.5" fill="#444" text-anchor="start">sequence</text>
+<line x1="12" y1="21.0" x2="1004" y2="21.0" stroke="#e3e6ea"/>
+<text x="12" y="38.0" font-size="12" font-style="italic" fill="#111">Electrophorus electricus</text>
+<text x="12" y="60.0" font-size="10.5" fill="#555">electric eel</text>
+<text x="230" y="38.0" font-size="12" font-style="italic" fill="#111">cacna1da</text>
+<rect x="380" y="27.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="38.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="27.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="38.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<text x="440.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="456.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="472.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="488.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="504.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="520.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="536.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="552.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="568.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="584.0" y="38.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="674" y="38.0" font-size="12" text-anchor="middle" font-weight="bold">+4</text>
+<text x="714" y="38.0" font-size="10.5" fill="#444">RefSeq annotation</text>
+<text x="904" y="38.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_137518.1</text>
+<text x="230" y="60.0" font-size="12" font-style="italic" fill="#111">cacna1db</text>
+<rect x="380" y="49.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="60.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="49.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="60.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<rect x="432" y="49.0" width="160" height="14" fill="none" stroke="#777" stroke-dasharray="3,2"/>
+<text x="512.0" y="59.0" font-size="10" fill="#555" text-anchor="middle">no cassette</text>
+<text x="674" y="60.0" font-size="12" text-anchor="middle" fill="#888">–</text>
+<text x="714" y="60.0" font-size="10.5" fill="#444">RefSeq annotation</text>
+<text x="904" y="60.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_137516.1</text>
+<line x1="12" y1="75.0" x2="1004" y2="75.0" stroke="#e3e6ea"/>
+<text x="12" y="92.0" font-size="12" font-style="italic" fill="#111">Ictalurus punctatus</text>
+<text x="12" y="114.0" font-size="10.5" fill="#555">channel catfish</text>
+<text x="230" y="92.0" font-size="12" font-style="italic" fill="#111">cacna1da</text>
+<rect x="380" y="81.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="92.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="81.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="92.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<text x="440.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="456.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">F</text>
+<text x="472.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="488.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="504.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="520.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="536.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="552.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="568.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="584.0" y="92.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="674" y="92.0" font-size="12" text-anchor="middle" font-weight="bold">+2</text>
+<text x="714" y="92.0" font-size="10.5" fill="#444">RefSeq annotation</text>
+<text x="904" y="92.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_030436.2</text>
+<text x="230" y="114.0" font-size="12" font-style="italic" fill="#111">cacna1db</text>
+<rect x="380" y="103.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="114.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="103.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="114.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<rect x="432" y="103.0" width="160" height="14" fill="none" stroke="#777" stroke-dasharray="3,2"/>
+<text x="512.0" y="113.0" font-size="10" fill="#555" text-anchor="middle">no cassette</text>
+<text x="674" y="114.0" font-size="12" text-anchor="middle" fill="#888">–</text>
+<text x="714" y="114.0" font-size="10.5" fill="#444">RefSeq annotation</text>
+<text x="904" y="114.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_030420.2</text>
+<line x1="12" y1="129.0" x2="1004" y2="129.0" stroke="#e3e6ea"/>
+<text x="12" y="146.0" font-size="12" font-style="italic" fill="#111">Danio rerio</text>
+<text x="12" y="168.0" font-size="10.5" fill="#555">zebrafish</text>
+<text x="230" y="146.0" font-size="12" font-style="italic" fill="#111">cacna1da</text>
+<rect x="380" y="135.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="146.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="135.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="146.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<text x="440.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">I</text>
+<text x="456.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="472.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="488.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">Q</text>
+<text x="504.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="520.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="536.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="552.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="568.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">M</text>
+<text x="584.0" y="146.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="674" y="146.0" font-size="12" text-anchor="middle" font-weight="bold">+2</text>
+<text x="714" y="146.0" font-size="10.5" fill="#444">protein-to-genome alignment</text>
+<text x="904" y="146.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">CM124817.1</text>
+<text x="230" y="168.0" font-size="12" font-style="italic" fill="#111">cacna1db</text>
+<rect x="380" y="157.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="168.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="157.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="168.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<rect x="432" y="157.0" width="160" height="14" fill="none" stroke="#777" stroke-dasharray="3,2"/>
+<text x="512.0" y="167.0" font-size="10" fill="#555" text-anchor="middle">no cassette</text>
+<text x="674" y="168.0" font-size="12" text-anchor="middle" fill="#888">–</text>
+<text x="714" y="168.0" font-size="10.5" fill="#444">protein-to-genome alignment</text>
+<text x="904" y="168.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">CM124814.1</text>
+<line x1="12" y1="183.0" x2="1004" y2="183.0" stroke="#e3e6ea"/>
+<text x="12" y="200.0" font-size="12" font-style="italic" fill="#111">Oryzias latipes</text>
+<text x="12" y="222.0" font-size="10.5" fill="#555">Japanese medaka</text>
+<text x="230" y="200.0" font-size="12" font-style="italic" fill="#111">cacna1da</text>
+<rect x="380" y="189.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="200.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="189.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="200.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<text x="440.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="456.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="472.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="488.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="504.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="520.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="536.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="552.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="568.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">M</text>
+<text x="584.0" y="200.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="674" y="200.0" font-size="12" text-anchor="middle" font-weight="bold">+2</text>
+<text x="714" y="200.0" font-size="10.5" fill="#444">protein-to-genome alignment</text>
+<text x="904" y="200.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_136241.1</text>
+<text x="230" y="222.0" font-size="12" font-style="italic" fill="#111">cacna1db</text>
+<rect x="380" y="211.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="222.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="211.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="222.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<rect x="432" y="211.0" width="160" height="14" fill="none" stroke="#777" stroke-dasharray="3,2"/>
+<text x="512.0" y="221.0" font-size="10" fill="#555" text-anchor="middle">no cassette</text>
+<text x="674" y="222.0" font-size="12" text-anchor="middle" fill="#888">–</text>
+<text x="714" y="222.0" font-size="10.5" fill="#444">protein-to-genome alignment</text>
+<text x="904" y="222.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_136243.1</text>
+<line x1="12" y1="237.0" x2="1004" y2="237.0" stroke="#e3e6ea"/>
+<text x="12" y="254.0" font-size="12" font-style="italic" fill="#111">Oncorhynchus mykiss</text>
+<text x="12" y="276.0" font-size="10.5" fill="#555">rainbow trout</text>
+<text x="230" y="254.0" font-size="12" fill="#111">copy not assigned</text>
+<rect x="380" y="243.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="254.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="243.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="254.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<text x="440.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">L</text>
+<text x="456.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">C</text>
+<text x="472.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">V</text>
+<text x="488.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#a3106a" font-weight="bold">E</text>
+<text x="504.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="520.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#4a86e8" font-weight="bold">K</text>
+<text x="536.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="552.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#0b3ea8" font-weight="bold">R</text>
+<text x="568.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#d05a9e" font-weight="bold">D</text>
+<text x="584.0" y="254.0" font-size="12" font-family="Courier New, Courier, monospace" text-anchor="middle" fill="#222">P</text>
+<text x="674" y="254.0" font-size="12" text-anchor="middle">0</text>
+<text x="714" y="254.0" font-size="10.5" fill="#444">protein-to-genome alignment</text>
+<text x="904" y="254.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_048571.1</text>
+<text x="230" y="276.0" font-size="12" fill="#111">annotated <tspan font-style="italic">cacna1da</tspan></text>
+<rect x="380" y="265.0" width="44" height="14" fill="#d9dde3"/><text x="402" y="276.0" font-size="10" fill="#333" text-anchor="middle">exon A</text>
+<rect x="604" y="265.0" width="44" height="14" fill="#d9dde3"/><text x="626" y="276.0" font-size="10" fill="#333" text-anchor="middle">exon C</text>
+<rect x="432" y="265.0" width="160" height="14" fill="none" stroke="#777" stroke-dasharray="3,2"/>
+<text x="512.0" y="275.0" font-size="10" fill="#555" text-anchor="middle">no cassette</text>
+<text x="674" y="276.0" font-size="12" text-anchor="middle" fill="#888">–</text>
+<text x="714" y="276.0" font-size="10.5" fill="#444">protein-to-genome alignment</text>
+<text x="904" y="276.0" font-size="10.5" fill="#444" font-family="Courier New, Courier, monospace">NC_048581.1</text>
+</svg>

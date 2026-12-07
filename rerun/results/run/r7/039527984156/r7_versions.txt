@@ -1,0 +1,6 @@
+R	R version 4.4.3 (2025-02-28)
+corHMM	2.8
+ape	5.8.1
+phytools	2.5.2
+nloptr	2.2.1
+expm	1.0.0

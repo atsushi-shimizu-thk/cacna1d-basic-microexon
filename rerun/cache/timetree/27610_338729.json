@@ -1,0 +1,177 @@
+{
+    "taxon_a": "white-beaked dolphin",
+    "taxon_b": "Guyana river dolphin",
+    "show_summary": true,
+    "hit_records": [
+        {
+            "citation_num": 1213,
+            "pubmed_id": 21392378,
+            "ref_id": null,
+            "author": "Vilstrup",
+            "title": "Mitogenomic phylogenetic analyses of the Delphinidae with an emphasis on the Globicephalinae.",
+            "year": 2011,
+            "time": 9.14,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1740,
+            "pubmed_id": 22163290,
+            "ref_id": null,
+            "author": "Cunha",
+            "title": "Phylogenetic status and timescale for the diversification of Steno and Sotalia dolphins.",
+            "year": 2011,
+            "time": 9.7,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1784,
+            "pubmed_id": 21926070,
+            "ref_id": null,
+            "author": "Dornburg",
+            "title": "Relaxed clocks and inferences of heterogeneous patterns of nucleotide substitution and divergence time estimates across whales and dolphins (Mammalia: Cetacea).",
+            "year": 2012,
+            "time": 6.74,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 1679,
+            "pubmed_id": 22226162,
+            "ref_id": null,
+            "author": "Hassanin",
+            "title": "Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes.",
+            "year": 2012,
+            "time": 5.08,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3010,
+            "pubmed_id": 23533597,
+            "ref_id": null,
+            "author": "Soares",
+            "title": "Evaluating purifying selection in the mitochondrial DNA of various mammalian species.",
+            "year": 2013,
+            "time": 6.3,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 3457,
+            "pubmed_id": 25130419,
+            "ref_id": null,
+            "author": "Banguera-Hinestroza",
+            "title": "Delphinid systematics and biogeography with a focus on the current genus Lagenorhynchus: multiple pathways for antitropical and trans-oceanic radiation.",
+            "year": 2014,
+            "time": 12.46,
+            "tree_count": 1
+        },
+        {
+            "citation_num": 5039,
+            "pubmed_id": 30562611,
+            "ref_id": null,
+            "author": "Zurano",
+            "title": "Cetartiodactyla: Updating a time-calibrated molecular phylogeny",
+            "year": 2019,
+            "time": 6.6,
+            "tree_count": 1
+        }
+    ],
+    "taxon_a_id": 27610,
+    "taxon_b_id": 338729,
+    "scientific_name_a": "Lagenorhynchus albirostris",
+    "scientific_name_b": "Sotalia guianensis",
+    "common_name_a": "white-beaked dolphin",
+    "common_name_b": "Guyana river dolphin",
+    "sum_simple_mol_time": 7.812276431431515,
+    "sum_median_time": 6.74,
+    "ncbi_crown": {
+        "scientific_name": "Delphinidae",
+        "taxon_id": 9726,
+        "precomputed_age": 7.812276431431515,
+        "adjusted_age": 7.81228,
+        "precomputed_ci_low": 6.061069852092096,
+        "precomputed_ci_high": 9.563483010770934,
+        "hit_records": [
+            {
+                "citation_num": 5039,
+                "pubmed_id": 30562611,
+                "ref_id": null,
+                "author": "Zurano",
+                "title": "Cetartiodactyla: Updating a time-calibrated molecular phylogeny",
+                "year": 2019,
+                "time": 6.6,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3457,
+                "pubmed_id": 25130419,
+                "ref_id": null,
+                "author": "Banguera-Hinestroza",
+                "title": "Delphinid systematics and biogeography with a focus on the current genus Lagenorhynchus: multiple pathways for antitropical and trans-oceanic radiation.",
+                "year": 2014,
+                "time": 12.46,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 3010,
+                "pubmed_id": 23533597,
+                "ref_id": null,
+                "author": "Soares",
+                "title": "Evaluating purifying selection in the mitochondrial DNA of various mammalian species.",
+                "year": 2013,
+                "time": 6.3,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1784,
+                "pubmed_id": 21926070,
+                "ref_id": null,
+                "author": "Dornburg",
+                "title": "Relaxed clocks and inferences of heterogeneous patterns of nucleotide substitution and divergence time estimates across whales and dolphins (Mammalia: Cetacea).",
+                "year": 2012,
+                "time": 6.74,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1679,
+                "pubmed_id": 22226162,
+                "ref_id": null,
+                "author": "Hassanin",
+                "title": "Pattern and timing of diversification of Cetartiodactyla (Mammalia, Laurasiatheria), as revealed by a comprehensive analysis of mitochondrial genomes.",
+                "year": 2012,
+                "time": 5.08,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1213,
+                "pubmed_id": 21392378,
+                "ref_id": null,
+                "author": "Vilstrup",
+                "title": "Mitogenomic phylogenetic analyses of the Delphinidae with an emphasis on the Globicephalinae.",
+                "year": 2011,
+                "time": 9.14,
+                "tree_count": 1
+            },
+            {
+                "citation_num": 1740,
+                "pubmed_id": 22163290,
+                "ref_id": null,
+                "author": "Cunha",
+                "title": "Phylogenetic status and timescale for the diversification of Steno and Sotalia dolphins.",
+                "year": 2011,
+                "time": 9.7,
+                "tree_count": 1
+            }
+        ]
+    },
+    "all_total": 7,
+    "conflict_records": [],
+    "link_taxon_a": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=27610&lvl=0&srchmode=1",
+    "link_taxon_b": "http:\/\/www.ncbi.nlm.nih.gov\/Taxonomy\/Browser\/wwwtax.cgi?mode=Undef&name=338729&lvl=0&srchmode=1",
+    "studies": {
+        "time_estimates": "{9.14243,5.0762,9.7,6.74,6.3,12.46,6.59725}",
+        "precomputed_age": 7.812276431431515,
+        "precomputed_ci_low": 6.061069852092096,
+        "precomputed_ci_high": 9.563483010770934,
+        "adjusted_age": 7.81228
+    },
+    "version": 20260820
+}

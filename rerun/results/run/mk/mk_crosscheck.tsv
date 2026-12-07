@@ -1,0 +1,7 @@
+fit	logLik_R	logLik_python	abs_diff_logLik	max_abs_diff_marginal_10nodes	worst_node_state	verdict
+time_A_ER	-13.108768	-13.108768	1.58e-07	4.56e-11	Teleostei/K	match
+time_A_ARD	-12.573513	-12.573513	1.75e-08	4.55e-11	Placentalia/notK	match
+time_B_ORD	-48.993812	-48.993812	3.38e-07	4.99e-11	Amniota/F	match
+unit_A_ER	-10.453601	-10.453601	4.80e-07	4.36e-11	Theria/notK	match
+unit_A_ARD	-10.442979	-10.442979	1.36e-07	4.94e-11	Delphinidae/notK	match
+unit_B_ORD	-56.317922	-56.317922	3.36e-08	4.73e-11	Sarcopterygii/A	match

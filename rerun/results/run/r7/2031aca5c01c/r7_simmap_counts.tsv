@@ -1,0 +1,11 @@
+model	event	mean	q025	q975	n_maps
+M1	Ygain_on_X1	4.09	0	9	100
+M1	Ygain_on_X0	1.85	1	3.52499999999999	100
+M1	Yloss	6.30	1	10	100
+M1	Xgain	124.26	66	163.525	100
+M1	Xloss	122.58	65.475	161	100
+M0	Ygain_on_X1	5.71	1	11	100
+M0	Ygain_on_X0	1.62	0	4	100
+M0	Yloss	4.82	1	10	100
+M0	Xgain	3.76	2	9.04999999999998	100
+M0	Xloss	2.65	2	5	100
